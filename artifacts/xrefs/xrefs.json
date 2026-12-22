@@ -1,0 +1,495 @@
+{
+ "mtasa": {
+  "Unable to determine MTA base path": [
+   {
+    "address": "0x100046a0",
+    "name": "FUN_100046a0",
+    "c_file": "ghidra/mtasa/functions/0x100046a0.c"
+   }
+  ],
+  "Using MTA base path from CEF": [
+   {
+    "address": "0x100046a0",
+    "name": "FUN_100046a0",
+    "c_file": "ghidra/mtasa/functions/0x100046a0.c"
+   }
+  ],
+  "GTA:SA directory not found": [
+   {
+    "address": "0x1000ab60",
+    "name": "FUN_1000ab60",
+    "c_file": "ghidra/mtasa/functions/0x1000ab60.c"
+   }
+  ],
+  "GTA:SA executable not found": [
+   {
+    "address": "0x1000ab60",
+    "name": "FUN_1000ab60",
+    "c_file": "ghidra/mtasa/functions/0x1000ab60.c"
+   }
+  ],
+  "gta3.img not found": [
+   {
+    "address": "0x1000ab60",
+    "name": "FUN_1000ab60",
+    "c_file": "ghidra/mtasa/functions/0x1000ab60.c"
+   }
+  ],
+  "MTA root directory is empty": [
+   {
+    "address": "0x1000ab60",
+    "name": "FUN_1000ab60",
+    "c_file": "ghidra/mtasa/functions/0x1000ab60.c"
+   }
+  ],
+  "MTA subdirectory not found": [
+   {
+    "address": "0x1000ab60",
+    "name": "FUN_1000ab60",
+    "c_file": "ghidra/mtasa/functions/0x1000ab60.c"
+   }
+  ],
+  "Network library not found": [
+   {
+    "address": "0x1000ab60",
+    "name": "FUN_1000ab60",
+    "c_file": "ghidra/mtasa/functions/0x1000ab60.c"
+   }
+  ],
+  "Core library not found": [
+   {
+    "address": "0x1000ab60",
+    "name": "FUN_1000ab60",
+    "c_file": "ghidra/mtasa/functions/0x1000ab60.c"
+   }
+  ],
+  "Loading network library has failed": [
+   {
+    "address": "0x1000ab60",
+    "name": "FUN_1000ab60",
+    "c_file": "ghidra/mtasa/functions/0x1000ab60.c"
+   }
+  ],
+  "Network procedure": [
+   {
+    "address": "0x1000ab60",
+    "name": "FUN_1000ab60",
+    "c_file": "ghidra/mtasa/functions/0x1000ab60.c"
+   }
+  ],
+  "Loading core library has failed": [
+   {
+    "address": "0x1000ab60",
+    "name": "FUN_1000ab60",
+    "c_file": "ghidra/mtasa/functions/0x1000ab60.c"
+   }
+  ],
+  "Core procedure": [
+   {
+    "address": "0x1000ab60",
+    "name": "FUN_1000ab60",
+    "c_file": "ghidra/mtasa/functions/0x1000ab60.c"
+   }
+  ],
+  "Core initialization failed": [
+   {
+    "address": "0x1000ab60",
+    "name": "FUN_1000ab60",
+    "c_file": "ghidra/mtasa/functions/0x1000ab60.c"
+   }
+  ],
+  "Unable to determine launcher executable": [
+   {
+    "address": "0x1000ab60",
+    "name": "FUN_1000ab60",
+    "c_file": "ghidra/mtasa/functions/0x1000ab60.c"
+   }
+  ],
+  "Detected CEF subprocess mode": [
+   {
+    "address": "0x1000ab60",
+    "name": "FUN_1000ab60",
+    "c_file": "ghidra/mtasa/functions/0x1000ab60.c"
+   }
+  ]
+ },
+ "launcher": {
+  "Launcher Main": [
+   {
+    "address": "0x40bc90",
+    "name": "FUN_0040bc90",
+    "c_file": "ghidra/launcher/functions/0x40bc90.c"
+   },
+   {
+    "address": "0x40bdc6",
+    "name": "Catch_All@0040bdc6",
+    "c_file": "ghidra/launcher/functions/0x40bdc6.c"
+   },
+   {
+    "address": "0x40bed0",
+    "name": "FUN_0040bed0",
+    "c_file": "ghidra/launcher/functions/0x40bed0.c"
+   },
+   {
+    "address": "0x40fe90",
+    "name": "FUN_0040fe90",
+    "c_file": "ghidra/launcher/functions/0x40fe90.c"
+   }
+  ],
+  "DoWinMain": [
+   {
+    "address": "0x40bc90",
+    "name": "FUN_0040bc90",
+    "c_file": "ghidra/launcher/functions/0x40bc90.c"
+   },
+   {
+    "address": "0x40bdc6",
+    "name": "Catch_All@0040bdc6",
+    "c_file": "ghidra/launcher/functions/0x40bdc6.c"
+   }
+  ],
+  "Invalid launch path": [
+   {
+    "address": "0x40bed0",
+    "name": "FUN_0040bed0",
+    "c_file": "ghidra/launcher/functions/0x40bed0.c"
+   }
+  ],
+  "MTA directory not found": [
+   {
+    "address": "0x40bed0",
+    "name": "FUN_0040bed0",
+    "c_file": "ghidra/launcher/functions/0x40bed0.c"
+   }
+  ],
+  "loader_d.dll": [
+   {
+    "address": "0x40fe90",
+    "name": "FUN_0040fe90",
+    "c_file": "ghidra/launcher/functions/0x40fe90.c"
+   }
+  ],
+  "COM initialization failed": [
+   {
+    "address": "0x40fe90",
+    "name": "FUN_0040fe90",
+    "c_file": "ghidra/launcher/functions/0x40fe90.c"
+   }
+  ],
+  "Failed to load": [
+   {
+    "address": "0x40fe90",
+    "name": "FUN_0040fe90",
+    "c_file": "ghidra/launcher/functions/0x40fe90.c"
+   }
+  ]
+ },
+ "core": {
+  "Network is not ready": [
+   {
+    "address": "0x1001d590",
+    "name": "FUN_1001d590",
+    "c_file": "ghidra/core/functions/0x1001d590.c"
+   },
+   {
+    "address": "0x1001e790",
+    "name": "FUN_1001e790",
+    "c_file": "ghidra/core/functions/0x1001e790.c"
+   }
+  ],
+  "connect: Connecting to": [
+   {
+    "address": "0x1001d590",
+    "name": "FUN_1001d590",
+    "c_file": "ghidra/core/functions/0x1001d590.c"
+   }
+  ],
+  "connect: could not connect": [
+   {
+    "address": "0x1001d590",
+    "name": "FUN_1001d590",
+    "c_file": "ghidra/core/functions/0x1001d590.c"
+   },
+   {
+    "address": "0x1001e790",
+    "name": "FUN_1001e790",
+    "c_file": "ghidra/core/functions/0x1001e790.c"
+   }
+  ],
+  "Crash averted stats": [
+   {
+    "address": "0x1001f3c0",
+    "name": "FUN_1001f3c0",
+    "c_file": "ghidra/core/functions/0x1001f3c0.c"
+   }
+  ],
+  "mta_client_firewall_probe": [
+   {
+    "address": "0x10026090",
+    "name": "FUN_10026090",
+    "c_file": "ghidra/core/functions/0x10026090.c"
+   }
+  ],
+  "client.dll": [
+   {
+    "address": "0x1009fd90",
+    "name": "FUN_1009fd90",
+    "c_file": "ghidra/core/functions/0x1009fd90.c"
+   },
+   {
+    "address": "0x100df690",
+    "name": "FUN_100df690",
+    "c_file": "ghidra/core/functions/0x100df690.c"
+   },
+   {
+    "address": "0x100dfdc0",
+    "name": "FUN_100dfdc0",
+    "c_file": "ghidra/core/functions/0x100dfdc0.c"
+   }
+  ],
+  "Direct3D9 hook applied": [
+   {
+    "address": "0x10123090",
+    "name": "FUN_10123090",
+    "c_file": "ghidra/core/functions/0x10123090.c"
+   }
+  ]
+ },
+ "game_sa": {
+  "Failed initialization game_sa": [
+   {
+    "address": "0x10021530",
+    "name": "Catch@10021530",
+    "c_file": "ghidra/game_sa/functions/0x10021530.c"
+   },
+   {
+    "address": "0x100215b7",
+    "name": "Catch@100215b7",
+    "c_file": "ghidra/game_sa/functions/0x100215b7.c"
+   }
+  ],
+  "Memory allocations failed": [
+   {
+    "address": "0x10021530",
+    "name": "Catch@10021530",
+    "c_file": "ghidra/game_sa/functions/0x10021530.c"
+   }
+  ],
+  "url.dll": [
+   {
+    "address": "0x1002a5c0",
+    "name": "FUN_1002a5c0",
+    "c_file": "ghidra/game_sa/functions/0x1002a5c0.c"
+   }
+  ],
+  "MTA: San Andreas": [
+   {
+    "address": "0x1002b910",
+    "name": "FUN_1002b910",
+    "c_file": "ghidra/game_sa/functions/0x1002b910.c"
+   },
+   {
+    "address": "0x10071140",
+    "name": "FUN_10071140",
+    "c_file": "ghidra/game_sa/functions/0x10071140.c"
+   }
+  ],
+  "CTRL+C to copy": [
+   {
+    "address": "0x1002b910",
+    "name": "FUN_1002b910",
+    "c_file": "ghidra/game_sa/functions/0x1002b910.c"
+   }
+  ],
+  "Blocking load fail": [
+   {
+    "address": "0x1004c770",
+    "name": "FUN_1004c770",
+    "c_file": "ghidra/game_sa/functions/0x1004c770.c"
+   }
+  ],
+  "Model no anim": [
+   {
+    "address": "0x1004c770",
+    "name": "FUN_1004c770",
+    "c_file": "ghidra/game_sa/functions/0x1004c770.c"
+   }
+  ]
+ },
+ "multiplayer_sa": {
+  "GTA:SA Path": [
+   {
+    "address": "0x1000db60",
+    "name": "FUN_1000db60",
+    "c_file": "ghidra/multiplayer_sa/functions/0x1000db60.c"
+   }
+  ],
+  "Model info missing": [
+   {
+    "address": "0x1000f1c0",
+    "name": "FUN_1000f1c0",
+    "c_file": "ghidra/multiplayer_sa/functions/0x1000f1c0.c"
+   },
+   {
+    "address": "0x10010170",
+    "name": "FUN_10010170",
+    "c_file": "ghidra/multiplayer_sa/functions/0x10010170.c"
+   }
+  ],
+  "Corrupt model": [
+   {
+    "address": "0x1000f1c0",
+    "name": "FUN_1000f1c0",
+    "c_file": "ghidra/multiplayer_sa/functions/0x1000f1c0.c"
+   },
+   {
+    "address": "0x10013d50",
+    "name": "FUN_10013d50",
+    "c_file": "ghidra/multiplayer_sa/functions/0x10013d50.c"
+   }
+  ],
+  "No RwObject for model": [
+   {
+    "address": "0x1000f320",
+    "name": "FUN_1000f320",
+    "c_file": "ghidra/multiplayer_sa/functions/0x1000f320.c"
+   },
+   {
+    "address": "0x1000f940",
+    "name": "FUN_1000f940",
+    "c_file": "ghidra/multiplayer_sa/functions/0x1000f940.c"
+   }
+  ],
+  "Model not loaded": [
+   {
+    "address": "0x1000f320",
+    "name": "FUN_1000f320",
+    "c_file": "ghidra/multiplayer_sa/functions/0x1000f320.c"
+   },
+   {
+    "address": "0x1000f940",
+    "name": "FUN_1000f940",
+    "c_file": "ghidra/multiplayer_sa/functions/0x1000f940.c"
+   }
+  ],
+  "No frame for vehicle": [
+   {
+    "address": "0x1000fe30",
+    "name": "FUN_1000fe30",
+    "c_file": "ghidra/multiplayer_sa/functions/0x1000fe30.c"
+   }
+  ]
+ },
+ "xmll": {
+  "Could not save temporary file": [
+   {
+    "address": "0x10004140",
+    "name": "FUN_10004140",
+    "c_file": "ghidra/xmll/functions/0x10004140.c"
+   }
+  ]
+ },
+ "cgui": {
+  "Error loading fonts": [
+   {
+    "address": "0x10048cc9",
+    "name": "Catch@10048cc9",
+    "c_file": "ghidra/cgui/functions/0x10048cc9.c"
+   },
+   {
+    "address": "0x10048eea",
+    "name": "Catch@10048eea",
+    "c_file": "ghidra/cgui/functions/0x10048eea.c"
+   }
+  ],
+  "Error loading font": [
+   {
+    "address": "0x10048cc9",
+    "name": "Catch@10048cc9",
+    "c_file": "ghidra/cgui/functions/0x10048cc9.c"
+   },
+   {
+    "address": "0x10048eea",
+    "name": "Catch@10048eea",
+    "c_file": "ghidra/cgui/functions/0x10048eea.c"
+   },
+   {
+    "address": "0x10049fe0",
+    "name": "FUN_10049fe0",
+    "c_file": "ghidra/cgui/functions/0x10049fe0.c"
+   }
+  ],
+  "CGUI_Impl::Cleanup": [
+   {
+    "address": "0x10049a7c",
+    "name": "Catch@10049a7c",
+    "c_file": "ghidra/cgui/functions/0x10049a7c.c"
+   },
+   {
+    "address": "0x10049abe",
+    "name": "Catch_All@10049abe",
+    "c_file": "ghidra/cgui/functions/0x10049abe.c"
+   }
+  ],
+  "CEGUI Exception": [
+   {
+    "address": "0x1004decc",
+    "name": "Catch@1004decc",
+    "c_file": "ghidra/cgui/functions/0x1004decc.c"
+   }
+  ]
+ },
+ "cefweb": {
+  "Blocked page": [
+   {
+    "address": "0x1000c560",
+    "name": "FUN_1000c560",
+    "c_file": "ghidra/cefweb/functions/0x1000c560.c"
+   }
+  ],
+  "CEF initialization skipped": [
+   {
+    "address": "0x1000cd00",
+    "name": "FUN_1000cd00",
+    "c_file": "ghidra/cefweb/functions/0x1000cd00.c"
+   }
+  ],
+  "IFEO redirect detected": [
+   {
+    "address": "0x1000cd00",
+    "name": "FUN_1000cd00",
+    "c_file": "ghidra/cefweb/functions/0x1000cd00.c"
+   }
+  ],
+  "CefInitialize failed": [
+   {
+    "address": "0x1000e390",
+    "name": "FUN_1000e390",
+    "c_file": "ghidra/cefweb/functions/0x1000e390.c"
+   }
+  ]
+ },
+ "client": {
+  "transmits voice": [
+   {
+    "address": "0x10010480",
+    "name": "FUN_10010480",
+    "c_file": "ghidra/client/functions/0x10010480.c"
+   }
+  ],
+  "shows the chatbox": [
+   {
+    "address": "0x10010480",
+    "name": "FUN_10010480",
+    "c_file": "ghidra/client/functions/0x10010480.c"
+   }
+  ],
+  "player-map": [
+   {
+    "address": "0x10010480",
+    "name": "FUN_10010480",
+    "c_file": "ghidra/client/functions/0x10010480.c"
+   }
+  ]
+ }
+}

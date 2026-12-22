@@ -1,0 +1,1005 @@
+{
+ "module": "cgui",
+ "functions_total": 9882,
+ "functions_written": 9746,
+ "code_bytes_span": 1525557,
+ "c_text_bytes": 35780644,
+ "top_functions": [
+  {
+   "address": "0x1015b130",
+   "name": "FUN_1015b130",
+   "span": 18247,
+   "c_bytes": 107213,
+   "path": "functions/0x1015b130.c"
+  },
+  {
+   "address": "0x100b3e00",
+   "name": "FUN_100b3e00",
+   "span": 16908,
+   "c_bytes": 114811,
+   "path": "functions/0x100b3e00.c"
+  },
+  {
+   "address": "0x100b0e20",
+   "name": "FUN_100b0e20",
+   "span": 8764,
+   "c_bytes": 71442,
+   "path": "functions/0x100b0e20.c"
+  },
+  {
+   "address": "0x101344a0",
+   "name": "FUN_101344a0",
+   "span": 8459,
+   "c_bytes": 53530,
+   "path": "functions/0x101344a0.c"
+  },
+  {
+   "address": "0x10103c3e",
+   "name": "FUN_10103c3e",
+   "span": 7564,
+   "c_bytes": 43005,
+   "path": "functions/0x10103c3e.c"
+  },
+  {
+   "address": "0x100d63c0",
+   "name": "FUN_100d63c0",
+   "span": 7494,
+   "c_bytes": 35909,
+   "path": "functions/0x100d63c0.c"
+  },
+  {
+   "address": "0x100d1df0",
+   "name": "FUN_100d1df0",
+   "span": 6330,
+   "c_bytes": 57676,
+   "path": "functions/0x100d1df0.c"
+  },
+  {
+   "address": "0x101786d0",
+   "name": "FUN_101786d0",
+   "span": 6230,
+   "c_bytes": 52529,
+   "path": "functions/0x101786d0.c"
+  },
+  {
+   "address": "0x100b8490",
+   "name": "FUN_100b8490",
+   "span": 5574,
+   "c_bytes": 31447,
+   "path": "functions/0x100b8490.c"
+  },
+  {
+   "address": "0x101175fa",
+   "name": "FUN_101175fa",
+   "span": 5458,
+   "c_bytes": 38231,
+   "path": "functions/0x101175fa.c"
+  },
+  {
+   "address": "0x1009e0a0",
+   "name": "FUN_1009e0a0",
+   "span": 4997,
+   "c_bytes": 21855,
+   "path": "functions/0x1009e0a0.c"
+  },
+  {
+   "address": "0x100e0680",
+   "name": "FUN_100e0680",
+   "span": 4962,
+   "c_bytes": 23195,
+   "path": "functions/0x100e0680.c"
+  },
+  {
+   "address": "0x100f3ad1",
+   "name": "FUN_100f3ad1",
+   "span": 4928,
+   "c_bytes": 60132,
+   "path": "functions/0x100f3ad1.c"
+  },
+  {
+   "address": "0x100ba570",
+   "name": "FUN_100ba570",
+   "span": 4745,
+   "c_bytes": 24750,
+   "path": "functions/0x100ba570.c"
+  },
+  {
+   "address": "0x1016bfa0",
+   "name": "FUN_1016bfa0",
+   "span": 4048,
+   "c_bytes": 25342,
+   "path": "functions/0x1016bfa0.c"
+  },
+  {
+   "address": "0x100c9240",
+   "name": "FUN_100c9240",
+   "span": 3792,
+   "c_bytes": 23223,
+   "path": "functions/0x100c9240.c"
+  },
+  {
+   "address": "0x1005a320",
+   "name": "FUN_1005a320",
+   "span": 3559,
+   "c_bytes": 20148,
+   "path": "functions/0x1005a320.c"
+  },
+  {
+   "address": "0x100d36b0",
+   "name": "FUN_100d36b0",
+   "span": 3523,
+   "c_bytes": 35226,
+   "path": "functions/0x100d36b0.c"
+  },
+  {
+   "address": "0x1005ce70",
+   "name": "FUN_1005ce70",
+   "span": 3518,
+   "c_bytes": 15846,
+   "path": "functions/0x1005ce70.c"
+  },
+  {
+   "address": "0x100521e0",
+   "name": "FUN_100521e0",
+   "span": 3491,
+   "c_bytes": 24439,
+   "path": "functions/0x100521e0.c"
+  },
+  {
+   "address": "0x10139130",
+   "name": "FUN_10139130",
+   "span": 3339,
+   "c_bytes": 20355,
+   "path": "functions/0x10139130.c"
+  },
+  {
+   "address": "0x10146960",
+   "name": "FUN_10146960",
+   "span": 3179,
+   "c_bytes": 17975,
+   "path": "functions/0x10146960.c"
+  },
+  {
+   "address": "0x100562d0",
+   "name": "FUN_100562d0",
+   "span": 3055,
+   "c_bytes": 21157,
+   "path": "functions/0x100562d0.c"
+  },
+  {
+   "address": "0x100c3000",
+   "name": "FUN_100c3000",
+   "span": 2982,
+   "c_bytes": 13312,
+   "path": "functions/0x100c3000.c"
+  },
+  {
+   "address": "0x1012bfc0",
+   "name": "FUN_1012bfc0",
+   "span": 2920,
+   "c_bytes": 20703,
+   "path": "functions/0x1012bfc0.c"
+  },
+  {
+   "address": "0x100481a0",
+   "name": "FUN_100481a0",
+   "span": 2915,
+   "c_bytes": 15971,
+   "path": "functions/0x100481a0.c"
+  },
+  {
+   "address": "0x10136a60",
+   "name": "FUN_10136a60",
+   "span": 2862,
+   "c_bytes": 23676,
+   "path": "functions/0x10136a60.c"
+  },
+  {
+   "address": "0x100ae2c0",
+   "name": "FUN_100ae2c0",
+   "span": 2830,
+   "c_bytes": 15486,
+   "path": "functions/0x100ae2c0.c"
+  },
+  {
+   "address": "0x10049fe0",
+   "name": "FUN_10049fe0",
+   "span": 2764,
+   "c_bytes": 15519,
+   "path": "functions/0x10049fe0.c"
+  },
+  {
+   "address": "0x1012a4a0",
+   "name": "FUN_1012a4a0",
+   "span": 2739,
+   "c_bytes": 25830,
+   "path": "functions/0x1012a4a0.c"
+  },
+  {
+   "address": "0x100c0c50",
+   "name": "FUN_100c0c50",
+   "span": 2649,
+   "c_bytes": 11063,
+   "path": "functions/0x100c0c50.c"
+  },
+  {
+   "address": "0x1004eb70",
+   "name": "FUN_1004eb70",
+   "span": 2640,
+   "c_bytes": 12505,
+   "path": "functions/0x1004eb70.c"
+  },
+  {
+   "address": "0x100ceed0",
+   "name": "FUN_100ceed0",
+   "span": 2637,
+   "c_bytes": 12525,
+   "path": "functions/0x100ceed0.c"
+  },
+  {
+   "address": "0x101231a0",
+   "name": "FUN_101231a0",
+   "span": 2608,
+   "c_bytes": 20504,
+   "path": "functions/0x101231a0.c"
+  },
+  {
+   "address": "0x100c7730",
+   "name": "FUN_100c7730",
+   "span": 2559,
+   "c_bytes": 10811,
+   "path": "functions/0x100c7730.c"
+  },
+  {
+   "address": "0x10076920",
+   "name": "FUN_10076920",
+   "span": 2525,
+   "c_bytes": 22215,
+   "path": "functions/0x10076920.c"
+  },
+  {
+   "address": "0x10165b40",
+   "name": "FUN_10165b40",
+   "span": 2525,
+   "c_bytes": 16373,
+   "path": "functions/0x10165b40.c"
+  },
+  {
+   "address": "0x1007f050",
+   "name": "FUN_1007f050",
+   "span": 2486,
+   "c_bytes": 20153,
+   "path": "functions/0x1007f050.c"
+  },
+  {
+   "address": "0x10142a70",
+   "name": "FUN_10142a70",
+   "span": 2472,
+   "c_bytes": 17973,
+   "path": "functions/0x10142a70.c"
+  },
+  {
+   "address": "0x1013dfd0",
+   "name": "FUN_1013dfd0",
+   "span": 2349,
+   "c_bytes": 17005,
+   "path": "functions/0x1013dfd0.c"
+  },
+  {
+   "address": "0x100c0370",
+   "name": "FUN_100c0370",
+   "span": 2257,
+   "c_bytes": 10534,
+   "path": "functions/0x100c0370.c"
+  },
+  {
+   "address": "0x100d85f0",
+   "name": "FUN_100d85f0",
+   "span": 2220,
+   "c_bytes": 16299,
+   "path": "functions/0x100d85f0.c"
+  },
+  {
+   "address": "0x10174220",
+   "name": "FUN_10174220",
+   "span": 2212,
+   "c_bytes": 20089,
+   "path": "functions/0x10174220.c"
+  },
+  {
+   "address": "0x10151e30",
+   "name": "FUN_10151e30",
+   "span": 2205,
+   "c_bytes": 16152,
+   "path": "functions/0x10151e30.c"
+  },
+  {
+   "address": "0x10057590",
+   "name": "FUN_10057590",
+   "span": 2190,
+   "c_bytes": 16866,
+   "path": "functions/0x10057590.c"
+  },
+  {
+   "address": "0x100590a0",
+   "name": "FUN_100590a0",
+   "span": 2183,
+   "c_bytes": 14761,
+   "path": "functions/0x100590a0.c"
+  },
+  {
+   "address": "0x1007e7d0",
+   "name": "FUN_1007e7d0",
+   "span": 2123,
+   "c_bytes": 18089,
+   "path": "functions/0x1007e7d0.c"
+  },
+  {
+   "address": "0x1013b180",
+   "name": "FUN_1013b180",
+   "span": 2099,
+   "c_bytes": 17647,
+   "path": "functions/0x1013b180.c"
+  },
+  {
+   "address": "0x100e6c40",
+   "name": "FUN_100e6c40",
+   "span": 2089,
+   "c_bytes": 9150,
+   "path": "functions/0x100e6c40.c"
+  },
+  {
+   "address": "0x1007fff0",
+   "name": "FUN_1007fff0",
+   "span": 2078,
+   "c_bytes": 15631,
+   "path": "functions/0x1007fff0.c"
+  },
+  {
+   "address": "0x10065d30",
+   "name": "FUN_10065d30",
+   "span": 2075,
+   "c_bytes": 22458,
+   "path": "functions/0x10065d30.c"
+  },
+  {
+   "address": "0x1014f630",
+   "name": "FUN_1014f630",
+   "span": 1976,
+   "c_bytes": 11978,
+   "path": "functions/0x1014f630.c"
+  },
+  {
+   "address": "0x100d5be0",
+   "name": "FUN_100d5be0",
+   "span": 1973,
+   "c_bytes": 19192,
+   "path": "functions/0x100d5be0.c"
+  },
+  {
+   "address": "0x1004bea6",
+   "name": "FUN_1004bea6",
+   "span": 1967,
+   "c_bytes": 18188,
+   "path": "functions/0x1004bea6.c"
+  },
+  {
+   "address": "0x10175930",
+   "name": "FUN_10175930",
+   "span": 1907,
+   "c_bytes": 12342,
+   "path": "functions/0x10175930.c"
+  },
+  {
+   "address": "0x10129580",
+   "name": "FUN_10129580",
+   "span": 1891,
+   "c_bytes": 15201,
+   "path": "functions/0x10129580.c"
+  },
+  {
+   "address": "0x1012b5a0",
+   "name": "FUN_1012b5a0",
+   "span": 1858,
+   "c_bytes": 15888,
+   "path": "functions/0x1012b5a0.c"
+  },
+  {
+   "address": "0x1005f410",
+   "name": "FUN_1005f410",
+   "span": 1789,
+   "c_bytes": 15036,
+   "path": "functions/0x1005f410.c"
+  },
+  {
+   "address": "0x100603a0",
+   "name": "FUN_100603a0",
+   "span": 1786,
+   "c_bytes": 16077,
+   "path": "functions/0x100603a0.c"
+  },
+  {
+   "address": "0x10053d70",
+   "name": "FUN_10053d70",
+   "span": 1775,
+   "c_bytes": 13381,
+   "path": "functions/0x10053d70.c"
+  }
+ ],
+ "byte_histogram": [
+  {
+   "lo": 0,
+   "hi": 64,
+   "count": 5963
+  },
+  {
+   "lo": 64,
+   "hi": 256,
+   "count": 2199
+  },
+  {
+   "lo": 256,
+   "hi": 1024,
+   "count": 1412
+  },
+  {
+   "lo": 1024,
+   "hi": 4096,
+   "count": 158
+  },
+  {
+   "lo": 4096,
+   "hi": 16384,
+   "count": 12
+  },
+  {
+   "lo": 16384,
+   "hi": 1073741824,
+   "count": 2
+  }
+ ],
+ "top_calls": [
+  [
+   "FUN_10064fe0",
+   3642
+  ],
+  [
+   "FUN_100f0f30",
+   1098
+  ],
+  [
+   "FUN_10037830",
+   1066
+  ],
+  [
+   "CONCAT31",
+   1052
+  ],
+  [
+   "FUN_100f2a70",
+   888
+  ],
+  [
+   "CONCAT11",
+   555
+  ],
+  [
+   "FUN_10066c70",
+   546
+  ],
+  [
+   "CONCAT44",
+   451
+  ],
+  [
+   "operator_new",
+   444
+  ],
+  [
+   "SUB321",
+   434
+  ],
+  [
+   "FUN_10122e80",
+   404
+  ],
+  [
+   "__invoke_watson",
+   378
+  ],
+  [
+   "block",
+   354
+  ],
+  [
+   "SUB161",
+   314
+  ],
+  [
+   "FUN_1003c8a0",
+   311
+  ],
+  [
+   "FUN_10036c20",
+   301
+  ],
+  [
+   "thunk_FUN_1003a080",
+   299
+  ],
+  [
+   "FUN_100f1325",
+   281
+  ],
+  [
+   "FUN_10080870",
+   261
+  ],
+  [
+   "FUN_100f263b",
+   240
+  ],
+  [
+   "FUN_1010c620",
+   220
+  ],
+  [
+   "FUN_100fcf89",
+   214
+  ],
+  [
+   "FID_conflict___assert",
+   213
+  ],
+  [
+   "FUN_1009f850",
+   210
+  ],
+  [
+   "__allmul",
+   204
+  ],
+  [
+   "CONCAT21",
+   201
+  ],
+  [
+   "FUN_10065150",
+   195
+  ],
+  [
+   "FUN_10097b00",
+   184
+  ],
+  [
+   "FUN_10081410",
+   171
+  ],
+  [
+   "_memset",
+   163
+  ],
+  [
+   "FUN_1003a080",
+   157
+  ],
+  [
+   "FUN_10065080",
+   143
+  ],
+  [
+   "FUN_1003f0c0",
+   136
+  ],
+  [
+   "FUN_100653f0",
+   133
+  ],
+  [
+   "FUN_1011cdd0",
+   120
+  ],
+  [
+   "FUN_1009ace0",
+   114
+  ],
+  [
+   "FUN_1009ad30",
+   113
+  ],
+  [
+   "FUN_10122ef0",
+   111
+  ],
+  [
+   "FUN_100f6746",
+   110
+  ],
+  [
+   "FUN_10121450",
+   108
+  ],
+  [
+   "FUN_1006c680",
+   106
+  ],
+  [
+   "FUN_10065040",
+   106
+  ],
+  [
+   "FUN_10065490",
+   103
+  ],
+  [
+   "FUN_100da1a0",
+   103
+  ],
+  [
+   "thunk_FUN_1010c620",
+   98
+  ],
+  [
+   "FUN_10049630",
+   96
+  ],
+  [
+   "LOCK",
+   95
+  ],
+  [
+   "UNLOCK",
+   95
+  ],
+  [
+   "FUN_100672d0",
+   93
+  ],
+  [
+   "FUN_10049180",
+   93
+  ],
+  [
+   "FUN_10066f40",
+   83
+  ],
+  [
+   "FUN_100679e0",
+   81
+  ],
+  [
+   "FUN_100672a0",
+   77
+  ],
+  [
+   "FUN_100695a0",
+   76
+  ],
+  [
+   "FUN_1011e910",
+   76
+  ],
+  [
+   "FUN_10065060",
+   75
+  ],
+  [
+   "FUN_10120a80",
+   75
+  ],
+  [
+   "guard_check_icall",
+   72
+  ],
+  [
+   "SUB41",
+   71
+  ],
+  [
+   "FUN_100bf610",
+   70
+  ],
+  [
+   "thunk_FUN_1004fa60",
+   68
+  ],
+  [
+   "FUN_100f66c7",
+   68
+  ],
+  [
+   "FUN_100657d0",
+   66
+  ],
+  [
+   "FUN_10124040",
+   64
+  ],
+  [
+   "FUN_1004fa60",
+   62
+  ],
+  [
+   "FUN_100b3e00",
+   62
+  ],
+  [
+   "FUN_10122ff0",
+   62
+  ],
+  [
+   "FUN_10077fa0",
+   61
+  ],
+  [
+   "FUN_10122ea0",
+   61
+  ],
+  [
+   "FUN_100401f0",
+   58
+  ],
+  [
+   "FUN_10064c80",
+   58
+  ],
+  [
+   "FUN_100bf110",
+   57
+  ],
+  [
+   "FUN_100bf730",
+   57
+  ],
+  [
+   "_memcpy_s",
+   56
+  ],
+  [
+   "FUN_10067ac0",
+   55
+  ],
+  [
+   "FUN_10121310",
+   55
+  ],
+  [
+   "_strncmp",
+   54
+  ],
+  [
+   "FUN_10120990",
+   54
+  ],
+  [
+   "FUN_100e2da0",
+   53
+  ],
+  [
+   "CARRY4",
+   52
+  ],
+  [
+   "FUN_10072f10",
+   51
+  ],
+  [
+   "FUN_10122db0",
+   51
+  ],
+  [
+   "GetLastError",
+   50
+  ],
+  [
+   "FUN_1003c890",
+   49
+  ],
+  [
+   "FUN_1004fde0",
+   49
+  ],
+  [
+   "FUN_10081440",
+   48
+  ],
+  [
+   "FUN_100480f0",
+   47
+  ],
+  [
+   "FUN_100bdbb0",
+   47
+  ],
+  [
+   "FUN_10112e68",
+   47
+  ],
+  [
+   "FUN_1006df90",
+   45
+  ],
+  [
+   "FUN_1003aa20",
+   45
+  ],
+  [
+   "FUN_10078010",
+   45
+  ],
+  [
+   "FUN_1010a50f",
+   45
+  ],
+  [
+   "FUN_10120660",
+   45
+  ],
+  [
+   "FUN_10069380",
+   44
+  ],
+  [
+   "FUN_100650e0",
+   44
+  ],
+  [
+   "FUN_10120f30",
+   43
+  ],
+  [
+   "FUN_1003f050",
+   42
+  ],
+  [
+   "___vcrt_getptd",
+   42
+  ],
+  [
+   "FUN_1010c830",
+   42
+  ]
+ ],
+ "top_strings": [
+  "False",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cegui-0.4.0-custom\\\\include\\\\CEGUISingleton.h",
+  "Window",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\sparsehash\\\\src\\\\sparsehash\\\\internal\\\\densehashtable.h",
+  "ms_Singleton",
+  "ios_base::badbit set",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cegui-0.4.0-custom\\\\src\\\\falagard\\\\CEGUIFalagard_xmlHandler.cpp",
+  "ios_base::failbit set",
+  "ios_base::eofbit set",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cegui-0.4.0-custom\\\\src\\\\elements\\\\CEGUIScrollablePane.cpp",
+  "Disabled",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cegui-0.4.0-custom\\\\src\\\\tinyxml\\\\tinyxmlparser.cpp",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cegui-0.4.0-custom\\\\src\\\\falagard\\\\CEGUIFalDimensions.cpp",
+  "pshinter",
+  "(channel) >= 0 && (channel) < INPUT_CHANNEL_COUNT",
+  "Normal",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\gui\\\\CGUI_Impl.h",
+  "l:0.000000 t:0.000000 r:0.000000 b:0.000000",
+  "d_value",
+  ".notdef",
+  "d_container != 0",
+  "w:0.000000 h:0.000000",
+  "1.000000",
+  "FFFFFFFF",
+  "tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF",
+  "LeftAligned",
+  "CGUI/Editbox",
+  "Index is out of range for CEGUI::String",
+  "!ms_Singleton",
+  "__auto_titlebar__",
+  "Ascending",
+  "Descending",
+  "RightAligned",
+  "Hover",
+  "(null)",
+  "{0.000000,0.000000}",
+  "{{0.000000,0.000000},{0.000000,0.000000}}",
+  "Width",
+  "ForceHorzScrollbar",
+  "ForceVertScrollbar",
+  "ReadOnly",
+  "NormalTextColour",
+  "FF000000",
+  "list too long",
+  "Index is out of range for this CEGUI::String",
+  "__auto_thumb__",
+  "Enabled",
+  "ItemRenderingArea",
+  "TextArea",
+  "ThumbTrackArea",
+  "Regular",
+  "VertCentred",
+  "Length for char array can not be \\'npos\\'",
+  "BottomAligned",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cegui-0.4.0-custom\\\\src\\\\tinyxml\\\\tinyxml.cpp",
+  "x:0.000000 y:0.000000",
+  "Height",
+  "Selected",
+  "Property to get/set the \\'always show\\' setting for the horizontal scroll bar of the list box.  Value is either \\\"True\\\" or \\\"False\\\".",
+  "Property to get/set the \\'always show\\' setting for the vertical scroll bar of the list box.  Value is either \\\"True\\\" or \\\"False\\\".",
+  "Property to get/set the colour used for rendering the selection highlight when the edit box is active.  Value is \\\"aarrggbb\\\" (hex).",
+  "Property to get/set the current carat index.  Value is \\\"[uint]\\\".",
+  "CaratIndex",
+  "Property to get/set the colour used for rendering the selection highlight when the edit box is inactive.  Value is \\\"aarrggbb\\\" (hex).",
+  "Property to get/set the the maximum allowed text length (as a count of code points).  Value is \\\"[uint]\\\".",
+  "Property to get/set the normal, unselected, text colour used for rendering text.  Value is \\\"aarrggbb\\\" (hex).",
+  "Property to get/set the length of the selection (as a count of the number of code points selected).  Value is \\\"[uint]\\\".",
+  "Property to get/set the zero based index of the selection start position within the text.  Value is \\\"[uint]\\\".",
+  "Property to get/set the colour used for rendering text within the selection area.  Value is \\\"aarrggbb\\\" (hex).",
+  "StepSize",
+  "SortDirection",
+  "Property to get/set the horizontal formatting mode.  Value is one of the HorzFormatting strings.",
+  "AbsoluteTabHeight",
+  "AbsoluteTabTextPadding",
+  "RelativeTabHeight",
+  "RelativeTabTextPadding",
+  "CGUI/MultiLineEditbox",
+  "ButtonBase",
+  "\\' already exists.",
+  "Centre",
+  "\\' via XML file.",
+  "HorzCentred",
+  "d_widgetlook != 0",
+  "Pushed",
+  "ItemListBase",
+  "MenuBase",
+  "PopupMenu",
+  "truetype",
+  "postscript-cmaps",
+  "Relative",
+  "Length for utf8 encoded string can not be \\'npos\\'",
+  "pos != end",
+  "settings.use_deleted() || num_deleted == 0",
+  "default-bold-small",
+  "core.dll",
+  "d_vertScrollbar != 0",
+  "d_horzScrollbar != 0",
+  "\\' is unknown.",
+  "ResourceGroup",
+  "WordWrapLeftAligned",
+  "WordWrapRightAligned",
+  "WordWrapJustified",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cegui-0.4.0-custom\\\\src\\\\tinyxml\\\\tinystr.h",
+  "CentreAligned",
+  "Menubar",
+  "ItemEntry",
+  "Italic",
+  "XPosition",
+  "YPosition",
+  "Property to get/set the sort setting of the list box.  Value is either \\\"True\\\" or \\\"False\\\".",
+  "Property to get/set the read-only setting for the Editbox.  Value is either \\\"True\\\" or \\\"False\\\".",
+  "Property to get/set the validation string Editbox.  Value is a text string.",
+  "ValidationString",
+  "ActiveSelectionColour",
+  "InactiveSelectionColour",
+  "MaxTextLength",
+  "SelectedTextColour",
+  "SelectionLength",
+  "SelectionStart",
+  "Property to get/set the setting for user moving of the column headers.  Value is either \\\"True\\\" or \\\"False\\\".",
+  "ColumnsMovable",
+  "Property to get/set the setting for user sizing of the column headers.  Value is either \\\"True\\\" or \\\"False\\\".",
+  "ColumnsSizable",
+  "RowSingle",
+  "Property to get/set the current sort column (via ID code).  Value is an unsigned integer number.",
+  "SortColumnID",
+  "Property to get/set the setting for for user modification of the sort column & direction.  Value is either \\\"True\\\" or \\\"False\\\".",
+  "SortSettingEnabled",
+  "BackgroundColours",
+  "HorzFormatting",
+  "Property to get/set the vertical formatting mode.  Value is one of the VertFormatting strings.",
+  "VertFormatting",
+  "Property to get/set the setting which controls whether the content pane will auto-size itself.  Value is either \\\"True\\\" or \\\"False\\\".",
+  "ContentPaneAutoSized",
+  "Property to get/set the current content area rectangle of the content pane.  Value is \\\"l:[float] t:[float] r:[float] b:[float]\\\" (where l is left, t is top, r is right, and b is bottom).",
+  "ContentArea",
+  "HorzStretched",
+  "Image",
+  "VertStretched",
+  "Property to get/set the colour used for rendering the caption text.  Value is \\\"aarrggbb\\\" (hex)."
+ ]
+}

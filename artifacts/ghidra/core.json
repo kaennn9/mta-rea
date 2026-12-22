@@ -1,0 +1,1005 @@
+{
+ "module": "core",
+ "functions_total": 12600,
+ "functions_written": 12189,
+ "code_bytes_span": 2160974,
+ "c_text_bytes": 48228413,
+ "top_functions": [
+  {
+   "address": "0x10014110",
+   "name": "FUN_10014110",
+   "span": 15933,
+   "c_bytes": 66066,
+   "path": "functions/0x10014110.c"
+  },
+  {
+   "address": "0x100d6020",
+   "name": "FUN_100d6020",
+   "span": 15744,
+   "c_bytes": 76922,
+   "path": "functions/0x100d6020.c"
+  },
+  {
+   "address": "0x100bdc00",
+   "name": "FUN_100bdc00",
+   "span": 15702,
+   "c_bytes": 94163,
+   "path": "functions/0x100bdc00.c"
+  },
+  {
+   "address": "0x1016e780",
+   "name": "FUN_1016e780",
+   "span": 11827,
+   "c_bytes": 51820,
+   "path": "functions/0x1016e780.c"
+  },
+  {
+   "address": "0x10066da0",
+   "name": "FUN_10066da0",
+   "span": 10494,
+   "c_bytes": 44159,
+   "path": "functions/0x10066da0.c"
+  },
+  {
+   "address": "0x10099ba0",
+   "name": "FUN_10099ba0",
+   "span": 10086,
+   "c_bytes": 46163,
+   "path": "functions/0x10099ba0.c"
+  },
+  {
+   "address": "0x100e7470",
+   "name": "FUN_100e7470",
+   "span": 10006,
+   "c_bytes": 46248,
+   "path": "functions/0x100e7470.c"
+  },
+  {
+   "address": "0x10069720",
+   "name": "FUN_10069720",
+   "span": 9924,
+   "c_bytes": 57928,
+   "path": "functions/0x10069720.c"
+  },
+  {
+   "address": "0x100c34b0",
+   "name": "FUN_100c34b0",
+   "span": 9703,
+   "c_bytes": 47445,
+   "path": "functions/0x100c34b0.c"
+  },
+  {
+   "address": "0x10169bb0",
+   "name": "FUN_10169bb0",
+   "span": 9193,
+   "c_bytes": 37391,
+   "path": "functions/0x10169bb0.c"
+  },
+  {
+   "address": "0x10071580",
+   "name": "FUN_10071580",
+   "span": 7812,
+   "c_bytes": 54924,
+   "path": "functions/0x10071580.c"
+  },
+  {
+   "address": "0x101f8d57",
+   "name": "FUN_101f8d57",
+   "span": 7564,
+   "c_bytes": 43013,
+   "path": "functions/0x101f8d57.c"
+  },
+  {
+   "address": "0x100dda90",
+   "name": "FUN_100dda90",
+   "span": 6819,
+   "c_bytes": 45567,
+   "path": "functions/0x100dda90.c"
+  },
+  {
+   "address": "0x1017da50",
+   "name": "FUN_1017da50",
+   "span": 6663,
+   "c_bytes": 27477,
+   "path": "functions/0x1017da50.c"
+  },
+  {
+   "address": "0x100ac2b0",
+   "name": "FUN_100ac2b0",
+   "span": 6444,
+   "c_bytes": 31714,
+   "path": "functions/0x100ac2b0.c"
+  },
+  {
+   "address": "0x1000ee80",
+   "name": "FUN_1000ee80",
+   "span": 6330,
+   "c_bytes": 57684,
+   "path": "functions/0x1000ee80.c"
+  },
+  {
+   "address": "0x100fee20",
+   "name": "FUN_100fee20",
+   "span": 6229,
+   "c_bytes": 31877,
+   "path": "functions/0x100fee20.c"
+  },
+  {
+   "address": "0x101dc190",
+   "name": "FUN_101dc190",
+   "span": 6013,
+   "c_bytes": 28645,
+   "path": "functions/0x101dc190.c"
+  },
+  {
+   "address": "0x101cfb80",
+   "name": "FUN_101cfb80",
+   "span": 5959,
+   "c_bytes": 44463,
+   "path": "functions/0x101cfb80.c"
+  },
+  {
+   "address": "0x101c0f10",
+   "name": "FUN_101c0f10",
+   "span": 5727,
+   "c_bytes": 21143,
+   "path": "functions/0x101c0f10.c"
+  },
+  {
+   "address": "0x10018490",
+   "name": "FUN_10018490",
+   "span": 5653,
+   "c_bytes": 30380,
+   "path": "functions/0x10018490.c"
+  },
+  {
+   "address": "0x10093510",
+   "name": "FUN_10093510",
+   "span": 5514,
+   "c_bytes": 26075,
+   "path": "functions/0x10093510.c"
+  },
+  {
+   "address": "0x1021d031",
+   "name": "FUN_1021d031",
+   "span": 5458,
+   "c_bytes": 38239,
+   "path": "functions/0x1021d031.c"
+  },
+  {
+   "address": "0x10115260",
+   "name": "FUN_10115260",
+   "span": 5249,
+   "c_bytes": 35632,
+   "path": "functions/0x10115260.c"
+  },
+  {
+   "address": "0x1013af70",
+   "name": "FUN_1013af70",
+   "span": 5222,
+   "c_bytes": 33123,
+   "path": "functions/0x1013af70.c"
+  },
+  {
+   "address": "0x100d1e50",
+   "name": "FUN_100d1e50",
+   "span": 5203,
+   "c_bytes": 30991,
+   "path": "functions/0x100d1e50.c"
+  },
+  {
+   "address": "0x10007cb0",
+   "name": "FUN_10007cb0",
+   "span": 5187,
+   "c_bytes": 27262,
+   "path": "functions/0x10007cb0.c"
+  },
+  {
+   "address": "0x10023b30",
+   "name": "FUN_10023b30",
+   "span": 5045,
+   "c_bytes": 31291,
+   "path": "functions/0x10023b30.c"
+  },
+  {
+   "address": "0x101f17c1",
+   "name": "FUN_101f17c1",
+   "span": 4928,
+   "c_bytes": 60140,
+   "path": "functions/0x101f17c1.c"
+  },
+  {
+   "address": "0x100d02c0",
+   "name": "FUN_100d02c0",
+   "span": 4926,
+   "c_bytes": 29457,
+   "path": "functions/0x100d02c0.c"
+  },
+  {
+   "address": "0x101dde10",
+   "name": "FUN_101dde10",
+   "span": 4849,
+   "c_bytes": 34172,
+   "path": "functions/0x101dde10.c"
+  },
+  {
+   "address": "0x101cc8e0",
+   "name": "FUN_101cc8e0",
+   "span": 4841,
+   "c_bytes": 19976,
+   "path": "functions/0x101cc8e0.c"
+  },
+  {
+   "address": "0x100504e0",
+   "name": "FUN_100504e0",
+   "span": 4827,
+   "c_bytes": 27209,
+   "path": "functions/0x100504e0.c"
+  },
+  {
+   "address": "0x10126710",
+   "name": "FUN_10126710",
+   "span": 4814,
+   "c_bytes": 29972,
+   "path": "functions/0x10126710.c"
+  },
+  {
+   "address": "0x100fcda0",
+   "name": "FUN_100fcda0",
+   "span": 4762,
+   "c_bytes": 29424,
+   "path": "functions/0x100fcda0.c"
+  },
+  {
+   "address": "0x10155c20",
+   "name": "FUN_10155c20",
+   "span": 4604,
+   "c_bytes": 34396,
+   "path": "functions/0x10155c20.c"
+  },
+  {
+   "address": "0x100fa0a0",
+   "name": "FUN_100fa0a0",
+   "span": 4530,
+   "c_bytes": 26073,
+   "path": "functions/0x100fa0a0.c"
+  },
+  {
+   "address": "0x10192010",
+   "name": "FUN_10192010",
+   "span": 4522,
+   "c_bytes": 28237,
+   "path": "functions/0x10192010.c"
+  },
+  {
+   "address": "0x101bc950",
+   "name": "FUN_101bc950",
+   "span": 4509,
+   "c_bytes": 18881,
+   "path": "functions/0x101bc950.c"
+  },
+  {
+   "address": "0x1016c2b0",
+   "name": "FUN_1016c2b0",
+   "span": 4494,
+   "c_bytes": 28613,
+   "path": "functions/0x1016c2b0.c"
+  },
+  {
+   "address": "0x101018e0",
+   "name": "FUN_101018e0",
+   "span": 4482,
+   "c_bytes": 28794,
+   "path": "functions/0x101018e0.c"
+  },
+  {
+   "address": "0x1005d2a0",
+   "name": "FUN_1005d2a0",
+   "span": 4447,
+   "c_bytes": 23485,
+   "path": "functions/0x1005d2a0.c"
+  },
+  {
+   "address": "0x1007a820",
+   "name": "FUN_1007a820",
+   "span": 4440,
+   "c_bytes": 27169,
+   "path": "functions/0x1007a820.c"
+  },
+  {
+   "address": "0x1000b000",
+   "name": "FUN_1000b000",
+   "span": 4420,
+   "c_bytes": 29139,
+   "path": "functions/0x1000b000.c"
+  },
+  {
+   "address": "0x101c59f0",
+   "name": "FUN_101c59f0",
+   "span": 4349,
+   "c_bytes": 15920,
+   "path": "functions/0x101c59f0.c"
+  },
+  {
+   "address": "0x10024ef0",
+   "name": "FUN_10024ef0",
+   "span": 4314,
+   "c_bytes": 19349,
+   "path": "functions/0x10024ef0.c"
+  },
+  {
+   "address": "0x100c1e50",
+   "name": "FUN_100c1e50",
+   "span": 4295,
+   "c_bytes": 28877,
+   "path": "functions/0x100c1e50.c"
+  },
+  {
+   "address": "0x10001ea0",
+   "name": "FUN_10001ea0",
+   "span": 4294,
+   "c_bytes": 14205,
+   "path": "functions/0x10001ea0.c"
+  },
+  {
+   "address": "0x10020630",
+   "name": "FUN_10020630",
+   "span": 4284,
+   "c_bytes": 26293,
+   "path": "functions/0x10020630.c"
+  },
+  {
+   "address": "0x100c5aa4",
+   "name": "FUN_100c5aa4",
+   "span": 4244,
+   "c_bytes": 31013,
+   "path": "functions/0x100c5aa4.c"
+  },
+  {
+   "address": "0x100a6be0",
+   "name": "FUN_100a6be0",
+   "span": 4183,
+   "c_bytes": 28365,
+   "path": "functions/0x100a6be0.c"
+  },
+  {
+   "address": "0x101bff00",
+   "name": "FUN_101bff00",
+   "span": 4102,
+   "c_bytes": 20544,
+   "path": "functions/0x101bff00.c"
+  },
+  {
+   "address": "0x100ea340",
+   "name": "FUN_100ea340",
+   "span": 4094,
+   "c_bytes": 27404,
+   "path": "functions/0x100ea340.c"
+  },
+  {
+   "address": "0x10129f70",
+   "name": "FUN_10129f70",
+   "span": 3998,
+   "c_bytes": 26273,
+   "path": "functions/0x10129f70.c"
+  },
+  {
+   "address": "0x100f1b10",
+   "name": "FUN_100f1b10",
+   "span": 3919,
+   "c_bytes": 27489,
+   "path": "functions/0x100f1b10.c"
+  },
+  {
+   "address": "0x1012b070",
+   "name": "FUN_1012b070",
+   "span": 3895,
+   "c_bytes": 23766,
+   "path": "functions/0x1012b070.c"
+  },
+  {
+   "address": "0x10045370",
+   "name": "FUN_10045370",
+   "span": 3846,
+   "c_bytes": 23276,
+   "path": "functions/0x10045370.c"
+  },
+  {
+   "address": "0x10127ee0",
+   "name": "FUN_10127ee0",
+   "span": 3824,
+   "c_bytes": 25516,
+   "path": "functions/0x10127ee0.c"
+  },
+  {
+   "address": "0x100268b0",
+   "name": "FUN_100268b0",
+   "span": 3780,
+   "c_bytes": 19383,
+   "path": "functions/0x100268b0.c"
+  },
+  {
+   "address": "0x100ef8f0",
+   "name": "FUN_100ef8f0",
+   "span": 3771,
+   "c_bytes": 24969,
+   "path": "functions/0x100ef8f0.c"
+  }
+ ],
+ "byte_histogram": [
+  {
+   "lo": 0,
+   "hi": 64,
+   "count": 8443
+  },
+  {
+   "lo": 64,
+   "hi": 256,
+   "count": 1865
+  },
+  {
+   "lo": 256,
+   "hi": 1024,
+   "count": 1409
+  },
+  {
+   "lo": 1024,
+   "hi": 4096,
+   "count": 420
+  },
+  {
+   "lo": 4096,
+   "hi": 16384,
+   "count": 52
+  },
+  {
+   "lo": 16384,
+   "hi": 1073741824,
+   "count": 0
+  }
+ ],
+ "top_calls": [
+  [
+   "thunk_FUN_1000d610",
+   5212
+  ],
+  [
+   "FUN_101edb6b",
+   4749
+  ],
+  [
+   "__invoke_watson",
+   2399
+  ],
+  [
+   "FUN_10006340",
+   1673
+  ],
+  [
+   "FUN_1000d610",
+   1626
+  ],
+  [
+   "CONCAT31",
+   1287
+  ],
+  [
+   "FID_conflict___assert",
+   1186
+  ],
+  [
+   "CONCAT44",
+   845
+  ],
+  [
+   "block",
+   596
+  ],
+  [
+   "FUN_101f0250",
+   591
+  ],
+  [
+   "SUB321",
+   589
+  ],
+  [
+   "FUN_10006bf0",
+   577
+  ],
+  [
+   "FUN_10007370",
+   574
+  ],
+  [
+   "operator_new",
+   516
+  ],
+  [
+   "FUN_1000d580",
+   461
+  ],
+  [
+   "_memset",
+   433
+  ],
+  [
+   "SUB161",
+   408
+  ],
+  [
+   "FUN_10006b40",
+   373
+  ],
+  [
+   "FUN_10006260",
+   338
+  ],
+  [
+   "LOCK",
+   314
+  ],
+  [
+   "UNLOCK",
+   314
+  ],
+  [
+   "FUN_1000d800",
+   311
+  ],
+  [
+   "CONCAT11",
+   294
+  ],
+  [
+   "builtin_strncpy",
+   286
+  ],
+  [
+   "FUN_100074a0",
+   274
+  ],
+  [
+   "FUN_101fcd59",
+   268
+  ],
+  [
+   "FUN_100073e0",
+   239
+  ],
+  [
+   "FUN_10211a30",
+   227
+  ],
+  [
+   "FUN_10032610",
+   194
+  ],
+  [
+   "FUN_10045360",
+   164
+  ],
+  [
+   "FUN_10020530",
+   151
+  ],
+  [
+   "FUN_1000daf0",
+   148
+  ],
+  [
+   "FUN_101f451b",
+   135
+  ],
+  [
+   "FUN_100076f0",
+   134
+  ],
+  [
+   "FUN_10059290",
+   133
+  ],
+  [
+   "__allmul",
+   120
+  ],
+  [
+   "FUN_100630c0",
+   119
+  ],
+  [
+   "FUN_10007a50",
+   116
+  ],
+  [
+   "thunk_FUN_10211a30",
+   113
+  ],
+  [
+   "__alldiv",
+   111
+  ],
+  [
+   "guard_check_icall",
+   105
+  ],
+  [
+   "FUN_1002d5c0",
+   104
+  ],
+  [
+   "GetLastError",
+   101
+  ],
+  [
+   "FUN_10005d30",
+   98
+  ],
+  [
+   "FUN_1000d670",
+   96
+  ],
+  [
+   "CARRY4",
+   92
+  ],
+  [
+   "CONCAT13",
+   92
+  ],
+  [
+   "FUN_101edd40",
+   90
+  ],
+  [
+   "FUN_10030a60",
+   90
+  ],
+  [
+   "FUN_101eec93",
+   89
+  ],
+  [
+   "CONCAT12",
+   86
+  ],
+  [
+   "FUN_10071540",
+   86
+  ],
+  [
+   "FUN_1018d520",
+   84
+  ],
+  [
+   "FUN_10116880",
+   83
+  ],
+  [
+   "FUN_1018dc30",
+   82
+  ],
+  [
+   "FUN_10052520",
+   80
+  ],
+  [
+   "FUN_100746a0",
+   78
+  ],
+  [
+   "CONCAT21",
+   77
+  ],
+  [
+   "FUN_1019faf0",
+   77
+  ],
+  [
+   "FUN_10188750",
+   76
+  ],
+  [
+   "FUN_1018bc90",
+   73
+  ],
+  [
+   "FUN_101e90c0",
+   72
+  ],
+  [
+   "FUN_101ee520",
+   72
+  ],
+  [
+   "FUN_101ee4cf",
+   72
+  ],
+  [
+   "FUN_1018d9d0",
+   72
+  ],
+  [
+   "FUN_10044380",
+   71
+  ],
+  [
+   "SUB41",
+   71
+  ],
+  [
+   "FUN_10021970",
+   70
+  ],
+  [
+   "FUN_101f449c",
+   70
+  ],
+  [
+   "FUN_1012cc60",
+   67
+  ],
+  [
+   "FUN_100059f0",
+   66
+  ],
+  [
+   "thunk_FUN_10044380",
+   66
+  ],
+  [
+   "FUN_101e5f70",
+   66
+  ],
+  [
+   "FUN_101e8f22",
+   65
+  ],
+  [
+   "FUN_101efdf4",
+   64
+  ],
+  [
+   "FUN_101fca00",
+   63
+  ],
+  [
+   "FUN_101176a0",
+   62
+  ],
+  [
+   "FUN_10051cd0",
+   61
+  ],
+  [
+   "unget",
+   61
+  ],
+  [
+   "FUN_1018d330",
+   60
+  ],
+  [
+   "FUN_101995a0",
+   60
+  ],
+  [
+   "FUN_101ee28c",
+   57
+  ],
+  [
+   "FUN_10005cc0",
+   57
+  ],
+  [
+   "FUN_10005ca0",
+   57
+  ],
+  [
+   "CONCAT22",
+   57
+  ],
+  [
+   "FUN_1020432e",
+   57
+  ],
+  [
+   "FUN_10003bc0",
+   56
+  ],
+  [
+   "FUN_100232d0",
+   56
+  ],
+  [
+   "swi",
+   56
+  ],
+  [
+   "FUN_100992f0",
+   56
+  ],
+  [
+   "_memcpy_s",
+   56
+  ],
+  [
+   "FUN_1004d490",
+   55
+  ],
+  [
+   "FUN_101e6090",
+   54
+  ],
+  [
+   "FUN_1002e140",
+   53
+  ],
+  [
+   "CloseHandle",
+   53
+  ],
+  [
+   "FUN_10082310",
+   53
+  ],
+  [
+   "FUN_1020f76f",
+   52
+  ],
+  [
+   "FUN_10005cd0",
+   51
+  ],
+  [
+   "FUN_100361d0",
+   51
+  ],
+  [
+   "FUN_1002b920",
+   50
+  ]
+ ],
+ "top_strings": [
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\sdk\\\\CSingleton.h",
+  "m_pSingleton",
+  "diagnostics",
+  "CrashHandler: ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\discord-rpc\\\\discord\\\\thirdparty\\\\rapidjson\\\\include\\\\rapidjson\\\\document.h",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\core\\\\Graphics\\\\CRenderItem.EffectParameters.cpp",
+  "IsObject()",
+  "ios_base::badbit set",
+  "ios_base::failbit set",
+  "ios_base::eofbit set",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\sparsehash\\\\src\\\\sparsehash\\\\internal\\\\densehashtable.h",
+  "mouse1",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\discord-rpc\\\\discord\\\\thirdparty\\\\rapidjson\\\\include\\\\rapidjson\\\\reader.h",
+  "last-dump-extra",
+  "list too long",
+  "[DEBUG]",
+  "last-dump-save",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Shared\\\\sdk\\\\SharedUtil.Win32Utf8FileHooks.hpp",
+  "Kernel32.dll",
+  "!HasParseError()",
+  "default-bold-small",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\discord-rpc\\\\discord\\\\thirdparty\\\\rapidjson\\\\include\\\\rapidjson\\\\internal\\\\stack.h",
+  "!m_pSingleton",
+  "locale",
+  " [%s]",
+  "default-normal",
+  "out of memory",
+  "ProcessResponse",
+  "false",
+  "Error",
+  "Download",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\core\\\\CVersionUpdater.cpp",
+  "invalid",
+  "borderless_apply_windowed",
+  "NtQueryVirtualMemory",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\discord-rpc\\\\discord\\\\thirdparty\\\\rapidjson\\\\include\\\\rapidjson\\\\writer.h",
+  "C++ TERMINATE: ",
+  "ReleaseInterface",
+  "%s: skipping Release on invalid COM pointer %p",
+  "ptr >= bufstart",
+  "(uchar*)ptr + ptrsize <= (uchar*)bufstart + bufsize",
+  "dst_ != 0",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\discord-rpc\\\\discord\\\\thirdparty\\\\rapidjson\\\\include\\\\rapidjson\\\\stream.h",
+  "classic_controls",
+  "borderless_gamma_power",
+  "borderless_brightness_scale",
+  "borderless_contrast_scale",
+  "borderless_saturation_scale",
+  "borderless_gamma_enabled",
+  "borderless_brightness_enabled",
+  "borderless_contrast_enabled",
+  "borderless_saturation_enabled",
+  "borderless_apply_fullscreen",
+  "nvhacks",
+  "priority",
+  "_UseCrashDumpPostContent: ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Shared\\\\sdk\\\\SharedUtil.Misc.h",
+  "(null)",
+  "steer_with_mouse",
+  "update_build_type",
+  "unknown",
+  "last-dump-complete",
+  "Unknown",
+  "%.2fx",
+  "    Adapter:%d  DeviceType:%d  BehaviorFlags:0x%x\\n    BackBufferWidth:%d  Height:%d  Format:%d  Count:%d\\n    MultiSampleType:%d  Quality:%d\\n    SwapEffect:%d  Windowed:%d  EnableAutoDepthStencil:%d",
+  "MousePassThroughEnabled",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\discord-rpc\\\\discord\\\\thirdparty\\\\rapidjson\\\\include\\\\rapidjson\\\\allocators.h",
+  "volumetric_shadows",
+  "hud_match_aspect_ratio",
+  "dynamic_ped_shadows",
+  "vertical_aim_sensitivity",
+  "mute_master_when_minimized",
+  "mute_sfx_when_minimized",
+  "mute_radio_when_minimized",
+  "mute_mta_when_minimized",
+  "mute_voice_when_minimized",
+  "allow_discord_rpc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\core\\\\CCompressorJobQueue.cpp",
+  "Default",
+  "0123456789ABCDEF",
+  "streaming_memory",
+  "module-bases-chunks",
+  "========================================\\n",
+  "ExceptionInfo: ",
+  "last-dump-load-retry",
+  "!m_pD3DTexture",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\core\\\\ServerBrowser\\\\CServerList.cpp",
+  "chat_input_color",
+  "chat_input_text_color",
+  "chat_line_fade_out",
+  "chat_position_offset_x",
+  "chat_position_offset_y",
+  "chat_position_horizontal",
+  "chat_position_vertical",
+  "chat_text_alignment",
+  "progress_animation",
+  "tyre_smoke_enabled",
+  "high_detail_vehicles",
+  "high_detail_peds",
+  "corona_reflections",
+  "allow_screen_upload",
+  "process_priority",
+  "process_dpi_aware",
+  "discord_rpc_share_data",
+  "browser_enable_gpu",
+  "core.dll",
+  "d3d9.dll",
+  "0x%llX",
+  "last-crash-reason",
+  "current_skin",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\core\\\\CModelCacheManager.cpp",
+  "!IsMainThread()",
+  "ReplaceInterface: skipping Release on stale COM pointer %p",
+  "var.iSize == 1",
+  "NtDelayExecution",
+  "GetSize() >= sizeof(T)",
+  "chat_text_outline",
+  "chat_css_style_text",
+  "chat_css_style_background",
+  "chat_nickcompletion",
+  "password",
+  "update_auto_install",
+  "fast_clothes_loading",
+  "display_windowed",
+  "borderless_enable_srgb",
+  "show_unsafe_resolutions",
+  "browser_remote_websites",
+  "browser_remote_javascript",
+  "discord_rpc_share_data_firsttime",
+  "process_cpu_affinity",
+  "ask_before_disconnect",
+  "allow_steam_client",
+  "display_resolution",
+  "server",
+  "kernel32.dll",
+  "Default 2023",
+  "watchdog",
+  "1.6.50",
+  "NotificationsDummy",
+  "ProcessResponse.update"
+ ]
+}

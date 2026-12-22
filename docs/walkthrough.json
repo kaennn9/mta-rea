@@ -1,0 +1,148 @@
+{
+ "phases": [
+  {
+   "phase": "1",
+   "title": "Launcher boot \u2014 Multi Theft Auto.exe (pid 5232)",
+   "window": [
+    31401.003,
+    31410.695
+   ],
+   "image_loads": 107,
+   "app_images": [
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\Multi Theft Auto.exe",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\loader.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\netc.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\pthread.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\xinput1_3.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\core.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\xinput1_3.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\pthread.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\D3DX9_42.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\netc.dll"
+   ],
+   "file_creates": 3877,
+   "registry_ops": 21695,
+   "interesting_keys": 31,
+   "network_rows": 0
+  },
+  {
+   "phase": "2",
+   "title": "Game start \u2014 gta_sa.exe (pid 8484)",
+   "window": [
+    31410.695,
+    31414.015
+   ],
+   "image_loads": 123,
+   "app_images": [
+    "C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\gta_sa.exe",
+    "C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\mtasa.dll",
+    "C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\vorbisFile.dll",
+    "C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\eax.dll",
+    "C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\ogg.dll",
+    "C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\vorbis.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\netc.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\pthread.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\core.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\D3DX9_42.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\xinput1_3.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\xmll.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\core.dll"
+   ],
+   "file_creates": 933,
+   "registry_ops": 7206,
+   "interesting_keys": 20,
+   "network_rows": 0
+  },
+  {
+   "phase": "3",
+   "title": "Runtime + helper \u2014 wow64_helper.exe (pid 13240)",
+   "window": [
+    31414.015,
+    31417.106
+   ],
+   "image_loads": 51,
+   "app_images": [
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\wow64_helper.exe",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\libwow64.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\netc.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\game_sa.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\multiplayer_sa.dll",
+    "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\cgui.dll"
+   ],
+   "file_creates": 1061,
+   "registry_ops": 7710,
+   "interesting_keys": 9,
+   "network_rows": 0
+  },
+  {
+   "phase": "4",
+   "title": "Teardown",
+   "window": [
+    31417.106,
+    31418.309
+   ],
+   "image_loads": 1,
+   "app_images": [],
+   "file_creates": 23,
+   "registry_ops": 236,
+   "interesting_keys": 8,
+   "network_rows": 0
+  }
+ ],
+ "processes": [
+  {
+   "ts": "08:43:21.003",
+   "event": "Start",
+   "pid": "5232",
+   "ppid": "11276",
+   "image": "Multi Theft Auto.exe",
+   "cmdline": "\"C:\\Program Files (x86)\\MTA San Andreas 1.6\\Multi Theft Auto.exe\"",
+   "exit": ""
+  },
+  {
+   "ts": "08:43:30.695",
+   "event": "Start",
+   "pid": "8484",
+   "ppid": "5232",
+   "image": "gta_sa.exe",
+   "cmdline": "\"C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\gta_sa.exe\"",
+   "exit": ""
+  },
+  {
+   "ts": "08:43:34.015",
+   "event": "Start",
+   "pid": "13240",
+   "ppid": "8484",
+   "image": "wow64_helper.exe",
+   "cmdline": "\"mta\\wow64_helper.exe\" BF=2276&BM=2272&CR=2268&SR=2264",
+   "exit": ""
+  },
+  {
+   "ts": "08:43:37.106",
+   "event": "End",
+   "pid": "8484",
+   "ppid": "-1",
+   "image": "gta_sa.exe",
+   "cmdline": "\"C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\gta_sa.exe\"",
+   "exit": "0"
+  },
+  {
+   "ts": "08:43:37.167",
+   "event": "End",
+   "pid": "5232",
+   "ppid": "-1",
+   "image": "Multi Theft Auto.exe",
+   "cmdline": "\"C:\\Program Files (x86)\\MTA San Andreas 1.6\\Multi Theft Auto.exe\"",
+   "exit": "0"
+  },
+  {
+   "ts": "08:43:37.309",
+   "event": "End",
+   "pid": "13240",
+   "ppid": "-1",
+   "image": "wow64_helper.exe",
+   "cmdline": "\"mta\\wow64_helper.exe\" BF=2276&BM=2272&CR=2268&SR=2264",
+   "exit": "0"
+  }
+ ]
+}

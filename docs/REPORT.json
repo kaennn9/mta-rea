@@ -1,0 +1,1551 @@
+{
+ "generated": "2026-12-22T06:31:23Z",
+ "trace_tag": "launch01",
+ "inventory": {
+  "files": 815,
+  "bytes": 354344451,
+  "pe": 54,
+  "machine": {
+   "i386": 52,
+   "x64": 2
+  }
+ },
+ "dynamic": {
+  "process_events": [
+   {
+    "ts": "08:43:21.003",
+    "event": "Start",
+    "pid": "5232",
+    "ppid": "11276",
+    "image": "Multi Theft Auto.exe",
+    "cmdline": "\"C:\\Program Files (x86)\\MTA San Andreas 1.6\\Multi Theft Auto.exe\"",
+    "exit": ""
+   },
+   {
+    "ts": "08:43:30.695",
+    "event": "Start",
+    "pid": "8484",
+    "ppid": "5232",
+    "image": "gta_sa.exe",
+    "cmdline": "\"C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\gta_sa.exe\"",
+    "exit": ""
+   },
+   {
+    "ts": "08:43:34.015",
+    "event": "Start",
+    "pid": "13240",
+    "ppid": "8484",
+    "image": "wow64_helper.exe",
+    "cmdline": "\"mta\\wow64_helper.exe\" BF=2276&BM=2272&CR=2268&SR=2264",
+    "exit": ""
+   },
+   {
+    "ts": "08:43:37.106",
+    "event": "End",
+    "pid": "8484",
+    "ppid": "-1",
+    "image": "gta_sa.exe",
+    "cmdline": "\"C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\gta_sa.exe\"",
+    "exit": "0"
+   },
+   {
+    "ts": "08:43:37.167",
+    "event": "End",
+    "pid": "5232",
+    "ppid": "-1",
+    "image": "Multi Theft Auto.exe",
+    "cmdline": "\"C:\\Program Files (x86)\\MTA San Andreas 1.6\\Multi Theft Auto.exe\"",
+    "exit": "0"
+   },
+   {
+    "ts": "08:43:37.309",
+    "event": "End",
+    "pid": "13240",
+    "ppid": "-1",
+    "image": "wow64_helper.exe",
+    "cmdline": "\"mta\\wow64_helper.exe\" BF=2276&BM=2272&CR=2268&SR=2264",
+    "exit": "0"
+   }
+  ],
+  "loads": 282,
+  "distinct_paths": 1374,
+  "file_open_events": 5894,
+  "areas": [
+   [
+    "MTA install",
+    423
+   ],
+   [
+    "Windows",
+    377
+   ],
+   [
+    "GTA:SA install",
+    317
+   ],
+   [
+    "User AppData",
+    77
+   ],
+   [
+    "other",
+    76
+   ],
+   [
+    "MTA ProgramData",
+    69
+   ],
+   [
+    "Program Files",
+    29
+   ],
+   [
+    "GTA user files",
+    5
+   ],
+   [
+    "Device",
+    1
+   ]
+  ],
+  "registry_keys": 519,
+  "registry_ops": 36847,
+  "network_rows": 8060,
+  "named_handles": 0,
+  "in_tree_images_loaded": [
+   "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\D3DX9_42.dll",
+   "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\cgui.dll",
+   "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\core.dll",
+   "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\game_sa.dll",
+   "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\libwow64.dll",
+   "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\loader.dll",
+   "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\multiplayer_sa.dll",
+   "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\netc.dll",
+   "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\pthread.dll",
+   "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\wow64_helper.exe",
+   "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\xinput1_3.dll",
+   "C:\\Program Files (x86)\\MTA San Andreas 1.6\\MTA\\xmll.dll",
+   "C:\\Program Files (x86)\\MTA San Andreas 1.6\\Multi Theft Auto.exe",
+   "C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\eax.dll",
+   "C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\gta_sa.exe",
+   "C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\mtasa.dll",
+   "C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\ogg.dll",
+   "C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\vorbis.dll",
+   "C:\\ProgramData\\MTA San Andreas All\\1.6\\GTA San Andreas\\vorbisFile.dll"
+  ],
+  "mta_registry_keys": [
+   [
+    "Software\\Multi Theft Auto: San Andreas All\\1.6\\Settings\\general",
+    674
+   ],
+   [
+    "Software\\Multi Theft Auto: San Andreas All\\1.6\\Settings\\diagnostics",
+    527
+   ],
+   [
+    "Software\\Multi Theft Auto: San Andreas All\\1.6\\Settings\\watchdog",
+    180
+   ],
+   [
+    "AppID\\gta_sa.exe",
+    171
+   ],
+   [
+    "AppID\\Multi Theft Auto.exe",
+    157
+   ],
+   [
+    "Software\\Multi Theft Auto: San Andreas All\\1.6\\Settings\\nvhacks",
+    85
+   ],
+   [
+    "\\REGISTRY\\MACHINE\\Software\\WOW6432Node\\Multi Theft Auto: San Andreas All\\1.6\\Settings\\diagnostics",
+    55
+   ],
+   [
+    "Software\\Multi Theft Auto: San Andreas All\\1.6",
+    44
+   ],
+   [
+    "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Image File Execution Options\\gta_sa.exe",
+    25
+   ],
+   [
+    "\\REGISTRY\\MACHINE\\Software\\WOW6432Node\\Multi Theft Auto: San Andreas All\\1.6\\Settings\\general",
+    20
+   ],
+   [
+    "Software\\Multi Theft Auto: San Andreas All\\Common",
+    17
+   ],
+   [
+    "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Image File Execution Options\\Multi Theft Auto.exe",
+    15
+   ],
+   [
+    "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Image File Execution Options\\Multi Theft Auto_d.exe",
+    15
+   ],
+   [
+    "Software\\Multi Theft Auto: San Andreas All\\Common\\diagnostics",
+    14
+   ],
+   [
+    "\\REGISTRY\\MACHINE\\Software\\WOW6432Node\\Multi Theft Auto: San Andreas All\\1.6\\Settings\\watchdog",
+    13
+   ],
+   [
+    "\\REGISTRY\\MACHINE\\Software\\WOW6432Node\\Multi Theft Auto: San Andreas All\\1.6\\Settings\\nvhacks",
+    11
+   ],
+   [
+    "Software\\Multi Theft Auto: San Andreas All\\1.6\\testkeypath",
+    9
+   ],
+   [
+    "Applications\\gta_sa.exe",
+    8
+   ],
+   [
+    "gta_sa.exe",
+    8
+   ],
+   [
+    "Software\\Multi Theft Auto: San Andreas All\\1.5",
+    7
+   ],
+   [
+    "\\REGISTRY\\MACHINE\\Software\\WOW6432Node\\Multi Theft Auto: San Andreas All\\1.6",
+    6
+   ],
+   [
+    "System\\CurrentControlSet\\Control\\MediaResources\\DirectSound\\Application Compatibility\\GTA_SA.EXE437101CA00DB7A00\\",
+    5
+   ],
+   [
+    "GTA_SA.EXE437101CA00DB7A00",
+    5
+   ],
+   [
+    "Multi Theft Auto.exe",
+    4
+   ],
+   [
+    "SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting\\LocalDumps\\gta_sa.exe",
+    4
+   ],
+   [
+    "SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting\\LocalDumps\\Multi Theft Auto.exe",
+    3
+   ],
+   [
+    "\\REGISTRY\\MACHINE\\Software\\WOW6432Node\\Multi Theft Auto: San Andreas All\\Common",
+    1
+   ],
+   [
+    "\\REGISTRY\\MACHINE\\Software\\WOW6432Node\\Multi Theft Auto: San Andreas All\\1.6\\testkeypath",
+    1
+   ]
+  ]
+ },
+ "static": {
+  "modules": 54,
+  "in_tree_edges": 38
+ },
+ "decompiled": {
+  "ceflauncher": {
+   "functions_total": 570,
+   "functions_written": 506,
+   "code_bytes_span": 50024,
+   "c_text_bytes": 1731528,
+   "top_calls": [
+    [
+     "FUN_00406220",
+     114
+    ],
+    [
+     "FUN_004061a9",
+     56
+    ],
+    [
+     "guard_check_icall",
+     47
+    ],
+    [
+     "CONCAT31",
+     47
+    ],
+    [
+     "___vcrt_getptd",
+     44
+    ],
+    [
+     "LOCK",
+     41
+    ],
+    [
+     "UNLOCK",
+     41
+    ],
+    [
+     "CONCAT44",
+     39
+    ],
+    [
+     "SUB321",
+     31
+    ],
+    [
+     "GetLastError",
+     26
+    ],
+    [
+     "FUN_004045f3",
+     24
+    ],
+    [
+     "___acrt_unlock",
+     22
+    ],
+    [
+     "___acrt_lock",
+     21
+    ],
+    [
+     "block",
+     18
+    ],
+    [
+     "FUN_0040586b",
+     18
+    ]
+   ],
+   "top_strings": [
+    "log10",
+    "api-ms-",
+    "FlsAlloc",
+    "FlsFree",
+    "FlsGetValue",
+    "FlsSetValue",
+    "InitializeCriticalSectionEx",
+    "AreFileApisANSI",
+    "LCMapStringEx",
+    "LocaleNameToLCID",
+    "AppPolicyGetProcessTerminationMethod",
+    "FlsGetValue2",
+    "bad function call",
+    "Unknown exception",
+    "bad exception",
+    "mscoree.dll",
+    "CorExitProcess",
+    "en-US",
+    "ja-JP",
+    "zh-CN",
+    "ko-KR",
+    "zh-TW",
+    "ext-ms-",
+    "CONOUT$"
+   ]
+  },
+  "ceflauncher_dll": {
+   "functions_total": 4270,
+   "functions_written": 4135,
+   "code_bytes_span": 596700,
+   "c_text_bytes": 15246651,
+   "top_calls": [
+    [
+     "FUN_1000f000",
+     2466
+    ],
+    [
+     "FUN_10001ff0",
+     1346
+    ],
+    [
+     "FUN_1000ee40",
+     1089
+    ],
+    [
+     "FUN_1000ef40",
+     983
+    ],
+    [
+     "FUN_1000f240",
+     967
+    ],
+    [
+     "FUN_10015db0",
+     779
+    ],
+    [
+     "CONCAT31",
+     554
+    ],
+    [
+     "FUN_10075827",
+     545
+    ],
+    [
+     "operator_new",
+     353
+    ],
+    [
+     "SUB321",
+     310
+    ],
+    [
+     "FUN_10003c70",
+     265
+    ],
+    [
+     "LOCK",
+     239
+    ],
+    [
+     "UNLOCK",
+     239
+    ],
+    [
+     "cef_string_utf16_clear",
+     233
+    ],
+    [
+     "SUB161",
+     213
+    ]
+   ],
+   "top_strings": [
+    "kWrapperType == wrapperStruct->type_",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\ctocpp_ref_counted.h",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\cpptoc_ref_counted.h",
+    "Check failed: base. ",
+    "Check failed: self. ",
+    "Check failed: browser. ",
+    "Cannot wrap struct with invalid base.size value (got ",
+    ", expected ",
+    ") at API version ",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\render_handler_cpptoc.cc",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\request_handler_cpptoc.cc",
+    "Check failed: false. ",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\include\\\\base\\\\cef_scoped_refptr.h",
+    "Check failed: ptr_. ",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\display_handler_cpptoc.cc",
+    "Check failed: s. ",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\context_menu_handler_cpptoc.cc",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\dictionary_value_ctocpp.cc",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\life_span_handler_cpptoc.cc",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\render_process_handler_cpptoc.cc",
+    "Check failed: frame. ",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\resource_handler_cpptoc.cc",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\client_cpptoc.cc",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\resource_request_handler_cpptoc.cc",
+    "Check failed: callback. ",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\v8_interceptor_cpptoc.cc",
+    "Check failed: request. ",
+    "Check failed: !key.empty(). ",
+    " vs. ",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\print_handler_cpptoc.cc"
+   ]
+  },
+  "cefweb": {
+   "functions_total": 5646,
+   "functions_written": 5477,
+   "code_bytes_span": 757420,
+   "c_text_bytes": 20239218,
+   "top_calls": [
+    [
+     "FUN_10031380",
+     2429
+    ],
+    [
+     "FUN_10001400",
+     1324
+    ],
+    [
+     "FUN_10031000",
+     1062
+    ],
+    [
+     "FUN_10099a65",
+     1019
+    ],
+    [
+     "FUN_10031100",
+     979
+    ],
+    [
+     "FUN_10033a90",
+     963
+    ],
+    [
+     "FUN_1003cf80",
+     787
+    ],
+    [
+     "CONCAT31",
+     775
+    ],
+    [
+     "cef_string_utf16_clear",
+     522
+    ],
+    [
+     "operator_new",
+     468
+    ],
+    [
+     "thunk_FUN_10002ff0",
+     386
+    ],
+    [
+     "FUN_10002250",
+     335
+    ],
+    [
+     "SUB321",
+     310
+    ],
+    [
+     "__invoke_watson",
+     294
+    ],
+    [
+     "FUN_100023a0",
+     285
+    ]
+   ],
+   "top_strings": [
+    "kWrapperType == wrapperStruct->type_",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\ctocpp_ref_counted.h",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\cpptoc_ref_counted.h",
+    "Check failed: base. ",
+    "Check failed: self. ",
+    "Check failed: browser. ",
+    "Cannot wrap struct with invalid base.size value (got ",
+    ", expected ",
+    ") at API version ",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\render_handler_cpptoc.cc",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\include\\\\base\\\\cef_scoped_refptr.h",
+    "Check failed: ptr_. ",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\sparsehash\\\\src\\\\sparsehash\\\\internal\\\\densehashtable.h",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\request_handler_cpptoc.cc",
+    "Check failed: false. ",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\display_handler_cpptoc.cc",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\context_menu_handler_cpptoc.cc",
+    "Check failed: s. ",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\dictionary_value_ctocpp.cc",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\life_span_handler_cpptoc.cc",
+    "Check failed: frame. ",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\render_process_handler_cpptoc.cc",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\client_cpptoc.cc",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\resource_handler_cpptoc.cc",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\resource_request_handler_cpptoc.cc",
+    "Check failed: callback. ",
+    "Check failed: request. ",
+    "Check failed: !key.empty(). ",
+    " vs. ",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\print_handler_cpptoc.cc"
+   ]
+  },
+  "cgui": {
+   "functions_total": 9882,
+   "functions_written": 9746,
+   "code_bytes_span": 1525557,
+   "c_text_bytes": 35780644,
+   "top_calls": [
+    [
+     "FUN_10064fe0",
+     3642
+    ],
+    [
+     "FUN_100f0f30",
+     1098
+    ],
+    [
+     "FUN_10037830",
+     1066
+    ],
+    [
+     "CONCAT31",
+     1052
+    ],
+    [
+     "FUN_100f2a70",
+     888
+    ],
+    [
+     "CONCAT11",
+     555
+    ],
+    [
+     "FUN_10066c70",
+     546
+    ],
+    [
+     "CONCAT44",
+     451
+    ],
+    [
+     "operator_new",
+     444
+    ],
+    [
+     "SUB321",
+     434
+    ],
+    [
+     "FUN_10122e80",
+     404
+    ],
+    [
+     "__invoke_watson",
+     378
+    ],
+    [
+     "block",
+     354
+    ],
+    [
+     "SUB161",
+     314
+    ],
+    [
+     "FUN_1003c8a0",
+     311
+    ]
+   ],
+   "top_strings": [
+    "False",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cegui-0.4.0-custom\\\\include\\\\CEGUISingleton.h",
+    "Window",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\sparsehash\\\\src\\\\sparsehash\\\\internal\\\\densehashtable.h",
+    "ms_Singleton",
+    "ios_base::badbit set",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cegui-0.4.0-custom\\\\src\\\\falagard\\\\CEGUIFalagard_xmlHandler.cpp",
+    "ios_base::failbit set",
+    "ios_base::eofbit set",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cegui-0.4.0-custom\\\\src\\\\elements\\\\CEGUIScrollablePane.cpp",
+    "Disabled",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cegui-0.4.0-custom\\\\src\\\\tinyxml\\\\tinyxmlparser.cpp",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cegui-0.4.0-custom\\\\src\\\\falagard\\\\CEGUIFalDimensions.cpp",
+    "pshinter",
+    "(channel) >= 0 && (channel) < INPUT_CHANNEL_COUNT",
+    "Normal",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\gui\\\\CGUI_Impl.h",
+    "l:0.000000 t:0.000000 r:0.000000 b:0.000000",
+    "d_value",
+    ".notdef",
+    "d_container != 0",
+    "w:0.000000 h:0.000000",
+    "1.000000",
+    "FFFFFFFF",
+    "tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF",
+    "LeftAligned",
+    "CGUI/Editbox",
+    "Index is out of range for CEGUI::String",
+    "!ms_Singleton",
+    "__auto_titlebar__"
+   ]
+  },
+  "client": {
+   "functions_total": 20113,
+   "functions_written": 19843,
+   "code_bytes_span": 3627314,
+   "c_text_bytes": 78530444,
+   "top_calls": [
+    [
+     "FUN_1034eaf3",
+     6994
+    ],
+    [
+     "FUN_10026d30",
+     6722
+    ],
+    [
+     "__invoke_watson",
+     3584
+    ],
+    [
+     "thunk_FUN_10026d30",
+     3423
+    ],
+    [
+     "CONCAT31",
+     2956
+    ],
+    [
+     "FUN_10283db0",
+     1399
+    ],
+    [
+     "CONCAT44",
+     1328
+    ],
+    [
+     "operator_new",
+     1212
+    ],
+    [
+     "FUN_102a12d0",
+     1180
+    ],
+    [
+     "FUN_102a2120",
+     1153
+    ],
+    [
+     "FUN_1000b8b0",
+     1122
+    ],
+    [
+     "FUN_10124d00",
+     982
+    ],
+    [
+     "FUN_10123f50",
+     966
+    ],
+    [
+     "FUN_10283ff0",
+     907
+    ],
+    [
+     "block",
+     856
+    ]
+   ],
+   "top_strings": [
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Shared\\\\sdk\\\\SharedUtil.Misc.h",
+    "uiIndex < SIZE",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\sparsehash\\\\src\\\\sparsehash\\\\internal\\\\densehashtable.h",
+    "Bad argument",
+    "number",
+    "Bad usage",
+    "list too long",
+    "Expected number, got non-convertible string",
+    "Expected number, got NaN",
+    "create",
+    "settings.use_deleted() || num_deleted == 0",
+    "%s: %s in precompiled chunk",
+    "table",
+    "Element",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\lunasvg\\\\plutovg\\\\source\\\\plutovg-stb-truetype.h",
+    "settings.use_empty()",
+    "\\'%s\\' expected",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\portaudio\\\\pa_process.c",
+    "Expected positive value, got negative",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\lunasvg\\\\plutovg\\\\source\\\\plutovg-stb-image.h",
+    "ios_base::badbit set",
+    "false",
+    "tshirt",
+    "ios_base::failbit set",
+    "ios_base::eofbit set",
+    "sound/player",
+    "GuiElement",
+    "unexpected end",
+    "outofmem",
+    "function or expression too complex"
+   ]
+  },
+  "core": {
+   "functions_total": 12600,
+   "functions_written": 12189,
+   "code_bytes_span": 2160974,
+   "c_text_bytes": 48228413,
+   "top_calls": [
+    [
+     "thunk_FUN_1000d610",
+     5212
+    ],
+    [
+     "FUN_101edb6b",
+     4749
+    ],
+    [
+     "__invoke_watson",
+     2399
+    ],
+    [
+     "FUN_10006340",
+     1673
+    ],
+    [
+     "FUN_1000d610",
+     1626
+    ],
+    [
+     "CONCAT31",
+     1287
+    ],
+    [
+     "FID_conflict___assert",
+     1186
+    ],
+    [
+     "CONCAT44",
+     845
+    ],
+    [
+     "block",
+     596
+    ],
+    [
+     "FUN_101f0250",
+     591
+    ],
+    [
+     "SUB321",
+     589
+    ],
+    [
+     "FUN_10006bf0",
+     577
+    ],
+    [
+     "FUN_10007370",
+     574
+    ],
+    [
+     "operator_new",
+     516
+    ],
+    [
+     "FUN_1000d580",
+     461
+    ]
+   ],
+   "top_strings": [
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\sdk\\\\CSingleton.h",
+    "m_pSingleton",
+    "diagnostics",
+    "CrashHandler: ",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\discord-rpc\\\\discord\\\\thirdparty\\\\rapidjson\\\\include\\\\rapidjson\\\\document.h",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\core\\\\Graphics\\\\CRenderItem.EffectParameters.cpp",
+    "IsObject()",
+    "ios_base::badbit set",
+    "ios_base::failbit set",
+    "ios_base::eofbit set",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\sparsehash\\\\src\\\\sparsehash\\\\internal\\\\densehashtable.h",
+    "mouse1",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\discord-rpc\\\\discord\\\\thirdparty\\\\rapidjson\\\\include\\\\rapidjson\\\\reader.h",
+    "last-dump-extra",
+    "list too long",
+    "[DEBUG]",
+    "last-dump-save",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Shared\\\\sdk\\\\SharedUtil.Win32Utf8FileHooks.hpp",
+    "Kernel32.dll",
+    "!HasParseError()",
+    "default-bold-small",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\discord-rpc\\\\discord\\\\thirdparty\\\\rapidjson\\\\include\\\\rapidjson\\\\internal\\\\stack.h",
+    "!m_pSingleton",
+    "locale",
+    " [%s]",
+    "default-normal",
+    "out of memory",
+    "ProcessResponse",
+    "false",
+    "Error"
+   ]
+  },
+  "game_sa": {
+   "functions_total": 7263,
+   "functions_written": 7134,
+   "code_bytes_span": 717728,
+   "c_text_bytes": 24755765,
+   "top_calls": [
+    [
+     "FUN_1008fc9e",
+     1014
+    ],
+    [
+     "CONCAT31",
+     550
+    ],
+    [
+     "operator_new",
+     415
+    ],
+    [
+     "__invoke_watson",
+     333
+    ],
+    [
+     "FUN_1008e180",
+     315
+    ],
+    [
+     "FID_conflict___assert",
+     248
+    ],
+    [
+     "FUN_10091310",
+     220
+    ],
+    [
+     "thunk_FUN_10003930",
+     214
+    ],
+    [
+     "FUN_10003930",
+     192
+    ],
+    [
+     "SUB161",
+     192
+    ],
+    [
+     "CONCAT44",
+     187
+    ],
+    [
+     "SUB321",
+     186
+    ],
+    [
+     "FUN_100a9bf0",
+     171
+    ],
+    [
+     "FUN_100a1d00",
+     168
+    ],
+    [
+     "_memset",
+     102
+    ]
+   ],
+   "top_strings": [
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\sparsehash\\\\src\\\\sparsehash\\\\internal\\\\densehashtable.h",
+    "settings.use_deleted() || num_deleted == 0",
+    "pos != end",
+    "settings.use_empty()",
+    "ios_base::failbit set",
+    "ios_base::eofbit set",
+    "ios_base::badbit set",
+    "settings.use_deleted()",
+    "table",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Shared\\\\sdk\\\\SharedUtil.Misc.h",
+    "(!settings.use_empty() || !equals(get_key(obj), get_key(val_info.emptyval))) && \\\"Inserting the empty key\\\"",
+    "(!settings.use_deleted() || !equals(get_key(obj), key_info.delkey)) && \\\"Inserting the deleted key\\\"",
+    "(bucket_count() & (bucket_count()-1)) == 0",
+    "num_probes < bucket_count() && \\\"Hashtable is full: an error in key_equal<> or hash<>\\\"",
+    "unordered_map/set too long",
+    "ht.empty()",
+    "list too long",
+    "uiIndex < SIZE",
+    "(!settings.use_deleted() || !equals(get_key(val), key_info.delkey)) && \\\"Setting the empty key the same as the deleted key\\\"",
+    "!table",
+    "(!settings.use_empty() || !equals(key, get_key(val_info.emptyval))) && \\\"Passed the empty-key to set_deleted_key\\\"",
+    "num_deleted == 0",
+    "resize overflow",
+    "(!settings.use_empty() || !equals(key, get_key(val_info.emptyval))) && \\\"Inserting the empty key\\\"",
+    "(!settings.use_deleted() || !equals(key, key_info.delkey)) && \\\"Inserting the deleted key\\\"",
+    "sparsehash: FATAL ERROR: failed to reallocate %lu elements for ptr %p",
+    "insert overflow",
+    "num_deleted > 0",
+    "num_elements >= num_deleted",
+    "bucket_count() >= HT_MIN_BUCKETS"
+   ]
+  },
+  "launcher": {
+   "functions_total": 1670,
+   "functions_written": 1544,
+   "code_bytes_span": 250072,
+   "c_text_bytes": 6150856,
+   "top_calls": [
+    [
+     "FUN_00421c46",
+     321
+    ],
+    [
+     "thunk_FUN_0040d320",
+     212
+    ],
+    [
+     "CONCAT44",
+     196
+    ],
+    [
+     "SUB161",
+     192
+    ],
+    [
+     "__invoke_watson",
+     188
+    ],
+    [
+     "SUB321",
+     186
+    ],
+    [
+     "CONCAT31",
+     180
+    ],
+    [
+     "FUN_004330c0",
+     167
+    ],
+    [
+     "FUN_00423410",
+     150
+    ],
+    [
+     "FUN_00426d77",
+     115
+    ],
+    [
+     "FUN_00410680",
+     87
+    ],
+    [
+     "FUN_0040af90",
+     83
+    ],
+    [
+     "LOCK",
+     83
+    ],
+    [
+     "UNLOCK",
+     83
+    ],
+    [
+     "CARRY4",
+     81
+    ]
+   ],
+   "top_strings": [
+    "0123456789abcdefghijklmnopqrstuvwxyzinf",
+    "(null)",
+    "nan(ind)",
+    "nan(snan)",
+    "integral cannot be stored in char",
+    "Can not switch from manual to automatic indexing",
+    "Invalid format string.",
+    "log10",
+    "false",
+    "Can not switch from automatic to manual indexing",
+    "pending-browse-to-solution",
+    "InitializeCriticalSectionEx",
+    "Negative precision.",
+    "Negative width.",
+    "Number is too big.",
+    "Format specifier requires numeric argument.",
+    "loader.dll",
+    "list too long",
+    "0123456789ABCDEF",
+    "flags",
+    "message",
+    "ecode",
+    "Settings",
+    "general",
+    "mta-version-ext",
+    "https://",
+    "api-ms-",
+    "FlsAlloc",
+    "FlsFree",
+    "FlsGetValue"
+   ]
+  },
+  "libwow64": {
+   "functions_total": 1247,
+   "functions_written": 1121,
+   "code_bytes_span": 283343,
+   "c_text_bytes": 5820126,
+   "top_calls": [
+    [
+     "thunk_FUN_18003a230",
+     543
+    ],
+    [
+     "SUB321",
+     465
+    ],
+    [
+     "_invoke_watson",
+     386
+    ],
+    [
+     "SUB161",
+     312
+    ],
+    [
+     "FUN_180046ab0",
+     195
+    ],
+    [
+     "CONCAT71",
+     169
+    ],
+    [
+     "FUN_18003a230",
+     155
+    ],
+    [
+     "FUN_180030048",
+     131
+    ],
+    [
+     "FUN_18002baf4",
+     108
+    ],
+    [
+     "LOCK",
+     86
+    ],
+    [
+     "UNLOCK",
+     86
+    ],
+    [
+     "FUN_180047150",
+     85
+    ],
+    [
+     "CONCAT44",
+     82
+    ],
+    [
+     "FUN_180002760",
+     80
+    ],
+    [
+     "FUN_18002f6d4",
+     68
+    ]
+   ],
+   "top_strings": [
+    "(null)",
+    "general",
+    "SeSecurityPrivilege",
+    "MessageBoxW",
+    "list too long",
+    "{0CCE922B-69AE-11D9-BED3-505054503030}",
+    "{0CCE9248-69AE-11D9-BED3-505054503030}",
+    "kernel32.dll",
+    "0123456789ABCDEF",
+    "api-ms-",
+    "FlsAlloc",
+    "FlsFree",
+    "FlsGetValue",
+    "FlsSetValue",
+    "InitializeCriticalSectionEx",
+    "AppPolicyGetProcessTerminationMethod",
+    "AppPolicyGetWindowingModel",
+    "LCMapStringEx",
+    "LocaleNameToLCID",
+    "SystemFunction036",
+    "SetThreadStackGuarantee",
+    "MessageBoxA",
+    "GetActiveWindow",
+    "GetLastActivePopup",
+    "GetProcessWindowStation",
+    "GetUserObjectInformationW",
+    "FlsGetValue2",
+    "ja-JP",
+    "zh-CN",
+    "ko-KR"
+   ]
+  },
+  "mtasa": {
+   "functions_total": 1461,
+   "functions_written": 1343,
+   "code_bytes_span": 186642,
+   "c_text_bytes": 5133249,
+   "top_calls": [
+    [
+     "SUB321",
+     310
+    ],
+    [
+     "SUB161",
+     280
+    ],
+    [
+     "FUN_1001db36",
+     201
+    ],
+    [
+     "FUN_100146a1",
+     200
+    ],
+    [
+     "CONCAT31",
+     160
+    ],
+    [
+     "thunk_FUN_10010b80",
+     139
+    ],
+    [
+     "thunk_FUN_10010b20",
+     131
+    ],
+    [
+     "FUN_10023150",
+     119
+    ],
+    [
+     "FUN_100165f0",
+     116
+    ],
+    [
+     "CONCAT44",
+     112
+    ],
+    [
+     "__invoke_watson",
+     106
+    ],
+    [
+     "FUN_10018416",
+     85
+    ],
+    [
+     "LOCK",
+     75
+    ],
+    [
+     "UNLOCK",
+     75
+    ],
+    [
+     "FUN_10010b80",
+     73
+    ]
+   ],
+   "top_strings": [
+    "(null)",
+    "gta_sa.exe",
+    "log10",
+    "models",
+    "kernel32.dll",
+    "UTF-16LEUNICODE",
+    "Unknown exception",
+    "list too long",
+    "0123456789ABCDEF",
+    "Multi Theft Auto.exe",
+    "gta3.img",
+    "GetVersionExA",
+    "GTA:SA directory not found (%d): %s",
+    "explorer.exe",
+    "%d.%d.%d-%d.%05d",
+    "Network library not found (%d): %s",
+    "Core library not found (%d): %s",
+    "Loading network library has failed (%d): %s",
+    "Core library failed to initialize (code: ",
+    "api-ms-",
+    "FlsAlloc",
+    "FlsFree",
+    "FlsGetValue",
+    "FlsSetValue",
+    "InitializeCriticalSectionEx",
+    "UTF-8",
+    "AreFileApisANSI",
+    "LCMapStringEx",
+    "LocaleNameToLCID",
+    "MessageBoxA"
+   ]
+  },
+  "multiplayer_sa": {
+   "functions_total": 2315,
+   "functions_written": 2176,
+   "code_bytes_span": 287608,
+   "c_text_bytes": 8020109,
+   "top_calls": [
+    [
+     "FUN_10032310",
+     474
+    ],
+    [
+     "FUN_1002e800",
+     350
+    ],
+    [
+     "thunk_FUN_100020b0",
+     287
+    ],
+    [
+     "FUN_10001430",
+     285
+    ],
+    [
+     "CONCAT31",
+     266
+    ],
+    [
+     "__invoke_watson",
+     236
+    ],
+    [
+     "SUB161",
+     192
+    ],
+    [
+     "SUB321",
+     186
+    ],
+    [
+     "FUN_10031130",
+     153
+    ],
+    [
+     "FUN_10037b39",
+     151
+    ],
+    [
+     "CONCAT44",
+     145
+    ],
+    [
+     "FUN_100020b0",
+     117
+    ],
+    [
+     "FUN_10041a90",
+     117
+    ],
+    [
+     "FUN_100344b0",
+     113
+    ],
+    [
+     "FUN_1001c340",
+     92
+    ]
+   ],
+   "top_strings": [
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\sparsehash\\\\src\\\\sparsehash\\\\internal\\\\densehashtable.h",
+    "diagnostics",
+    "(null)",
+    "settings.use_deleted() || num_deleted == 0",
+    "reason",
+    "gta-model-fail",
+    "list too long",
+    "settings.use_empty()",
+    "log10",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\multiplayer_sa\\\\CMultiplayerSA.cpp",
+    "CopyAnimation",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\multiplayer_sa\\\\CMultiplayerSA_LicensePlate.cpp",
+    "pending-browse-to-solution",
+    "cRoomId >= 0 && cRoomId <= 4",
+    "models",
+    "Model info missing",
+    "CWorld__FindObjectsKindaCollidingSectorList",
+    "No RwObject for model:%d",
+    "Model not loaded",
+    "GetFrameFromId - %s",
+    "GetFrameFromId",
+    "CEntity_GetBoundRect",
+    "gta-upgrade-fail",
+    "img-file-corrupt",
+    "gta3.img",
+    "gta-fopen-last",
+    "GroupID = %d | AnimID = %d",
+    "table",
+    "(bucket_count() & (bucket_count()-1)) == 0",
+    "num_probes < bucket_count() && \\\"Hashtable is full: an error in key_equal<> or hash<>\\\""
+   ]
+  },
+  "wow64_helper": {
+   "functions_total": 927,
+   "functions_written": 826,
+   "code_bytes_span": 174515,
+   "c_text_bytes": 4048133,
+   "top_calls": [
+    [
+     "SUB161",
+     253
+    ],
+    [
+     "thunk_FUN_140021420",
+     237
+    ],
+    [
+     "SUB321",
+     217
+    ],
+    [
+     "_invoke_watson",
+     191
+    ],
+    [
+     "FUN_140021420",
+     150
+    ],
+    [
+     "CONCAT71",
+     135
+    ],
+    [
+     "FUN_14002b900",
+     117
+    ],
+    [
+     "FUN_1400167bc",
+     110
+    ],
+    [
+     "FUN_1400128cc",
+     110
+    ],
+    [
+     "LOCK",
+     70
+    ],
+    [
+     "UNLOCK",
+     70
+    ],
+    [
+     "FUN_1400164b4",
+     57
+    ],
+    [
+     "block",
+     51
+    ],
+    [
+     "operator",
+     50
+    ],
+    [
+     "FUN_14002c090",
+     49
+    ]
+   ],
+   "top_strings": [
+    "(null)",
+    "general",
+    "MessageBoxW",
+    "list too long",
+    "0123456789ABCDEF",
+    "api-ms-",
+    "FlsAlloc",
+    "FlsFree",
+    "FlsGetValue",
+    "FlsSetValue",
+    "InitializeCriticalSectionEx",
+    "AppPolicyGetProcessTerminationMethod",
+    "AppPolicyGetWindowingModel",
+    "LCMapStringEx",
+    "LocaleNameToLCID",
+    "SystemFunction036",
+    "MessageBoxA",
+    "GetActiveWindow",
+    "GetLastActivePopup",
+    "GetProcessWindowStation",
+    "GetUserObjectInformationW",
+    "FlsGetValue2",
+    "ja-JP",
+    "zh-CN",
+    "ko-KR",
+    "zh-TW",
+    "CONOUT$",
+    "bad array new length",
+    "Unknown exception",
+    "LoadLibrary \\'%s\\' succeeded on change to directory \\'%s\\'"
+   ]
+  },
+  "xmll": {
+   "functions_total": 1639,
+   "functions_written": 1546,
+   "code_bytes_span": 228746,
+   "c_text_bytes": 5978994,
+   "top_calls": [
+    [
+     "FUN_10015875",
+     244
+    ],
+    [
+     "CONCAT31",
+     187
+    ],
+    [
+     "SUB161",
+     177
+    ],
+    [
+     "FUN_1002c530",
+     171
+    ],
+    [
+     "__invoke_watson",
+     140
+    ],
+    [
+     "FUN_10017050",
+     138
+    ],
+    [
+     "SUB321",
+     124
+    ],
+    [
+     "FUN_1002226d",
+     119
+    ],
+    [
+     "CONCAT44",
+     92
+    ],
+    [
+     "FUN_10001f90",
+     90
+    ],
+    [
+     "LOCK",
+     90
+    ],
+    [
+     "UNLOCK",
+     90
+    ],
+    [
+     "FUN_100045a0",
+     83
+    ],
+    [
+     "operator_new",
+     71
+    ],
+    [
+     "FUN_10004430",
+     70
+    ]
+   ],
+   "top_strings": [
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\tinyxml\\\\tinyxmlparser.cpp",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\tinyxml\\\\tinyxml.cpp",
+    "ios_base::failbit set",
+    "ios_base::eofbit set",
+    "ios_base::badbit set",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Shared\\\\XML\\\\CXMLArray.cpp",
+    "cfile",
+    "(null)",
+    "log10",
+    "list too long",
+    "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\tinyxml\\\\tinyxml.h",
+    "sentinel.next == &sentinel",
+    "sentinel.prev == &sentinel",
+    "_new_",
+    "_old_",
+    "##BLANK-LINE##",
+    "*length >= 0 && *length < 5",
+    "<?xml",
+    "UTF-8",
+    "p <= (buf+length)",
+    "<?xml ",
+    "api-ms-",
+    "FlsAlloc",
+    "FlsFree",
+    "FlsGetValue",
+    "FlsSetValue",
+    "InitializeCriticalSectionEx",
+    "minkernel\\\\crts\\\\ucrt\\\\inc\\\\corecrt_internal_strtox.h",
+    "AreFileApisANSI",
+    "CompareStringEx"
+   ]
+  }
+ }
+}

@@ -1,0 +1,1535 @@
+# String inventory — MTA:SA 1.6 PEs
+
+| module | size | machine | ASCII strings | UTF-16 strings | notable |
+| --- | ---: | --- | ---: | ---: | ---: |
+| `MTA/libcef.dll` | 214,575,472 | i386 | 756,554 | 6,232 | 2,500 |
+| `MTA/libGLESv2.dll` | 7,127,408 | i386 | 32,748 | 716 | 2,500 |
+| `MTA/netc.dll` | 7,796,616 | i386 | 38,631 | 3,668 | 2,500 |
+| `server/mods/deathmatch/deathmatch.dll` | 5,081,968 | i386 | 20,091 | 4,070 | 2,500 |
+| `mods/deathmatch/client.dll` | 5,194,608 | i386 | 31,427 | 4,203 | 2,288 |
+| `MTA/d3dcompiler_47.dll` | 4,109,368 | i386 | 13,904 | 664 | 2,017 |
+| `server/mods/deathmatch/libcrypto-3.dll` | 4,771,704 | i386 | 28,116 | 590 | 1,915 |
+| `MTA/core.dll` | 2,996,592 | i386 | 12,162 | 3,109 | 1,745 |
+| `MTA/vulkan-1.dll` | 844,656 | i386 | 5,260 | 519 | 1,326 |
+| `MTA/vk_swiftshader.dll` | 4,874,608 | i386 | 17,072 | 522 | 1,258 |
+| `server/net.dll` | 2,106,736 | i386 | 25,566 | 772 | 1,242 |
+| `MTA/d3dcompiler_43.dll` | 2,109,336 | i386 | 8,679 | 255 | 1,094 |
+| `MTA/D3DCompiler_42.dll` | 1,974,616 | i386 | 9,137 | 228 | 1,044 |
+| `MTA/cgui.dll` | 2,280,816 | i386 | 7,658 | 926 | 923 |
+| `MTA/cefweb.dll` | 1,078,640 | i386 | 3,738 | 798 | 823 |
+| `MTA/loader.dll` | 2,932,080 | i386 | 4,867 | 1,766 | 730 |
+| `MTA/CEF/CEFLauncher_DLL.dll` | 858,992 | i386 | 3,232 | 596 | 672 |
+| `MTA/D3DX9_42.dll` | 1,892,184 | i386 | 4,747 | 69 | 607 |
+| `server/mods/deathmatch/libssl-3.dll` | 1,528,696 | i386 | 7,353 | 507 | 531 |
+| `server/mods/deathmatch/libmysql.dll` | 7,504,248 | i386 | 12,326 | 1,484 | 506 |
+| `MTA/chrome_elf.dll` | 1,250,672 | i386 | 4,002 | 682 | 297 |
+| `MTA/game_sa.dll` | 1,107,824 | i386 | 5,201 | 857 | 239 |
+| `mods/deathmatch/pcre3.dll` | 336,752 | i386 | 1,627 | 441 | 167 |
+| `server/mods/deathmatch/pcre3.dll` | 336,752 | i386 | 1,627 | 441 | 167 |
+| `MTA/multiplayer_sa.dll` | 439,664 | i386 | 1,638 | 672 | 163 |
+| `server/mods/deathmatch/lua5.1.dll` | 443,248 | i386 | 1,807 | 413 | 131 |
+| `server/core.dll` | 319,344 | i386 | 1,331 | 634 | 129 |
+| `Multi Theft Auto.exe` | 685,936 | i386 | 2,185 | 738 | 122 |
+| `MTA/mtasa.dll` | 287,600 | i386 | 1,095 | 542 | 105 |
+| `MTA/libEGL.dll` | 423,280 | i386 | 1,678 | 516 | 100 |
+| `MTA/xmll.dll` | 341,872 | i386 | 1,274 | 636 | 96 |
+| `server/xmll.dll` | 341,872 | i386 | 1,274 | 636 | 96 |
+| `MTA/libwow64.dll` | 419,696 | x64 | 2,044 | 413 | 93 |
+| `server/MTA Server.exe` | 344,432 | i386 | 1,352 | 521 | 83 |
+| `MTA/wow64_helper.exe` | 285,552 | x64 | 1,438 | 405 | 81 |
+| `server/mods/deathmatch/dbconmy.dll` | 211,312 | i386 | 882 | 462 | 66 |
+| `MTA/pthread.dll` | 135,024 | i386 | 744 | 391 | 49 |
+| `server/pthread.dll` | 135,024 | i386 | 744 | 391 | 49 |
+| `MTA/tags.dll` | 41,336 | i386 | 466 | 8 | 36 |
+| `MTA/bass.dll` | 143,648 | i386 | 934 | 16 | 33 |
+| `MTA/bass_aac.dll` | 266,104 | i386 | 1,238 | 39 | 30 |
+| `MTA/bassmidi.dll` | 73,600 | i386 | 525 | 15 | 30 |
+| `MTA/CEF/CEFLauncher.exe` | 102,768 | i386 | 550 | 388 | 30 |
+| `MTA/bass_fx.dll` | 79,736 | i386 | 444 | 13 | 29 |
+| `MTA/basswma.dll` | 26,016 | i386 | 219 | 14 | 28 |
+| `MTA/bass_ac3.dll` | 39,288 | i386 | 209 | 13 | 27 |
+| `MTA/bassflac.dll` | 39,296 | i386 | 309 | 14 | 25 |
+| `MTA/bassmix.dll` | 33,440 | i386 | 263 | 14 | 25 |
+| `MTA/bassopus.dll` | 79,296 | i386 | 558 | 14 | 25 |
+| `Uninstall.exe` | 476,993 | i386 | 2,062 | 51 | 25 |
+| `MTA/xinput1_3.dll` | 46,512 | i386 | 262 | 27 | 23 |
+| `MTA/xinput1_3_mta.dll` | 46,512 | i386 | 262 | 27 | 23 |
+| `MTA/basswebm.dll` | 33,424 | i386 | 228 | 13 | 22 |
+| `MTA/XInput9_1_0_mta.dll` | 19,832 | i386 | 196 | 25 | 21 |
+
+## MTA/libcef.dll
+
+- `!This program cannot be run in DOS mode.$`
+- `AES for Intel AES-NI, CRYPTOGAMS by <appro@openssl.org>`
+- `GHASH for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `Montgomery Multiplication for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `SHA1 block transform for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `SHA256 block transform for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `SHA512 block transform for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `ChaCha20 for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `@=Autht(=AMDiu6`
+- `atlthunk.dll`
+- `No error`
+- `Input/output error`
+- `Exec format error`
+- `Resource temporarily unavailable`
+- `Unknown error`
+- `Resource device`
+- `Invalid argument`
+- `Invalid seek`
+- `Domain error`
+- `Resource deadlock avoided`
+- `Filename too long`
+- `connection already in progress`
+- `connection aborted`
+- `connection refused`
+- `connection reset`
+- `already connected`
+- `no protocol option`
+- `no stream resources`
+- `not connected`
+- `not a socket`
+- `protocol error`
+- `Visual C++ CRT: Not enough memory to complete call to strerror.`
+- `GetUserDefaultLocaleName`
+- `IsValidLocaleName`
+- `LCIDToLocaleName`
+- `Cannot select `
+- `Invalid FixedArray size %d`
+- `Conflicting argument adaptation configuration (SFI vs call descriptor) for builtin: %s (%d)`
+- `Fatal JavaScript invalid size error %d (see crbug.com/1201626)`
+- `OptimizationGuide.ModelExecutor.ModelFileUpdated.`
+- `TFLiteModelExecutor::UpdateModelFile`
+- `OptimizationGuide.ModelExecutor.ModelAvailableToLoad.`
+- `..\..\components\optimization_guide\core\inference\tflite_model_executor.h`
+- `LoadModelFile`
+- `OptimizationGuide.ModelExecutor.ModelLoadedSuccessfully.`
+- `OptimizationGuide.ModelExecutor.ModelLoadingDuration2.`
+- `TFLiteModelExecutor::OpenModelFile`
+- `OptimizationGuide.ModelExecutor.TaskSchedulingLatency.`
+- `BatchExecuteLoadedModelAndRunCallback`
+- `OptimizationGuide.ModelExecutor.ExecutionStatus.`
+- `OptimizationGuide.ModelExecutor.TimeSincePreviousRun.`
+- `OptimizationGuide.ModelExecutor.ExecutionLatency.`
+- `OptimizationGuide.ModelExecutor.ExecutionThreadTime.`
+- `OptimizationGuide.ModelExecutor.ExecutionThreadTimeMicroseconds.`
+- `TFLiteModelExecutor::BatchExecuteLoadedModel`
+- `error during preprocessing. See stderr for more information if available`
+- `error during postprocessing. See stderr for more infomation if available`
+- `..\..\chrome\browser\web_applications\commands\internal\callback_command.cc`
+- `..\..\third_party\blink\renderer\modules\webcodecs\decoder_template.cc`
+- `ProcessConfigureRequest`
+
+## MTA/netc.dll
+
+- `!This program cannot be run in DOS mode.`
+- `mta\wow64_helper.exe`
+- `invalid vector subscript`
+- `invalid string position`
+- `[error removing bReadUVStream2]`
+- `[ReadPositionStream missing]`
+- `[Error reading geometry]`
+- `[Error reading split]`
+- `[Error reading MaterialInfo]`
+- `[Error reading TextureInfo]`
+- `[GetGeometryInfo error %d/%d]`
+- `[Error reading GetGeometryListInfo]`
+- `[Missing TextureData]`
+- `AUTHENTIC`
+- `CpuToken:uninit`
+- `CryptoMaterial: this object contains invalid values`
+- `[Invalid parameter] `
+- `core.dll`
+- `core_d.dll`
+- `loader.dll`
+- `loader_d.dll`
+- `Multi Theft Auto.exe`
+- `Multi Theft Auto_d.exe`
+- `registry`
+- `registry64`
+- `registry32`
+- `GetMTASABaseDir: ignoring unusable registry path '%s'`
+- `GetMTASABaseDir: unable to resolve install root`
+- `GetMTASABaseDir: resolved '%s' via %s`
+- `gta_sa.exe`
+- `gta3.img`
+- `OnQuitCommand`
+- `Settings`
+- `lastruncrash`
+- `Software\Multi Theft Auto: San Andreas All`
+- `MTA San Andreas All`
+- `MTA: San Andreas %s   (CTRL+C to copy)`
+- `MTA: San Andreas`
+- `Your browser will now display a web page with some help infomation.`
+- `(If the page fails to load, paste (CTRL-V) the URL into your web browser)`
+- `https://help.multitheftauto.com/sa/trouble/?v=_VERSION_&id=_ID_&tr=_TROUBLE_`
+- `mta-version-ext`
+- `_VERSION_`
+- `os-version`
+- `real-os-version`
+- `is-admin`
+- `report.log`
+- `Error %u: %s`
+- `https://`
+- `url.dll,FileProtocolHandler `
+- `rundll32.exe`
+- `ntdll.dll`
+- `FAST_FAIL_FATAL_APP_EXIT`
+- `DL SendPacketHook`
+- `DL AddACLogPathHook`
+- `invalid deque<T> subscript`
+- `VCP-hook`
+- `CChecker99::Pulse-QFAIL`
+- `CNetDLL::SendPacket`
+- `CNetDLL::GetSerial`
+
+## server/mods/deathmatch/libmysql.dll
+
+- `!This program cannot be run in DOS mode.`
+- `GetFileInformationByName`
+- `GetUserDefaultLocaleName`
+- `IsValidLocaleName`
+- `LCIDToLocaleName`
+- `AppPolicyGetWindowingModel`
+- `Enter password: `
+- `password`
+- `init-command`
+- `connect-timeout`
+- `max-allowed-packet`
+- `shared-memory-base-name`
+- `default-auth`
+- `tls-version`
+- `optional-resultset-metadata`
+- `mysql_clear_password`
+- `Clear password authentication plugin`
+- `sha256_password`
+- `SHA256 based authentication with salt`
+- `caching_sha2_password`
+- `SHA2 based authentication with salt`
+- `CONNECT_REQUEST`
+- `CONNECT_ANSWER`
+- `CONNECT_DATA`
+- `CONNECT_NAMED_MUTEX`
+- `SERVER_WROTE`
+- `SERVER_READ`
+- `CLIENT_WROTE`
+- `CLIENT_READ`
+- `CONNECTION_CLOSED`
+- `character_set_client`
+- `d:t:o,/tmp/client.trace`
+- `Not connected`
+- `Not a TLS connection`
+- `No server hostname supplied`
+- `Could not get server certificate`
+- `Failed to verify the server certificate`
+- `OS character set '%s' is not supported by MySQL client`
+- `SSL is required but the server doesn't support it`
+- `sending connection information to server`
+- `sending authentication information`
+- `plugin does not support nonblocking connect`
+- `reading authorization packet`
+- `reading final connect information`
+- `_client_name`
+- `_client_version`
+- `WARNING: CLIENT_NO_SCHEMA is deprecated and will be removed in a future version.`
+- `waiting for initial communication packet`
+- `reading initial communication packet`
+- `mysql_native_password`
+- `WARNING: MYSQL_OPT_SSL_FIPS_MODE is deprecated and will be removed in a future version.`
+- `Set Fips mode ON/STRICT failed, detail: '%s'.`
+- `mysql_reset_connection`
+- `?-invalid-?`
+- `invalid hash bucket count`
+- `invalid string position`
+- `__mysql_client_plugin_declaration_`
+- `Unknown client plugin type`
+- `Incompatible client plugin interface`
+- `C:/Program Files/MySQL/MySQL Server 8.4/lib/plugin`
+
+## MTA/libGLESv2.dll
+
+- `!This program cannot be run in DOS mode.$`
+- `No error`
+- `Input/output error`
+- `Exec format error`
+- `Resource temporarily unavailable`
+- `Unknown error`
+- `Resource device`
+- `Invalid argument`
+- `Invalid seek`
+- `Domain error`
+- `Resource deadlock avoided`
+- `Filename too long`
+- `connection already in progress`
+- `connection aborted`
+- `connection refused`
+- `connection reset`
+- `already connected`
+- `no protocol option`
+- `no stream resources`
+- `not connected`
+- `not a socket`
+- `protocol error`
+- `GetUserDefaultLocaleName`
+- `IsValidLocaleName`
+- `LCIDToLocaleName`
+- `eglClientWaitSyncKHR`
+- `eglCreateNativeClientBufferANDROID`
+- `eglDupNativeFenceFDANDROID`
+- `eglStreamConsumerGLTextureExternalKHR`
+- `eglStreamConsumerGLTextureExternalAttribsNV`
+- `eglCreateStreamProducerD3DTextureANGLE`
+- `eglStreamPostD3DTextureANGLE`
+- `eglGetSyncValuesCHROMIUM`
+- `eglCopyMetalSharedEventANGLE`
+- `eglClientWaitSync`
+- `eglCreatePbufferFromClientBuffer`
+- `eglWaitClient`
+- `length_error was thrown in -fno-exceptions mode with message "%s"`
+- `eglChooseConfig`
+- `eglGetConfigAttrib`
+- `eglGetConfigs`
+- `eglGetError`
+- `eglGetNativeClientBufferANDROID`
+- `glAcquireTexturesANGLE`
+- `glActiveShaderProgram`
+- `glActiveShaderProgramEXT`
+- `glActiveTexture`
+- `glAttachShader`
+- `glBindImageTexture`
+- `glBindRenderbuffer`
+- `glBindRenderbufferOES`
+- `glBindTexture`
+- `glBindUniformLocationCHROMIUM`
+- `glClientActiveTexture`
+- `glClientWaitSync`
+- `glCompileShader`
+- `glCompressedCopyTextureCHROMIUM`
+- `glCopySubTexture3DANGLE`
+- `glCopySubTextureCHROMIUM`
+- `glCopyTexture3DANGLE`
+
+## mods/deathmatch/client.dll
+
+- `!This program cannot be run in DOS mode.`
+- `cvar_always_show_transferbox`
+- `unknown error`
+- `invalid vector subscript`
+- `invalid string position`
+- `[Invalid parameter] `
+- `core.dll`
+- `core_d.dll`
+- `loader.dll`
+- `loader_d.dll`
+- `Multi Theft Auto.exe`
+- `Multi Theft Auto_d.exe`
+- `registry`
+- `registry64`
+- `registry32`
+- `GetMTASABaseDir: ignoring unusable registry path '%s'`
+- `GetMTASABaseDir: unable to resolve install root`
+- `GetMTASABaseDir: resolved '%s' via %s`
+- `gta_sa.exe`
+- `gta3.img`
+- `Settings`
+- `Software\Multi Theft Auto: San Andreas All`
+- `MTA San Andreas All`
+- `mta-version-ext`
+- `os-version`
+- `real-os-version`
+- `is-admin`
+- `report.log`
+- `https://`
+- `ntdll.dll`
+- `/resources/`
+- `/resource-cache/unzipped/`
+- `/http-client-files-no-client-cache/`
+- `/deathmatch/`
+- `resources`
+- `disconnect from the game`
+- `disconnect`
+- `shows the chatbox`
+- `showchat`
+- `open the chat input`
+- `transmits voice to other players`
+- `enables the player-map view`
+- `zooms the player-map in`
+- `zooms the player-map out`
+- `moves the player-map north`
+- `moves the player-map south`
+- `moves the player-map east`
+- `moves the player-map west`
+- `attaches the player-map`
+- `reduces player-map opacity`
+- `increases player-map opacity`
+- `toggles player-map help text`
+- `sends a message to the targetted player`
+- `changes to the next weapon whilst in a vehicle`
+- `vehicle_next_weapon`
+- `changes to the previous weapon whilst in a vehicle`
+- `vehicle_previous_weapon`
+- `outputs info about the current server`
+- `(Development mode) prints world sound ids into the debug window`
+- `deathmatch: not enough arguments`
+
+## server/mods/deathmatch/deathmatch.dll
+
+- `!This program cannot be run in DOS mode.`
+- `unknown error`
+- `invalid vector subscript`
+- `invalid string position`
+- `[Invalid parameter] `
+- `ntdll.dll`
+- `/resources/`
+- `/resource-cache/unzipped/`
+- `/http-client-files-no-client-cache/`
+- `/deathmatch/`
+- `iostream stream error`
+- `bad locale name`
+- `ios_base::failbit set`
+- `resource`
+- `sparsehash: FATAL ERROR: failed to reallocate %lu elements for ptr %p`
+- `Error loading Access Control List file`
+- `Error parsing %s - %s`
+- `Missing root node ('ACL')`
+- `command.`
+- `resource.`
+- `Error saving '%s'`
+- `SELECT name FROM sqlite_master WHERE type='table' AND name='accounts'`
+- `CREATE TABLE IF NOT EXISTS accounts (id INTEGER PRIMARY KEY, name TEXT, password TEXT, ip TEXT, serial TEXT)`
+- `CREATE TABLE IF NOT EXISTS serialusage (id INTEGER PRIMARY KEY, userid INTEGER, serial TEXT, added_ip TEXT, added_date INTEGER, auth_who INTEGER, auth_date INTEGER, last_login_ip T`
+- `CREATE INDEX IF NOT EXISTS IDX_SERIALUSAGE_USERID on serialusage(userid)`
+- `CREATE UNIQUE INDEX IF NOT EXISTS IDX_SERIALUSAGE_USERID_SERIAL_U on serialusage(userid,serial)`
+- `SELECT name FROM sqlite_master WHERE type='index' AND name='IDX_ACCOUNTS_NAME_U'`
+- `Updating accounts table...`
+- `CREATE INDEX IF NOT EXISTS IDX_ACCOUNTS_NAME on accounts(name)`
+- `DELETE FROM accounts WHERE rowid in  (SELECT A.rowid FROM accounts A, accounts B WHERE A.rowid > B.rowid AND A.name = B.name)`
+- `DROP INDEX IF EXISTS IDX_ACCOUNTS_NAME`
+- `CREATE UNIQUE INDEX IF NOT EXISTS IDX_ACCOUNTS_NAME_U on accounts(name)`
+- `SELECT name FROM sqlite_master WHERE type='index' AND name='IDX_USERDATA_USERID_KEY_U'`
+- `PRAGMA table_info(accounts)`
+- `httppass`
+- `ALTER TABLE accounts ADD COLUMN httppass TEXT`
+- `SELECT id,name,password,ip,serial,httppass from accounts`
+- `Removed duplicate or damaged account for %s`
+- `DELETE FROM accounts WHERE id=?`
+- `DELETE FROM serialusage WHERE userid=?`
+- `Reading accounts %d/%d`
+- `Reading accounts done.`
+- `Saving upgraded accounts %d`
+- `Finishing accounts upgrade...`
+- `Completed accounts upgrade.`
+- `INSERT OR IGNORE INTO accounts (id, name, ip, serial, password) VALUES(?,?,?,?,?)`
+- `UPDATE accounts SET ip=?`
+- `, serial=?`
+- `, name=?, password=?, httppass=? WHERE id=?`
+- `Errors were encountered loading '%s' database`
+- `See - https://wiki.multitheftauto.com/wiki/fixdb`
+- `UPDATE write_test SET value=3 WHERE id=1`
+- `Errors were encountered updating '%s' database`
+- `Compacting accounts database '%s' ...`
+- `Errors were encountered compacting '%s' database`
+- `login: You are already logged in`
+- `login: Only players can log in`
+- `login: Invalid account name provided`
+- `LOGIN: %s tried to log in with an invalid account name (IP: %s  Serial: %s)`
+- `login: Account locked`
+
+## MTA/vk_swiftshader.dll
+
+- `!This program cannot be run in DOS mode.$`
+- `No error`
+- `Input/output error`
+- `Exec format error`
+- `Resource temporarily unavailable`
+- `Unknown error`
+- `Resource device`
+- `Invalid argument`
+- `Invalid seek`
+- `Domain error`
+- `Resource deadlock avoided`
+- `Filename too long`
+- `connection already in progress`
+- `connection aborted`
+- `connection refused`
+- `connection reset`
+- `already connected`
+- `no protocol option`
+- `no stream resources`
+- `not connected`
+- `not a socket`
+- `protocol error`
+- `GetUserDefaultLocaleName`
+- `IsValidLocaleName`
+- `LCIDToLocaleName`
+- `..\..\third_party\swiftshader\src\Vulkan\VkCommandBuffer.cpp`
+- `%s:%d WARNING: UNSUPPORTED: VkPhysicalDeviceFeatures::inheritedQueries`
+- `%s:%d WARNING: UNSUPPORTED: VkPipelineBindPoint %d`
+- `%s:%d WARNING: UNSUPPORTED: VkPhysicalDeviceFeatures::multiViewport`
+- `length_error was thrown in -fno-exceptions mode with message "%s"`
+- `vkCmdBeginRenderPass()`
+- `vkCmdEndRenderPass()`
+- `vkCmdExecuteCommands()`
+- `vkCmdBeginRendering()`
+- `vkCmdEndRendering()`
+- `vkCmdUpdateBuffer()`
+- `vkCmdSignalEvent()`
+- `vkCmdResetEvent()`
+- `vkCmdWaitEvent()`
+- `..\..\third_party\swiftshader\src\Vulkan\VkDescriptorSetLayout.cpp`
+- `%s:%d WARNING: UNSUPPORTED: Unsupported Descriptor Type: %d`
+- `%s:%d WARNING: UNSUPPORTED: descriptor type %u`
+- `..\..\third_party\swiftshader\src\Vulkan\VkImageView.hpp`
+- `%s:%d WARNING: UNSUPPORTED: Sample count %d`
+- `..\..\third_party\swiftshader\src\Vulkan\VkDevice.cpp`
+- `%s:%d WARNING: UNSUPPORTED: enabledLayerCount`
+- `%s:%d WARNING: UNSUPPORTED: layoutInfo->sType = %s`
+- `%s:%d WARNING: UNSUPPORTED: layoutSupport->sType = %s`
+- `..\..\third_party\swiftshader\src\Vulkan\VkDeviceMemory.cpp`
+- `%s:%d WARNING: UNSUPPORTED: extendedAllocationInfo->exportMemoryAllocateInfo->handleTypes %u`
+- `%s:%d WARNING: UNSUPPORTED: extendedAllocationInfo->importMemoryHostPointerInfo->handleType %u`
+- `%s:%d WARNING: UNSUPPORTED: pAllocateInfo->pNext sType = %s`
+- `..\..\third_party\swiftshader\src\Vulkan\VkDeviceMemoryExternalHost.cpp`
+- `%s:%d WARNING: UNSUPPORTED: extendedAllocationInfo.importMemoryHostPointerInfo->handleType, %d`
+- `..\..\third_party\swiftshader\src\Vulkan\VkFormat.cpp`
+- `%s:%d WARNING: UNSUPPORTED: format %d`
+- `%s:%d WARNING: UNSUPPORTED: aspect %x`
+- `%s:%d WARNING: UNSUPPORTED: Format: %d`
+- `%s:%d WARNING: UNSUPPORTED: format: %d`
+- `..\..\third_party\swiftshader\src\Vulkan\VkFramebuffer.cpp`
+
+## server/mods/deathmatch/libcrypto-3.dll
+
+- `!This program cannot be run in DOS mode.`
+- `AES for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `AES for Intel AES-NI, CRYPTOGAMS by <appro@openssl.org>`
+- `GF(2^m) Multiplication for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `Montgomery Multiplication for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `Camellia for x86 by <appro@openssl.org>`
+- `ChaCha20 for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `ECP_NISZ256 for x86/SSE2, CRYPTOGAMS by <appro@openssl.org>`
+- `GHASH for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `Poly1305 for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `RC4 for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `SHA1 block transform for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `SHA256 block transform for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `SHA512 block transform for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `assertion failed: in && out && key && ivec`
+- `assertion failed: (AES_ENCRYPT == enc) || (AES_DECRYPT == enc)`
+- `assertion failed: (length % AES_BLOCK_SIZE) == 0`
+- `<INVALID>`
+- `asn1 parse error`
+- `asn1 sig parse error`
+- `aux error`
+- `decode error`
+- `encode error`
+- `error getting time`
+- `error loading section`
+- `error setting cipher params`
+- `field missing`
+- `illegal optional any`
+- `illegal options on item template`
+- `invalid bit string bits left`
+- `invalid bmpstring length`
+- `invalid digit`
+- `invalid mime type`
+- `invalid modifier`
+- `invalid number`
+- `invalid object encoding`
+- `invalid scrypt parameters`
+- `invalid separator`
+- `invalid string table value`
+- `invalid universalstring length`
+- `invalid utf8string`
+- `invalid value`
+- `list error`
+- `mime parse error`
+- `mime sig parse error`
+- `missing eoc`
+- `missing second number`
+- `missing value`
+- `no multipart body failure`
+- `sequence or set needs config`
+- `sig invalid mime type`
+- `Error in encoding`
+- `[HEX DUMP]:`
+- `MIME-Version: 1.0%s`
+- ` name="smime.p7s"%s`
+- ` filename="smime.p7s"%s%s`
+- `enveloped-data`
+- `authEnveloped-data`
+- ` filename="%s"%s`
+- ` name="%s"%s`
+
+## MTA/d3dcompiler_47.dll
+
+- `!This program cannot be run in DOS mode.`
+- `invalid hash bucket count`
+- `LF_TYPESERVER`
+- `LF_TYPESERVER2`
+- `LF_TYPESERVER_ST`
+- `S_REGISTER_16t`
+- `S_CEXMODEL16`
+- `S_CEXMODEL32`
+- `S_REGISTER_ST`
+- `S_MANREGISTER_ST`
+- `S_OBJNAME`
+- `S_REGISTER`
+- `S_MANREGISTER`
+- `S_TOKENREF`
+- `S_ATTR_REGISTER`
+- `S_DEFRANGE_SUBFIELD_REGISTER`
+- `S_DEFRANGE_REGISTER`
+- `S_DEFRANGE_REGISTER_REL`
+- `S_DEFRANGE_REGISTER_REL_INDIR`
+- `Cannot access 32-bit type pool with 16-bit APIs`
+- `SymbolServerW`
+- `SymbolServerSetOptions`
+- `SymbolServerStoreFileW`
+- `Insufficient resources were available to use additional parallelism.`
+- `invalid window size`
+- `invalid block type`
+- `invalid stored block lengths`
+- `invalid code lengths set`
+- `invalid bit length repeat`
+- `invalid code -- missing end-of-block`
+- `invalid literal/lengths set`
+- `invalid distances set`
+- `invalid literal/length code`
+- `invalid distance code`
+- `invalid distance too far back`
+- `file error`
+- `stream error`
+- `data error`
+- `buffer error`
+- `incompatible version`
+- `UAVs at every shader stage`
+- `Shader extensions for 11.1`
+- `Tiled resources`
+- `Typed UAV Load Additional Formats`
+- `SV_RenderTargetArrayIndex or SV_ViewportArrayIndex from any shader feeding rasterizer`
+- `// <internal error> could not get live range length for variable from PDB`
+- `// <internal error> could not get variable index ID from PDB`
+- `Texture1D`
+- `Texture1DArray`
+- `Texture2D`
+- `Texture2DMS`
+- `Texture2DArray`
+- `Texture2DMSArray`
+- `Texture3D`
+- `TextureCube`
+- `TextureCubeArray`
+- `PixelShader`
+- `VertexShader`
+- `GeometryShader`
+- `HullShader`
+
+## MTA/core.dll
+
+- `!This program cannot be run in DOS mode.`
+- `PheD3DhsD3Dh`
+- `invalid string position`
+- `chat_color`
+- `chat_input_color`
+- `chat_input_text_color`
+- `chat_use_cegui`
+- `chat_lines`
+- `chat_text_color`
+- `chat_scale`
+- `chat_width`
+- `chat_text_outline`
+- `chat_css_style_text`
+- `chat_css_style_background`
+- `chat_line_life`
+- `chat_line_fade_out`
+- `chat_font`
+- `chat_nickcompletion`
+- `chat_position_offset_x`
+- `chat_position_offset_y`
+- `chat_position_horizontal`
+- `chat_position_vertical`
+- `chat_text_alignment`
+- `Chat rt chatSize:%2.0f %2.0f   rtsize:%d %d   card:%s`
+- `chatboxsay`
+- `iostream stream error`
+- `bad locale name`
+- `ios_base::failbit set`
+- `password`
+- `settings`
+- `console_pos`
+- `console_size`
+- `chat_input_prefix_color`
+- `mtavolume`
+- `serverbrowser_size`
+- `server_can_flash_window`
+- `browser_speed`
+- `single_download`
+- `packet_tag`
+- `update_build_type`
+- `update_auto_install`
+- `high_detail_vehicles`
+- `max_clientscript_log_kb`
+- `mute_master_when_minimized`
+- `mute_sfx_when_minimized`
+- `mute_radio_when_minimized`
+- `mute_mta_when_minimized`
+- `mute_voice_when_minimized`
+- `browser_remote_websites`
+- `browser_remote_javascript`
+- `browser_enable_gpu`
+- `ask_before_disconnect`
+- `allow_steam_client`
+- `***[ COMMAND HELP ]***`
+- `connect: Network is not ready, please wait a moment`
+- `mtasa://`
+- `connect: Syntax is 'connect <host> [<port> <nick> <pass>]'`
+- `connect: Bad port number`
+- `connect: Connecting to %s:%u...`
+- `connect: could not connect to %s:%u!`
+
+## MTA/loader.dll
+
+- `!This program cannot be run in DOS mode.`
+- `invalid string position`
+- `WER Crash Info (Fail-Fast Exception)`
+- `Source: Windows Error Reporting (WER)`
+- `Registers:`
+- `mta-version-ext`
+- `last-server-ip`
+- `last-server-port`
+- `last-server-time`
+- `client_%s_%s_%08x_%x_%s_%08X_%04X_%03X_%s_%04d%02d%02d_%02d%02d.dmp`
+- `mta\core.dmp`
+- `FindAndRenameWerDump: dumpDir=%s module=%s`
+- `gta_sa.exe.*.dmp`
+- `FindAndRenameWerDump: Found %zu WER dump files`
+- `FindAndRenameWerDump: Checking %s`
+- `FindAndRenameWerDump: Failed to open file (error %lu)`
+- `FindAndRenameWerDump: Failed to get file time`
+- `FindAndRenameWerDump: File too old (>15 min)`
+- `FindAndRenameWerDump: File older than process creation`
+- `FindAndRenameWerDump: Selected %s`
+- `FindAndRenameWerDump: No suitable file found`
+- `FindAndRenameWerDump: Renaming %s`
+- `FindAndRenameWerDump: Rename failed (error %lu)`
+- `FindAndRenameWerDump: SUCCESS - renamed to %s`
+- `unknown error`
+- `os-version`
+- `real-os-version`
+- `is-admin`
+- `admin2user_comms`
+- `            CALL CheckOnRestartCommand `
+- `            IF LastResult != ok GOTO update_end: `
+- `            IF LastResult == ok GOTO update_end: `
+- `            CALL ChangeToAdmin `
+- `copy_files_admin: `
+- `            IF LastResult == ok GOTO update_end_admin: `
+- `            CALL ShowCopyFailDialog `
+- `            IF LastResult == retry GOTO copy_files_admin: `
+- `update_end_admin: `
+- `            CALL ChangeFromAdmin `
+- `update_end: `
+- `gta_patch_check:`
+- `            CALL ProcessGtaPatchCheck `
+- `gta_patch_check_end:`
+- `gta_dll_check:`
+- `            CALL ProcessGtaDllCheck `
+- `            IF LastResult == ok GOTO gta_dll_end: `
+- `            IF LastResult == ok GOTO gta_dll_check: `
+- `gta_dll_end: `
+- `gta_version_check:`
+- `            CALL ProcessGtaVersionCheck `
+- `            IF LastResult == ok GOTO gta_version_end: `
+- `            IF LastResult == ok GOTO gta_version_check: `
+- `gta_version_end: `
+- `            CALL CheckForWerCrash `
+- `            IF LastResult == crashed GOTO crashed: `
+- `crashed: `
+- `            CALL ShowCrashFailDialog `
+- `ShowCrashFailDialog`
+- `CheckForWerCrash`
+- `CheckOnRestartCommand`
+
+## MTA/cgui.dll
+
+- `!This program cannot be run in DOS mode.`
+- `Index was out of range for CEGUI::String object`
+- `sparsehash: FATAL ERROR: failed to reallocate %lu elements for ptr %p`
+- `iostream stream error`
+- `bad locale name`
+- `ios_base::failbit set`
+- `invalid string position`
+- `cgui\images\info.png`
+- `cgui\images\question.png`
+- `cgui\images\warning.png`
+- `cgui\images\error.png`
+- `Index is out of range for CEGUI::String`
+- `Index is out of range for this CEGUI::String`
+- `CEGUI.log`
+- `cgui/unifont.ttf`
+- `Error loading fonts!`
+- `tahoma.ttf`
+- `tahomabd.ttf`
+- `verdana.ttf`
+- `cgui/saheader.ttf`
+- `cgui/sagothic.ttf`
+- `cgui/sans.ttf`
+- `CGUI.xml`
+- `gui-render`
+- `CEGUI Exception`
+- `SOFTWARE\Microsoft\Windows NT\CurrentVersion\Fonts`
+- `Error loading font!`
+- `CGUI_Impl::Cleanup() failed with unknown exception`
+- `invalid hash bucket count`
+- `unknown error`
+- `[Invalid parameter] `
+- `core.dll`
+- `core_d.dll`
+- `loader.dll`
+- `loader_d.dll`
+- `Multi Theft Auto.exe`
+- `Multi Theft Auto_d.exe`
+- `registry`
+- `registry64`
+- `registry32`
+- `GetMTASABaseDir: ignoring unusable registry path '%s'`
+- `GetMTASABaseDir: unable to resolve install root`
+- `GetMTASABaseDir: resolved '%s' via %s`
+- `gta_sa.exe`
+- `gta3.img`
+- `Settings`
+- `Software\Multi Theft Auto: San Andreas All`
+- `MTA San Andreas All`
+- `MTA: San Andreas %s   (CTRL+C to copy)`
+- `MTA: San Andreas`
+- `Your browser will now display a web page with some help infomation.`
+- `(If the page fails to load, paste (CTRL-V) the URL into your web browser)`
+- `https://help.multitheftauto.com/sa/trouble/?v=_VERSION_&id=_ID_&tr=_TROUBLE_`
+- `mta-version-ext`
+- `_VERSION_`
+- `os-version`
+- `real-os-version`
+- `is-admin`
+- `report.log`
+- `https://`
+
+## MTA/d3dcompiler_43.dll
+
+- `!This program cannot be run in DOS mode.`
+- `eval_snapped`
+- `d3dcompiler_43.dll`
+- `D3DX: (WARN) D3DX11 relies upon this behavior.`
+- `D3DX: (WARN) least zero bytes. Deletion of a null pointer should quietly do nothing.`
+- `D3DX: (WARN) An allocation of zero bytes should return a unique non-null pointer to at`
+- `D3DX: (WARN) Overloaded ::new and ::delete operators do not conform to C++ standards:`
+- `cabinet.dll`
+- `store_uav_typed`
+- `ld_uav_typed`
+- `dcl_resource_structured`
+- `dcl_resource_raw`
+- `dcl_uav_typed`
+- `dcl_resource`
+- `Invalid parameter passed to C runtime function.`
+- `Fd3d10.dll`
+- `d3d10_1.dll`
+- `Shader@0x%p`
+- `D3DCompile: Invalid flags specified`
+- `#pragma warning (once:%d)`
+- `#pragma warning (disable:%d)`
+- `#pragma warning (error:%d)`
+- `D3DCompressedData`
+- `boolean constant register '%s' must be defined as a variable of type bool only`
+- `integer constant register '%s' must be defined as a variable of type int3 or int4 only`
+- `Constant variable '%s' bound to register greater than 8191 (%d requested)`
+- `invalid register, input, or constant name '%s'`
+- `Invalid input register '%s' specified`
+- `addressing operations are not allowed on input registers '%s'`
+- `Invalid pixel shader input register '%s' specified`
+- `addressing operations not allowed on temporary registers '%s'`
+- `constant register '%s' must be defined as a variable '%s'`
+- `constant register address out of bounds on constant '%s', size %d, offset %d`
+- `Invalid output register '%s' specified`
+- `addressing operations are not allowed on output registers '%s'`
+- `'%s' is not a valid register name.  Registers must start with v_, r_, c_, b_, or i_ depending on the register type. (o_ for vs_3_0 only)`
+- `shader version expected`
+- `unrecognized shader version`
+- `d3d9.dll`
+- `Direct3DShaderValidatorCreate9`
+- `internal error: stack underflow`
+- `instruction coissue is not supported in this shader version`
+- `instruction predication is not supported in this shader version`
+- `scalar registers cannot be masked`
+- `not cannot be used with other modifiers`
+- `negate and divide modifiers cannot be combined`
+- `invalid complement expression`
+- `complement is not supported in this shader version`
+- `complement cannot be used with other modifiers`
+- `scalar registers cannot be swizzled`
+- `only one address register reference allowed in a relative address expression`
+- `internal error: out of memory`
+- `syntax error`
+- `'%s' is not a valid instruction in this shader version`
+- `invalid instruction modifiers '%s'`
+- `internal error: production failed`
+- `temporary, constant, and output registers are not allowed in vs_3_0 assembly fragments`
+- `temporary and constant registers are not allowed in assembly fragments`
+- `invalid register '%s[%u]'`
+- `invalid register '%s[...]'`
+
+## server/net.dll
+
+- `!This program cannot be run in DOS mode.`
+- `|lkick: %d %d`
+- `invalid vector subscript`
+- `invalid string position`
+- `http://updatesasrv.mtasa.com/sa/server/uplink/`
+- `disconnect`
+- `rcptkick`
+- `NotifyConnect`
+- `MTA:SA Server port %u - See http://mtasa.com/agent/`
+- `Unknown error`
+- `https://`
+- `Error downloading requested files.`
+- `Error:%d  Desc:%s`
+- `%s Failed to add download to the multi handle.`
+- `%s Failed to initialize download.`
+- `[HTTPDownload] %s Invalid file descriptors. [cfds:%d]`
+- `[HTTPDownload] %s Invalid maximum file descriptors. [mfd:%d]`
+- `%s Socket error.`
+- `%s Invalid data response. [mp:%d]`
+- `player_face.txd`
+- `player_legs.txd`
+- `player.txd`
+- `dumper.txd`
+- `bfinject.txd`
+- `gta_tree_boak.txd`
+- `gta_tree_palm.txd`
+- `gta_potplantsaa.txd`
+- `gta_potplants2.txd`
+- `gta_potplants.txd`
+- `gta_proc_bush.txd`
+- `gta_cactus.txd`
+- `gta_tree_oldpine.txd`
+- `gta_tree_pine.txd`
+- `gta_deserttrees.txd`
+- `gta_tree_bevhills.txd`
+- `gtatreesh.txd`
+- `gtatreesh04.txd`
+- `gtatreeshi.txd`
+- `gtatreeshi7.txd`
+- `gtatreeshifir.txd`
+- `gtatreeshi9.txd`
+- `gta_potplantsx.txd`
+- `gtarock_deserts.txd`
+- `gta_rockcuntry.txd`
+- `vegascrashbar04.dff`
+- `vegascrashbar05.dff`
+- `vegascrashbar06.dff`
+- `player_props.txd`
+- `gta_proc_ferns.txd`
+- `gta_proc_bushland.txd`
+- `gta_proc_grasslanda.txd`
+- `gta_proc_rushes.txd`
+- `gta_proc_grassland.txd`
+- `gta_procflowers.txd`
+- `gta_proc_bigbush.txd`
+- `gta_brokentrees.txd`
+- `gta_procdesert.txd`
+- `gta_tree_pineprc.txd`
+- `chateau_lawn.txd`
+- `sfn_crashbar.txd`
+
+## MTA/D3DCompiler_42.dll
+
+- `!This program cannot be run in DOS mode.`
+- `eval_snapped`
+- `d3dcompiler_42.dll`
+- `D3DX: (WARN) D3DX11 relies upon this behavior.`
+- `D3DX: (WARN) least zero bytes. Deletion of a null pointer should quietly do nothing.`
+- `D3DX: (WARN) An allocation of zero bytes should return a unique non-null pointer to at`
+- `D3DX: (WARN) Overloaded ::new and ::delete operators do not conform to C++ standards:`
+- `store_uav_typed`
+- `ld_uav_typed`
+- `dcl_resource_structured`
+- `dcl_resource_raw`
+- `dcl_uav_typed`
+- `dcl_resource`
+- `Fd3d10.dll`
+- `d3d10_1.dll`
+- `Shader@0x%p`
+- `#pragma warning (once:%d)`
+- `#pragma warning (disable:%d)`
+- `#pragma warning (error:%d)`
+- `boolean constant register '%s' must be defined as a variable of type bool only`
+- `integer constant register '%s' must be defined as a variable of type int3 or int4 only`
+- `Constant variable '%s' bound to register greater than 8191 (%d requested)`
+- `invalid register, input, or constant name '%s'`
+- `Invalid input register '%s' specified`
+- `addressing operations are not allowed on input registers '%s'`
+- `Invalid pixel shader input register '%s' specified`
+- `addressing operations not allowed on temporary registers '%s'`
+- `constant register '%s' must be defined as a variable '%s'`
+- `constant register address out of bounds on constant '%s', size %d, offset %d`
+- `Invalid output register '%s' specified`
+- `addressing operations are not allowed on output registers '%s'`
+- `'%s' is not a valid register name.  Registers must start with v_, r_, c_, b_, or i_ depending on the register type. (o_ for vs_3_0 only)`
+- `shader version expected`
+- `unrecognized shader version`
+- `d3d9.dll`
+- `Direct3DShaderValidatorCreate9`
+- `internal error: stack underflow`
+- `instruction coissue is not supported in this shader version`
+- `instruction predication is not supported in this shader version`
+- `scalar registers cannot be masked`
+- `not cannot be used with other modifiers`
+- `negate and divide modifiers cannot be combined`
+- `invalid complement expression`
+- `complement is not supported in this shader version`
+- `complement cannot be used with other modifiers`
+- `scalar registers cannot be swizzled`
+- `only one address register reference allowed in a relative address expression`
+- `internal error: out of memory`
+- `syntax error`
+- `'%s' is not a valid instruction in this shader version`
+- `invalid instruction modifiers '%s'`
+- `internal error: production failed`
+- `temporary, constant, and output registers are not allowed in vs_3_0 assembly fragments`
+- `temporary and constant registers are not allowed in assembly fragments`
+- `invalid register '%s[%u]'`
+- `invalid register '%s[...]'`
+- `invalid register '%s'`
+- `invalid mask '%s'`
+- `invalid swizzle '%s'`
+- `Matrices cannot be specified in temp registers with the fragment linker`
+
+## MTA/D3DX9_42.dll
+
+- `!This program cannot be run in DOS mode.`
+- `Software\Microsoft\Direct3D`
+- `D3DXDoNotMute`
+- `d3d9d.dll`
+- `DebugSetMute`
+- `d3d9.dll`
+- `D3DX: (WARN) D3DX relies upon this behavior.`
+- `D3DX: (WARN) least zero bytes. Deletion of a null pointer should quietly do nothing.`
+- `D3DX: (WARN) An allocation of zero bytes should return a unique non-null pointer to at`
+- `D3DX: (WARN) Overloaded ::new and ::delete operators do not conform to C++ standards:`
+- `usp10.dll`
+- `gdi32.dll`
+- `Axof 0303txt 0032        template FVFData         {             <B6E70A0E-8EF9-4e83-94AD-ECC8B0C04897>             DWORD dwFVF;             DWORD nDWords;             array DWORD d`
+- `xof 0303txt 0032        template XSkinMeshHeader         {             <3CF169CE-FF7C-44ab-93C0-F78F62D172E2>             WORD nMaxSkinWeightsPerVertex;             WORD nMaxSkinWe`
+- `DisableD3DXPSGP`
+- `D3DXValidIndices:   (Likely problem is that two triangles share same points with opposite orientations)`
+- `D3DXValidIndices: A neighbor triangle index(%d) was found more than once on triangle %d`
+- `D3DXValidIndices: A point(%d) was found more than once in triangle %d`
+- `D3DXValidIndices: An invalid neighbor index value(%d) was found on face %d`
+- `D3DXValidIndices: An invalid index value(%d) was found on face %d`
+- `D3DXValidMesh: Bowtie found around vertex %d shared by faces %d and %d`
+- `D3DXValidMesh:     The fix is to duplicate the vertex so that each fan has its own vertex.`
+- `D3DXValidMesh:     A bowtie is the usage of a single vertex by two separate fans of triangles.`
+- `D3DXValidMesh: A bowtie was found.  Bowties can be fixed by call D3DXCleanMesh`
+- `Texture0@Name`
+- `Failed to create x file data object!`
+- `Texture1`
+- `D3DXCreateText: GetOutlineTextMetrics failed.  Probably no font selected`
+- `@D3DXCreateText: Invalid format parameter`
+- `D3DXCreateText: MakeLinesFromTTPolygon failed`
+- `D3DXCreateText: No text specified`
+- `D3DXCreateText: MakeDisplayListFromGlyph failed`
+- `D3DXCreateText: Alloc of glyphBuf failed`
+- `D3DXCreateText: GetGlyphOutline failed`
+- `D3DXCreateText: CreateOFContext failed`
+- `D3DXCreateText: Non vector font selected`
+- `D3DXCreateText: GetTextMetrics failed.  Probably no font selected`
+- `D3DXCreateText: Invalid extrusion parameter`
+- `D3DXCreateText: Invalid deviation parameter`
+- `D3DXUseFontOutlines:LoopOrientation : Total loop angle is zero, assuming CW orientation`
+- `#File created by Microsoft (R) D3DX library`
+- `Saved by D3DX`
+- `@read error`
+- `d3dcompiler_42.dll`
+- `D3DAssemble`
+- `D3DXAssembleShaderFromFileA`
+- `D3DXAssembleShaderFromFileW`
+- `D3DXAssembleShaderFromResourceA`
+- `D3DXAssembleShaderFromResourceW`
+- `D3DXAssembleShader`
+- `D3DCompile`
+- `D3DXCompileShaderFromFileA`
+- `D3DXCompileShaderFromFileW`
+- `D3DXCompileShaderFromResourceA`
+- `D3DXCompileShaderFromResourceW`
+- `D3DXCompileShader`
+- `D3DPreprocess`
+- `d3dx9_31.dll`
+- `D3DDisassemble`
+- `        //No embedded pixel shader`
+
+## server/mods/deathmatch/libssl-3.dll
+
+- `!This program cannot be run in DOS mode.`
+- `crypto\packet.c`
+- `client finished`
+- `server finished`
+- `ssl_ctx_make_profiles`
+- `ssl_version`
+- `tlsext_hostname`
+- `srp_username`
+- `ticket_appdata`
+- `ssl_client`
+- `ssl_server`
+- `SSL_load_client_CA_file_ex`
+- `Verify error:%s`
+- `ServerPreference`
+- `UnsafeLegacyServerConnect`
+- `ClientRenegotiation`
+- `serverpref`
+- `client_renegotiation`
+- `legacy_server_connect`
+- `no_legacy_server_connect`
+- `ClientSignatureAlgorithms`
+- `client_sigalgs`
+- `ServerInfoFile`
+- `ClientCAFile`
+- `ClientCAPath`
+- `ClientCAStore`
+- `ctrl_switch_option`
+- `C:\GitHub\openssl\include\internal/packet.h`
+- `ossl_ssl_connection_reset`
+- `SSL_CTX_set_ssl_version`
+- `ossl_ssl_connection_new_int`
+- `SSL_key_update`
+- `ssl_log_rsa_client_key_exchange`
+- `SSL_verify_client_post_handshake`
+- `ssl_do_config`
+- `SSL_CTX_use_serverinfo_ex`
+- `SSL_CTX_use_serverinfo_file`
+- `SERVERINFO FOR `
+- `SERVERINFOV2 FOR `
+- `SSLv3/TLS write client hello`
+- `SSLv3/TLS read server hello`
+- `SSLv3/TLS read server certificate`
+- `TLSv1.3 read server compressed certificate`
+- `SSLv3/TLS read server key exchange`
+- `SSLv3/TLS read server certificate request`
+- `SSLv3/TLS read server session ticket`
+- `SSLv3/TLS read server done`
+- `SSLv3/TLS write client certificate`
+- `TLSv1.3 write client compressed certificate`
+- `SSLv3/TLS write client key exchange`
+- `SSLv3/TLS read client hello`
+- `SSLv3/TLS write server hello`
+- `TLSv1.3 write server compressed certificate`
+- `SSLv3/TLS write server done`
+- `SSLv3/TLS read client certificate`
+- `TLSv1.3 read client compressed certificate`
+- `SSLv3/TLS read client key exchange`
+- `TLSv1.3 read server certificate verify`
+- `TLSv1.3 write server certificate verify`
+- `TLSv1.3 write server key update`
+
+## MTA/chrome_elf.dll
+
+- `!This program cannot be run in DOS mode.$`
+- `AES for Intel AES-NI, CRYPTOGAMS by <appro@openssl.org>`
+- `GHASH for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `Montgomery Multiplication for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `SHA1 block transform for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `SHA256 block transform for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `SHA512 block transform for x86, CRYPTOGAMS by <appro@openssl.org>`
+- `No error`
+- `Input/output error`
+- `Exec format error`
+- `Resource temporarily unavailable`
+- `Unknown error`
+- `Resource device`
+- `Invalid argument`
+- `Invalid seek`
+- `Domain error`
+- `Resource deadlock avoided`
+- `Filename too long`
+- `connection already in progress`
+- `connection aborted`
+- `connection refused`
+- `connection reset`
+- `already connected`
+- `no protocol option`
+- `no stream resources`
+- `not connected`
+- `not a socket`
+- `protocol error`
+- `?Visual C++ CRT: Not enough memory to complete call to strerror.`
+- `GetUserDefaultLocaleName`
+- `IsValidLocaleName`
+- `LCIDToLocaleName`
+- `length_error was thrown in -fno-exceptions mode with message "%s"`
+- `949ba8b6a9.dll`
+- `activedetect32.dll`
+- `activedetect64.dll`
+- `bitguard.dll`
+- `bsvc.dll`
+- `chrmxtn.dll`
+- `cplushook.dll`
+- `crdli.dll`
+- `crdli64.dll`
+- `datamngr.dll`
+- `dpinterface32.dll`
+- `explorerex.dll`
+- `libapi2hook.dll`
+- `libinject.dll`
+- `libinject2.dll`
+- `libredir2.dll`
+- `libsvn_tsvn32.dll`
+- `libwinhook.dll`
+- `lmrn.dll`
+- `minisp.dll`
+- `minisp32.dll`
+- `offerswizarddll.dll`
+- `safetynut.dll`
+- `smdmf.dll`
+- `spappsv32.dll`
+- `systemk.dll`
+- `vntsrv.dll`
+
+## MTA/game_sa.dll
+
+- `!This program cannot be run in DOS mode.`
+- `iostream stream error`
+- `bad locale name`
+- `ios_base::failbit set`
+- `invalid string position`
+- `AUDIO\CONFIG\BankLkup.dat`
+- `AUDIO\SFX\`
+- `AUDIO\STREAMS\AA`
+- `AUDIO\STREAMS\ADVERTS`
+- `AUDIO\STREAMS\AMBIENCE`
+- `AUDIO\STREAMS\BEATS`
+- `AUDIO\STREAMS\CH`
+- `AUDIO\STREAMS\CO`
+- `AUDIO\STREAMS\CR`
+- `AUDIO\STREAMS\CUTSCENE`
+- `AUDIO\STREAMS\DS`
+- `AUDIO\STREAMS\HC`
+- `AUDIO\STREAMS\MH`
+- `AUDIO\STREAMS\MR`
+- `AUDIO\STREAMS\NJ`
+- `AUDIO\STREAMS\RE`
+- `AUDIO\STREAMS\RG`
+- `AUDIO\STREAMS\TK`
+- `sparsehash: FATAL ERROR: failed to reallocate %lu elements for ptr %p`
+- `[Invalid parameter] `
+- `Multi Theft Auto.exe`
+- `gta_sa.exe`
+- `gta3.img`
+- `Settings`
+- `Software\Multi Theft Auto: San Andreas All`
+- `MTA San Andreas All`
+- `MTA: San Andreas %s   (CTRL+C to copy)`
+- `MTA: San Andreas`
+- `Your browser will now display a web page with some help infomation.`
+- `(If the page fails to load, paste (CTRL-V) the URL into your web browser)`
+- `https://help.multitheftauto.com/sa/trouble/?v=_VERSION_&id=_ID_&tr=_TROUBLE_`
+- `mta-version-ext`
+- `_VERSION_`
+- `os-version`
+- `real-os-version`
+- `is-admin`
+- `report.log`
+- `https://`
+- `url.dll,FileProtocolHandler `
+- `rundll32.exe`
+- `ntdll.dll`
+- `Failed initialization game_sa`
+- `Memory allocations failed`
+- `DATA\CARMODS.DAT`
+- `DATA\melee.dat`
+- `ANIM\PED.IFP`
+- `DATA\OBJECT.DAT`
+- `data\surface.dat`
+- `data\surfaud.dat`
+- `data\surfinfo.dat`
+- `DATA\water.dat`
+- `DATA\water1.dat`
+- `DATA\WEAPON.DAT`
+- `invalid deque<T> subscript`
+- `modelFlags`
+
+## MTA/cefweb.dll
+
+- `!This program cannot be run in DOS mode.`
+- `iostream stream error`
+- `ios_base::failbit set`
+- `Check failed: ptr_. `
+- `C:\BuildAgent\work\efe6bcffc811af33\vendor\cef3\cef\include\base\cef_scoped_refptr.h`
+- `invalid vector subscript`
+- `invalid string position`
+- `ntdll.dll`
+- `wine_get_version`
+- `GTA:SA Path`
+- `MTA_GTA_PATH`
+- `mta-gta-path`
+- `mta-base-path`
+- `allow-browser-signin`
+- `ShadowDOMV0,CustomElementsV0,HTMLImports`
+- `browser_enable_gpu`
+- `MTA_FORCE_SOFTWARE_RENDERING`
+- `404 - Not found`
+- `unknown error`
+- `WINEPREFIX`
+- `PROTON_VERSION`
+- `CEF initialization skipped - Unable to determine MTA base directory`
+- `CEFLauncher.exe`
+- `WARNING: Running as Administrator - browser features may be limited`
+- `CEF initialization skipped - CEFLauncher not found: %s`
+- `CEF initialization skipped - locales directory not found: %s`
+- `Failed to get current directory: %s`
+- `Failed to change CWD to MTA dir: %s`
+- `cefdebug.txt`
+- `CEF init refused: IFEO redirect detected on CEFLauncher.exe (status=%d view=%ls value=%ls)`
+- `CefInitialize threw exception - CEF features will be disabled`
+- `CefInitialize failed - CEF features will be disabled`
+- `WARNING: Browser event queue size limit reached (%d), dropping oldest events`
+- `Assert failed: !IsMainThread(). `
+- `C:\BuildAgent\work\efe6bcffc811af33\Client\cefweb\CWebCore.cpp`
+- `*.googlevideo.com`
+- `*.google.com`
+- `*.youtube.com`
+- `*.ytimg.com`
+- `*.vimeocdn.com`
+- `*.gstatic.com`
+- `*.googleapis.com`
+- `*.ggpht.com`
+- `[BROWSER] Blocked page: %s`
+- `google.com`
+- `youtube.com`
+- `www.youtube-nocookie.com`
+- `vimeo.com`
+- `player.vimeo.com`
+- `code.jquery.com`
+- `mtasa.com`
+- `multitheftauto.com`
+- `mtavc.com`
+- `www.googleapis.com`
+- `ajax.googleapis.com`
+- `browser_remote_websites`
+- `browser_remote_javascript`
+- `lastupdate`
+- `https://cef.multitheftauto.com/get.php`
+- `mta/cef/browserdata.xml`
+
+## MTA/CEF/CEFLauncher_DLL.dll
+
+- `!This program cannot be run in DOS mode.`
+- `iostream stream error`
+- `bad locale name`
+- `ios_base::failbit set`
+- `triggerEvent`
+- `TriggerLuaEvent`
+- `libcef.dll`
+- `Check failed: ptr_. `
+- `C:\BuildAgent\work\efe6bcffc811af33\vendor\cef3\cef\include\base\cef_scoped_refptr.h`
+- `invalid string position`
+- `invalid string_view position`
+- `unknown error`
+- `[Invalid parameter] `
+- `core.dll`
+- `core_d.dll`
+- `loader.dll`
+- `loader_d.dll`
+- `Check failed: `
+- `Check failed: !name.empty(). `
+- `C:\BuildAgent\work\efe6bcffc811af33\vendor\cef3\cef\libcef_dll\ctocpp\process_message_ctocpp.cc`
+- `Check failed: false. `
+- `) at API version `
+- `Cannot wrap struct with invalid base.size value (got `
+- `C:\BuildAgent\work\efe6bcffc811af33\vendor\cef3\cef\libcef_dll\ctocpp\ctocpp_ref_counted.h`
+- `C:\BuildAgent\work\efe6bcffc811af33\vendor\cef3\cef\libcef_dll\ctocpp\v8_value_ctocpp.cc`
+- `Check failed: handler.get(). `
+- `Check failed: that.get(). `
+- `Check failed: value.get(). `
+- `Check failed: keysList. `
+- `Check failed: argumentsList. `
+- `Check failed: context.get(). `
+- `Check failed: !errorMsg.empty(). `
+- `C:\BuildAgent\work\efe6bcffc811af33\vendor\cef3\cef\libcef_dll\cpptoc\cpptoc_ref_counted.h`
+- `API hashes for libcef and libcef_dll_wrapper do not match.`
+- `Check failed: !strcmp(api_hash, CEF_API_HASH_PLATFORM). `
+- `C:\BuildAgent\work\efe6bcffc811af33\vendor\cef3\cef\libcef_dll\wrapper\libcef_dll_wrapper.cc`
+- `Check failed: !key.empty(). `
+- `Check failed: !path.empty(). `
+- `Check failed: !url.empty(). `
+- `Check failed: data. `
+- `Check failed: !scheme_name.empty(). `
+- `Check failed: task.get(). `
+- `C:\BuildAgent\work\efe6bcffc811af33\vendor\cef3\cef\libcef_dll\ctocpp\list_value_ctocpp.cc`
+- `Object reference incorrectly held at CefShutdown`
+- `Check failed: !IsCefShutdown(). `
+- `C:\BuildAgent\work\efe6bcffc811af33\vendor\cef3\cef\libcef_dll\shutdown_checker.cc`
+- `C:\BuildAgent\work\efe6bcffc811af33\vendor\cef3\cef\libcef_dll\cpptoc\base_ref_counted_cpptoc.cc`
+- `Check failed: base. `
+- `Check failed: self. `
+- `C:\BuildAgent\work\efe6bcffc811af33\vendor\cef3\cef\libcef_dll\cpptoc\v8_accessor_cpptoc.cc`
+- `Check failed: name. `
+- `Check failed: object. `
+- `Check failed: retval. `
+- `Check failed: exception. `
+- `Check failed: value. `
+- `Check failed: s. `
+- `C:\BuildAgent\work\efe6bcffc811af33\vendor\cef3\cef\libcef_dll\cpptoc\v8_array_buffer_release_callback_cpptoc.cc`
+- `Check failed: buffer. `
+- `C:\BuildAgent\work\efe6bcffc811af33\vendor\cef3\cef\libcef_dll\cpptoc\v8_handler_cpptoc.cc`
+- `Check failed: argumentsCount == 0 || arguments. `
+
+## MTA/vulkan-1.dll
+
+- `!This program cannot be run in DOS mode.$`
+- `No error`
+- `Input/output error`
+- `Exec format error`
+- `Resource temporarily unavailable`
+- `Unknown error`
+- `Resource device`
+- `Invalid argument`
+- `Invalid seek`
+- `Domain error`
+- `Resource deadlock avoided`
+- `Filename too long`
+- `connection already in progress`
+- `connection aborted`
+- `connection refused`
+- `connection reset`
+- `already connected`
+- `no protocol option`
+- `no stream resources`
+- `not connected`
+- `not a socket`
+- `protocol error`
+- `GetUserDefaultLocaleName`
+- `IsValidLocaleName`
+- `LCIDToLocaleName`
+- `vkGetPhysicalDeviceExternalImageFormatPropertiesNV: Invalid physicalDevice [VUID-vkGetPhysicalDeviceExternalImageFormatPropertiesNV-physicalDevice-parameter]`
+- `vkGetPhysicalDeviceExternalImageFormatPropertiesNV: Invalid physicalDevice [VUID-vkGetPhysicalDeviceSurfaceCapabilities2EXT-physicalDevice-parameter]`
+- `vkReleaseDisplayEXT: Invalid physicalDevice [VUID-vkReleaseDisplayEXT-physicalDevice-parameter]`
+- `ICD "%s" associated with VkPhysicalDevice does not support vkReleaseDisplayEXT - Consequently, the call is invalid because it should not be possible to acquire a display on this de`
+- `vkGetPhysicalDeviceSurfacePresentModes2EXT: Invalid physicalDevice [VUID-vkGetPhysicalDeviceSurfacePresentModes2EXT-physicalDevice-parameter]`
+- `vkGetDeviceGroupSurfacePresentModes2EXT: Invalid device [VUID-vkGetDeviceGroupSurfacePresentModes2EXT-device-parameter]`
+- `vkGetDeviceGroupSurfacePresentModes2EXT Terminator: Invalid device handle. This is likely the result of a layer wrapping device handles and failing to unwrap them in all functions.`
+- `vkGetDeviceGroupSurfacePresentModes2EXT: Invalid pSurfaceInfo pointer [VUID-vkGetDeviceGroupSurfacePresentModes2EXT-pSurfaceInfo-parameter]`
+- `vkGetPhysicalDeviceToolPropertiesEXT: Invalid physicalDevice [VUID-vkGetPhysicalDeviceToolPropertiesEXT-physicalDevice-parameter]`
+- `vkGetPhysicalDeviceFeatures`
+- `vkGetPhysicalDeviceFormatProperties`
+- `vkInvalidateMappedMemoryRanges`
+- `vkCreateEvent`
+- `vkDestroyEvent`
+- `vkGetEventStatus`
+- `vkSetEvent`
+- `vkResetEvent`
+- `vkGetImageSubresourceLayout`
+- `vkCreateShaderModule`
+- `vkDestroyShaderModule`
+- `vkUpdateDescriptorSets`
+- `vkCreateRenderPass`
+- `vkDestroyRenderPass`
+- `vkGetRenderAreaGranularity`
+- `vkCreateCommandPool`
+- `vkDestroyCommandPool`
+- `vkResetCommandPool`
+- `vkAllocateCommandBuffers`
+- `vkFreeCommandBuffers`
+- `vkBeginCommandBuffer`
+- `vkEndCommandBuffer`
+- `vkResetCommandBuffer`
+- `vkCmdUpdateBuffer`
+- `vkCmdSetEvent`
+- `vkCmdResetEvent`
+
+## Multi Theft Auto.exe
+
+- `!This program cannot be run in DOS mode.`
+- `loader.dll`
+- `bad locale name`
+- `invalid string position`
+- `Launcher Main: DoWinMain function not found`
+- `Invalid format string.`
+- `Missing '}' in format string.`
+- `Launcher Main: Invalid launch path: '{}'`
+- `Launcher Main: MTA directory not found from: '{}'`
+- `invalid fill character '{'`
+- `Invalid type specification.`
+- `Invalid presentation type specifier`
+- `Invalid presentation type for bool`
+- `Invalid presentation type for char`
+- `Invalid presentation type for integer`
+- `Invalid presentation type for floating-point`
+- `Invalid presentation type for string`
+- `Invalid presentation type for pointer`
+- `Launcher Main: COM initialization failed (hr=0x{:08X})`
+- `Launcher Main: Launch: '%s', MTA: '%s'`
+- `Launcher Main: Failed to load: '{}'`
+- `Launcher Main: Build the 'Loader' project to create loader_d.dll`
+- `loader-dll-missing`
+- `loader-dll-not-loadable`
+- `Missing precision specifier.`
+- `Invalid fill (too long).`
+- `Argument not found.`
+- `integral cannot be stored in char`
+- `unknown error`
+- `[Invalid parameter] `
+- `Multi Theft Auto.exe`
+- `gta_sa.exe`
+- `gta3.img`
+- `gta3.dat`
+- `Settings`
+- `Software\Multi Theft Auto: San Andreas All`
+- `MTA San Andreas All`
+- `MTA: San Andreas %s   (CTRL+C to copy)`
+- `MTA: San Andreas`
+- `Your browser will now display a web page with some help infomation.`
+- `(If the page fails to load, paste (CTRL-V) the URL into your web browser)`
+- `https://help.multitheftauto.com/sa/trouble/?v=_VERSION_&id=_ID_&tr=_TROUBLE_`
+- `mta-version-ext`
+- `_VERSION_`
+- `os-version`
+- `real-os-version`
+- `is-admin`
+- `report.log`
+- `Error %u: %s`
+- `https://`
+- `url.dll,FileProtocolHandler `
+- `rundll32.exe`
+- `invalid deque<T> subscript`
+- `device or resource busy`
+- `invalid argument`
+- `resource deadlock would occur`
+- `resource unavailable try again`
+- `already connected`
+- `connection aborted`
+- `connection already in progress`
+
+## Uninstall.exe
+
+- `!This program cannot be run in DOS mode.`
+- `AdjustTokenPrivileges`
+- `OpenProcessToken`
+- `ADVAPI32.dll`
+- `SHELL32.dll`
+- `ole32.dll`
+- `COMCTL32.dll`
+- `GetClientRect`
+- `InvalidateRect`
+- `RegisterClassW`
+- `ScreenToClient`
+- `USER32.dll`
+- `GDI32.dll`
+- `GetPrivateProfileStringW`
+- `WritePrivateProfileStringW`
+- `GetLastError`
+- `GetCommandLineW`
+- `GetVersionExW`
+- `SetErrorMode`
+- `KERNEL32.dll`
+- `GetFileVersionInfoW`
+- `GetFileVersionInfoSizeW`
+- `[Rename]`
+- `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"><assemblyIdentity version="1.0.0.0" processorArchite`
+

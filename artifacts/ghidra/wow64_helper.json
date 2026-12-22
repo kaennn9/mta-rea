@@ -1,0 +1,963 @@
+{
+ "module": "wow64_helper",
+ "functions_total": 927,
+ "functions_written": 826,
+ "code_bytes_span": 174515,
+ "c_text_bytes": 4048133,
+ "top_functions": [
+  {
+   "address": "0x140027cb0",
+   "name": "FUN_140027cb0",
+   "span": 4757,
+   "c_bytes": 35820,
+   "path": "functions/0x140027cb0.c"
+  },
+  {
+   "address": "0x1400026c0",
+   "name": "FUN_1400026c0",
+   "span": 2872,
+   "c_bytes": 20062,
+   "path": "functions/0x1400026c0.c"
+  },
+  {
+   "address": "0x140008120",
+   "name": "FUN_140008120",
+   "span": 2808,
+   "c_bytes": 18387,
+   "path": "functions/0x140008120.c"
+  },
+  {
+   "address": "0x140006680",
+   "name": "FUN_140006680",
+   "span": 2803,
+   "c_bytes": 19616,
+   "path": "functions/0x140006680.c"
+  },
+  {
+   "address": "0x14001788c",
+   "name": "FUN_14001788c",
+   "span": 2098,
+   "c_bytes": 15129,
+   "path": "functions/0x14001788c.c"
+  },
+  {
+   "address": "0x14000b4c0",
+   "name": "FUN_14000b4c0",
+   "span": 2080,
+   "c_bytes": 18514,
+   "path": "functions/0x14000b4c0.c"
+  },
+  {
+   "address": "0x14000c3c0",
+   "name": "FUN_14000c3c0",
+   "span": 1665,
+   "c_bytes": 13133,
+   "path": "functions/0x14000c3c0.c"
+  },
+  {
+   "address": "0x140003f40",
+   "name": "FUN_140003f40",
+   "span": 1661,
+   "c_bytes": 14760,
+   "path": "functions/0x140003f40.c"
+  },
+  {
+   "address": "0x14001a860",
+   "name": "FUN_14001a860",
+   "span": 1508,
+   "c_bytes": 12767,
+   "path": "functions/0x14001a860.c"
+  },
+  {
+   "address": "0x14000a8c0",
+   "name": "FUN_14000a8c0",
+   "span": 1476,
+   "c_bytes": 12516,
+   "path": "functions/0x14000a8c0.c"
+  },
+  {
+   "address": "0x14001ae48",
+   "name": "FUN_14001ae48",
+   "span": 1391,
+   "c_bytes": 13184,
+   "path": "functions/0x14001ae48.c"
+  },
+  {
+   "address": "0x140029fb0",
+   "name": "FUN_140029fb0",
+   "span": 1375,
+   "c_bytes": 10003,
+   "path": "functions/0x140029fb0.c"
+  },
+  {
+   "address": "0x14002b900",
+   "name": "FUN_14002b900",
+   "span": 1344,
+   "c_bytes": 24619,
+   "path": "functions/0x14002b900.c"
+  },
+  {
+   "address": "0x1400014b0",
+   "name": "FUN_1400014b0",
+   "span": 1331,
+   "c_bytes": 11819,
+   "path": "functions/0x1400014b0.c"
+  },
+  {
+   "address": "0x140013838",
+   "name": "FUN_140013838",
+   "span": 1327,
+   "c_bytes": 12599,
+   "path": "functions/0x140013838.c"
+  },
+  {
+   "address": "0x140013348",
+   "name": "FUN_140013348",
+   "span": 1255,
+   "c_bytes": 12078,
+   "path": "functions/0x140013348.c"
+  },
+  {
+   "address": "0x140016b54",
+   "name": "FUN_140016b54",
+   "span": 1244,
+   "c_bytes": 13563,
+   "path": "functions/0x140016b54.c"
+  },
+  {
+   "address": "0x14000aff0",
+   "name": "FUN_14000aff0",
+   "span": 1212,
+   "c_bytes": 11300,
+   "path": "functions/0x14000aff0.c"
+  },
+  {
+   "address": "0x140023820",
+   "name": "FUN_140023820",
+   "span": 1204,
+   "c_bytes": 10448,
+   "path": "functions/0x140023820.c"
+  },
+  {
+   "address": "0x1400091d0",
+   "name": "FUN_1400091d0",
+   "span": 1198,
+   "c_bytes": 11310,
+   "path": "functions/0x1400091d0.c"
+  },
+  {
+   "address": "0x140027840",
+   "name": "FUN_140027840",
+   "span": 1132,
+   "c_bytes": 9429,
+   "path": "functions/0x140027840.c"
+  },
+  {
+   "address": "0x14001a400",
+   "name": "FUN_14001a400",
+   "span": 1117,
+   "c_bytes": 11378,
+   "path": "functions/0x14001a400.c"
+  },
+  {
+   "address": "0x140009ec0",
+   "name": "FUN_140009ec0",
+   "span": 1112,
+   "c_bytes": 10951,
+   "path": "functions/0x140009ec0.c"
+  },
+  {
+   "address": "0x14000a330",
+   "name": "FUN_14000a330",
+   "span": 1089,
+   "c_bytes": 10540,
+   "path": "functions/0x14000a330.c"
+  },
+  {
+   "address": "0x14000bfc0",
+   "name": "FUN_14000bfc0",
+   "span": 1004,
+   "c_bytes": 10398,
+   "path": "functions/0x14000bfc0.c"
+  },
+  {
+   "address": "0x1400045e0",
+   "name": "FUN_1400045e0",
+   "span": 1000,
+   "c_bytes": 10702,
+   "path": "functions/0x1400045e0.c"
+  },
+  {
+   "address": "0x140007830",
+   "name": "FUN_140007830",
+   "span": 997,
+   "c_bytes": 9834,
+   "path": "functions/0x140007830.c"
+  },
+  {
+   "address": "0x1400071a0",
+   "name": "FUN_1400071a0",
+   "span": 988,
+   "c_bytes": 9209,
+   "path": "functions/0x1400071a0.c"
+  },
+  {
+   "address": "0x1400195e4",
+   "name": "FUN_1400195e4",
+   "span": 950,
+   "c_bytes": 11130,
+   "path": "functions/0x1400195e4.c"
+  },
+  {
+   "address": "0x14000f710",
+   "name": "FUN_14000f710",
+   "span": 942,
+   "c_bytes": 11980,
+   "path": "functions/0x14000f710.c"
+  },
+  {
+   "address": "0x140029400",
+   "name": "FUN_140029400",
+   "span": 914,
+   "c_bytes": 9254,
+   "path": "functions/0x140029400.c"
+  },
+  {
+   "address": "0x140021768",
+   "name": "FUN_140021768",
+   "span": 910,
+   "c_bytes": 7768,
+   "path": "functions/0x140021768.c"
+  },
+  {
+   "address": "0x14001ff60",
+   "name": "FUN_14001ff60",
+   "span": 852,
+   "c_bytes": 10419,
+   "path": "functions/0x14001ff60.c"
+  },
+  {
+   "address": "0x14000ee10",
+   "name": "FUN_14000ee10",
+   "span": 848,
+   "c_bytes": 10907,
+   "path": "functions/0x14000ee10.c"
+  },
+  {
+   "address": "0x140025bd4",
+   "name": "FUN_140025bd4",
+   "span": 845,
+   "c_bytes": 8462,
+   "path": "functions/0x140025bd4.c"
+  },
+  {
+   "address": "0x140008d90",
+   "name": "FUN_140008d90",
+   "span": 842,
+   "c_bytes": 8176,
+   "path": "functions/0x140008d90.c"
+  },
+  {
+   "address": "0x14001014c",
+   "name": "FUN_14001014c",
+   "span": 805,
+   "c_bytes": 9702,
+   "path": "functions/0x14001014c.c"
+  },
+  {
+   "address": "0x14002b1d0",
+   "name": "FUN_14002b1d0",
+   "span": 780,
+   "c_bytes": 6946,
+   "path": "functions/0x14002b1d0.c"
+  },
+  {
+   "address": "0x140013fd4",
+   "name": "FUN_140013fd4",
+   "span": 772,
+   "c_bytes": 8304,
+   "path": "functions/0x140013fd4.c"
+  },
+  {
+   "address": "0x1400050a0",
+   "name": "FUN_1400050a0",
+   "span": 768,
+   "c_bytes": 8354,
+   "path": "functions/0x1400050a0.c"
+  },
+  {
+   "address": "0x14000ce80",
+   "name": "FUN_14000ce80",
+   "span": 766,
+   "c_bytes": 7060,
+   "path": "functions/0x14000ce80.c"
+  },
+  {
+   "address": "0x14000cb50",
+   "name": "FUN_14000cb50",
+   "span": 762,
+   "c_bytes": 9011,
+   "path": "functions/0x14000cb50.c"
+  },
+  {
+   "address": "0x140029840",
+   "name": "FUN_140029840",
+   "span": 760,
+   "c_bytes": 17557,
+   "path": "functions/0x140029840.c"
+  },
+  {
+   "address": "0x140004b80",
+   "name": "FUN_140004b80",
+   "span": 754,
+   "c_bytes": 8717,
+   "path": "functions/0x140004b80.c"
+  },
+  {
+   "address": "0x140015438",
+   "name": "FUN_140015438",
+   "span": 750,
+   "c_bytes": 7937,
+   "path": "functions/0x140015438.c"
+  },
+  {
+   "address": "0x14002679c",
+   "name": "FUN_14002679c",
+   "span": 726,
+   "c_bytes": 8439,
+   "path": "functions/0x14002679c.c"
+  },
+  {
+   "address": "0x14002c090",
+   "name": "FUN_14002c090",
+   "span": 719,
+   "c_bytes": 14309,
+   "path": "functions/0x14002c090.c"
+  },
+  {
+   "address": "0x140019c54",
+   "name": "FUN_140019c54",
+   "span": 704,
+   "c_bytes": 8848,
+   "path": "functions/0x140019c54.c"
+  },
+  {
+   "address": "0x14000e900",
+   "name": "FUN_14000e900",
+   "span": 700,
+   "c_bytes": 10066,
+   "path": "functions/0x14000e900.c"
+  },
+  {
+   "address": "0x14001999c",
+   "name": "FUN_14001999c",
+   "span": 695,
+   "c_bytes": 8684,
+   "path": "functions/0x14001999c.c"
+  },
+  {
+   "address": "0x14001c7f0",
+   "name": "FUN_14001c7f0",
+   "span": 695,
+   "c_bytes": 7587,
+   "path": "functions/0x14001c7f0.c"
+  },
+  {
+   "address": "0x1400175dc",
+   "name": "FUN_1400175dc",
+   "span": 685,
+   "c_bytes": 7318,
+   "path": "functions/0x1400175dc.c"
+  },
+  {
+   "address": "0x14001476c",
+   "name": "FUN_14001476c",
+   "span": 675,
+   "c_bytes": 7998,
+   "path": "functions/0x14001476c.c"
+  },
+  {
+   "address": "0x140024264",
+   "name": "FUN_140024264",
+   "span": 673,
+   "c_bytes": 7399,
+   "path": "functions/0x140024264.c"
+  },
+  {
+   "address": "0x14001b73c",
+   "name": "FUN_14001b73c",
+   "span": 668,
+   "c_bytes": 7663,
+   "path": "functions/0x14001b73c.c"
+  },
+  {
+   "address": "0x140007590",
+   "name": "FUN_140007590",
+   "span": 666,
+   "c_bytes": 7533,
+   "path": "functions/0x140007590.c"
+  },
+  {
+   "address": "0x140005910",
+   "name": "FUN_140005910",
+   "span": 662,
+   "c_bytes": 9267,
+   "path": "functions/0x140005910.c"
+  },
+  {
+   "address": "0x140010ea0",
+   "name": "FUN_140010ea0",
+   "span": 660,
+   "c_bytes": 6604,
+   "path": "functions/0x140010ea0.c"
+  },
+  {
+   "address": "0x14001b4a8",
+   "name": "FUN_14001b4a8",
+   "span": 658,
+   "c_bytes": 7650,
+   "path": "functions/0x14001b4a8.c"
+  },
+  {
+   "address": "0x14002aa50",
+   "name": "FUN_14002aa50",
+   "span": 642,
+   "c_bytes": 6606,
+   "path": "functions/0x14002aa50.c"
+  }
+ ],
+ "byte_histogram": [
+  {
+   "lo": 0,
+   "hi": 64,
+   "count": 318
+  },
+  {
+   "lo": 64,
+   "hi": 256,
+   "count": 314
+  },
+  {
+   "lo": 256,
+   "hi": 1024,
+   "count": 170
+  },
+  {
+   "lo": 1024,
+   "hi": 4096,
+   "count": 23
+  },
+  {
+   "lo": 4096,
+   "hi": 16384,
+   "count": 1
+  },
+  {
+   "lo": 16384,
+   "hi": 1073741824,
+   "count": 0
+  }
+ ],
+ "top_calls": [
+  [
+   "SUB161",
+   253
+  ],
+  [
+   "thunk_FUN_140021420",
+   237
+  ],
+  [
+   "SUB321",
+   217
+  ],
+  [
+   "_invoke_watson",
+   191
+  ],
+  [
+   "FUN_140021420",
+   150
+  ],
+  [
+   "CONCAT71",
+   135
+  ],
+  [
+   "FUN_14002b900",
+   117
+  ],
+  [
+   "FUN_1400167bc",
+   110
+  ],
+  [
+   "FUN_1400128cc",
+   110
+  ],
+  [
+   "LOCK",
+   70
+  ],
+  [
+   "UNLOCK",
+   70
+  ],
+  [
+   "FUN_1400164b4",
+   57
+  ],
+  [
+   "block",
+   51
+  ],
+  [
+   "operator",
+   50
+  ],
+  [
+   "FUN_14002c090",
+   49
+  ],
+  [
+   "FUN_140001a60",
+   48
+  ],
+  [
+   "CONCAT44",
+   47
+  ],
+  [
+   "FUN_1400019f0",
+   43
+  ],
+  [
+   "FUN_140017338",
+   43
+  ],
+  [
+   "GetLastError",
+   41
+  ],
+  [
+   "strlen",
+   39
+  ],
+  [
+   "FUN_140012228",
+   36
+  ],
+  [
+   "FUN_140016400",
+   36
+  ],
+  [
+   "FUN_140002400",
+   34
+  ],
+  [
+   "__acrt_unlock",
+   34
+  ],
+  [
+   "vmovntdq_avx",
+   30
+  ],
+  [
+   "FUN_14000da00",
+   28
+  ],
+  [
+   "FUN_14001223c",
+   25
+  ],
+  [
+   "__acrt_lock",
+   23
+  ],
+  [
+   "FUN_140001380",
+   22
+  ],
+  [
+   "FUN_1400160b8",
+   22
+  ],
+  [
+   "FUN_140020500",
+   20
+  ],
+  [
+   "FUN_140017390",
+   20
+  ],
+  [
+   "thunk_FUN_140001380",
+   19
+  ],
+  [
+   "FUN_140022b64",
+   19
+  ],
+  [
+   "FUN_14000da80",
+   18
+  ],
+  [
+   "FUN_140001470",
+   17
+  ],
+  [
+   "swi",
+   16
+  ],
+  [
+   "FUN_14001ddc0",
+   16
+  ],
+  [
+   "_malloc_base",
+   16
+  ],
+  [
+   "FUN_140024b14",
+   16
+  ],
+  [
+   "_calloc_base",
+   15
+  ],
+  [
+   "FUN_140011570",
+   14
+  ],
+  [
+   "FUN_14001fbc4",
+   14
+  ],
+  [
+   "FUN_1400107b4",
+   13
+  ],
+  [
+   "CloseHandle",
+   13
+  ],
+  [
+   "FUN_14001e2d0",
+   13
+  ],
+  [
+   "memcmp",
+   12
+  ],
+  [
+   "FUN_140024a34",
+   12
+  ],
+  [
+   "FUN_140003720",
+   11
+  ],
+  [
+   "FUN_14001d1a8",
+   11
+  ],
+  [
+   "_LocaleUpdate",
+   11
+  ],
+  [
+   "FUN_140026df0",
+   11
+  ],
+  [
+   "atexit",
+   10
+  ],
+  [
+   "FUN_140001240",
+   10
+  ],
+  [
+   "CONCAT62",
+   10
+  ],
+  [
+   "FUN_14000ee10",
+   10
+  ],
+  [
+   "FUN_140003a00",
+   10
+  ],
+  [
+   "pcmpestrm",
+   10
+  ],
+  [
+   "FUN_14001df10",
+   10
+  ],
+  [
+   "FUN_140022ba4",
+   10
+  ],
+  [
+   "address",
+   10
+  ],
+  [
+   "FUN_140011618",
+   9
+  ],
+  [
+   "FUN_14000aea0",
+   9
+  ],
+  [
+   "CONCAT31",
+   9
+  ],
+  [
+   "__AdjustPointer",
+   9
+  ],
+  [
+   "FUN_14001e250",
+   9
+  ],
+  [
+   "FUN_14001e2c4",
+   9
+  ],
+  [
+   "FUN_14001d78c",
+   9
+  ],
+  [
+   "FUN_14001d9b4",
+   9
+  ],
+  [
+   "FUN_1400214e0",
+   9
+  ],
+  [
+   "FUN_14000f6c4",
+   8
+  ],
+  [
+   "FUN_1400123d0",
+   8
+  ],
+  [
+   "FUN_140015bc0",
+   8
+  ],
+  [
+   "FUN_140016798",
+   8
+  ],
+  [
+   "memcpy_s",
+   8
+  ],
+  [
+   "CONCAT11",
+   7
+  ],
+  [
+   "FUN_14000d250",
+   7
+  ],
+  [
+   "FUN_1400038c0",
+   7
+  ],
+  [
+   "FUN_14000da40",
+   7
+  ],
+  [
+   "FUN_14000bd50",
+   7
+  ],
+  [
+   "thunk_FUN_14000fd10",
+   7
+  ],
+  [
+   "FUN_14001db30",
+   7
+  ],
+  [
+   "FUN_14001666c",
+   7
+  ],
+  [
+   "FUN_14001f690",
+   7
+  ],
+  [
+   "FrameUnwindToEmptyState",
+   7
+  ],
+  [
+   "FUN_1400119c4",
+   7
+  ],
+  [
+   "__except_validate_context_record",
+   7
+  ],
+  [
+   "SetLastError",
+   7
+  ],
+  [
+   "DecompHandler",
+   7
+  ],
+  [
+   "ReadEntry",
+   7
+  ],
+  [
+   "DeleteCriticalSection",
+   7
+  ],
+  [
+   "FUN_14001674c",
+   7
+  ],
+  [
+   "FUN_14001fc24",
+   7
+  ],
+  [
+   "FUN_140024130",
+   7
+  ],
+  [
+   "vpand_avx",
+   7
+  ],
+  [
+   "FUN_140005be0",
+   6
+  ],
+  [
+   "GetProcAddress",
+   6
+  ],
+  [
+   "FUN_140001fd0",
+   6
+  ],
+  [
+   "FUN_1400024c0",
+   6
+  ]
+ ],
+ "top_strings": [
+  "(null)",
+  "general",
+  "MessageBoxW",
+  "list too long",
+  "0123456789ABCDEF",
+  "api-ms-",
+  "FlsAlloc",
+  "FlsFree",
+  "FlsGetValue",
+  "FlsSetValue",
+  "InitializeCriticalSectionEx",
+  "AppPolicyGetProcessTerminationMethod",
+  "AppPolicyGetWindowingModel",
+  "LCMapStringEx",
+  "LocaleNameToLCID",
+  "SystemFunction036",
+  "MessageBoxA",
+  "GetActiveWindow",
+  "GetLastActivePopup",
+  "GetProcessWindowStation",
+  "GetUserObjectInformationW",
+  "FlsGetValue2",
+  "ja-JP",
+  "zh-CN",
+  "ko-KR",
+  "zh-TW",
+  "CONOUT$",
+  "bad array new length",
+  "Unknown exception",
+  "LoadLibrary \\'%s\\' succeeded on change to directory \\'%s\\'",
+  "DoWinMain",
+  "  [DUP x%u]",
+  "report.log",
+  "%u: %s %s [%s] - ",
+  "m_BufferPos <= (int)m_ItemBufferArray.size()",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Shared\\\\sdk\\\\SharedUtil.Profiling.hpp",
+  "Settings",
+  "MTA San Andreas All",
+  "Software\\\\Multi Theft Auto: San Andreas All",
+  "mta-version-ext",
+  "os-version",
+  "real-os-version",
+  "is-admin",
+  "%05d-%05d",
+  "Error %u: %s",
+  "%02d:%02d:%02d",
+  ".%03d",
+  "%02d-%02d-%02d ",
+  "gta_sa.exe",
+  "Multi Theft Auto.exe",
+  "gta3.img",
+  "models",
+  "gta3.dat",
+  "[Format exception] ",
+  "[Invalid parameter] ",
+  "iIndex",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Shared\\\\sdk\\\\SString.hpp",
+  "map/set too long",
+  "deque<T> too long",
+  "string too long",
+  "vector too long",
+  "invalid string position",
+  "invalid deque<T> subscript",
+  "generic",
+  "%d.%d.%d-%d.%05d.%d",
+  "bad allocation",
+  "!x-sys-default-locale",
+  "success",
+  "unknown error",
+  "invalid random_device value",
+  "kernel32.dll",
+  "GetSystemTimePreciseAsFileTime",
+  "GetTempPath2W",
+  "SectionFlags",
+  "bad exception",
+  "Microsoft Visual C++ Runtime Library",
+  "Assertion failed!",
+  "Program: ",
+  "<program name unknown>",
+  "File: ",
+  "Line: ",
+  "Expression: ",
+  "For information on how your program can cause an assertion\\nfailure, see the Visual C++ documentation on asserts",
+  "(Press Retry to debug the application - JIT must be enabled)",
+  "Assertion failed: %Ts, file %Ts, line %d\\n",
+  "UTF-8",
+  "UTF-16LEUNICODE",
+  "mscoree.dll",
+  "CorExitProcess",
+  "e+000",
+  "ext-ms-",
+  "AppPolicyGetShowDeveloperDiagnostic",
+  "AreFileApisANSI",
+  "1#INF",
+  "1#QNAN",
+  "1#SNAN",
+  "1#IND",
+  "log10"
+ ]
+}

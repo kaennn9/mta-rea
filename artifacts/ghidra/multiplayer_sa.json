@@ -1,0 +1,1005 @@
+{
+ "module": "multiplayer_sa",
+ "functions_total": 2315,
+ "functions_written": 2176,
+ "code_bytes_span": 287608,
+ "c_text_bytes": 8020109,
+ "top_functions": [
+  {
+   "address": "0x100063f0",
+   "name": "FUN_100063f0",
+   "span": 7428,
+   "c_bytes": 25846,
+   "path": "functions/0x100063f0.c"
+  },
+  {
+   "address": "0x1004b263",
+   "name": "FUN_1004b263",
+   "span": 5458,
+   "c_bytes": 44403,
+   "path": "functions/0x1004b263.c"
+  },
+  {
+   "address": "0x100274f0",
+   "name": "FUN_100274f0",
+   "span": 3636,
+   "c_bytes": 28479,
+   "path": "functions/0x100274f0.c"
+  },
+  {
+   "address": "0x10026730",
+   "name": "FUN_10026730",
+   "span": 3518,
+   "c_bytes": 23080,
+   "path": "functions/0x10026730.c"
+  },
+  {
+   "address": "0x10010170",
+   "name": "FUN_10010170",
+   "span": 2573,
+   "c_bytes": 17494,
+   "path": "functions/0x10010170.c"
+  },
+  {
+   "address": "0x10023a00",
+   "name": "FUN_10023a00",
+   "span": 2183,
+   "c_bytes": 14908,
+   "path": "functions/0x10023a00.c"
+  },
+  {
+   "address": "0x10022320",
+   "name": "FUN_10022320",
+   "span": 2164,
+   "c_bytes": 16757,
+   "path": "functions/0x10022320.c"
+  },
+  {
+   "address": "0x10011230",
+   "name": "FUN_10011230",
+   "span": 1887,
+   "c_bytes": 15914,
+   "path": "functions/0x10011230.c"
+  },
+  {
+   "address": "0x1002a380",
+   "name": "FUN_1002a380",
+   "span": 1799,
+   "c_bytes": 11807,
+   "path": "functions/0x1002a380.c"
+  },
+  {
+   "address": "0x1001edc0",
+   "name": "FUN_1001edc0",
+   "span": 1791,
+   "c_bytes": 13318,
+   "path": "functions/0x1001edc0.c"
+  },
+  {
+   "address": "0x1002ad00",
+   "name": "FUN_1002ad00",
+   "span": 1786,
+   "c_bytes": 15891,
+   "path": "functions/0x1002ad00.c"
+  },
+  {
+   "address": "0x10029710",
+   "name": "FUN_10029710",
+   "span": 1773,
+   "c_bytes": 16076,
+   "path": "functions/0x10029710.c"
+  },
+  {
+   "address": "0x10025420",
+   "name": "FUN_10025420",
+   "span": 1564,
+   "c_bytes": 12885,
+   "path": "functions/0x10025420.c"
+  },
+  {
+   "address": "0x1001e3a0",
+   "name": "FUN_1001e3a0",
+   "span": 1448,
+   "c_bytes": 12129,
+   "path": "functions/0x1001e3a0.c"
+  },
+  {
+   "address": "0x1002b510",
+   "name": "FUN_1002b510",
+   "span": 1410,
+   "c_bytes": 13547,
+   "path": "functions/0x1002b510.c"
+  },
+  {
+   "address": "0x100201f0",
+   "name": "FUN_100201f0",
+   "span": 1371,
+   "c_bytes": 12985,
+   "path": "functions/0x100201f0.c"
+  },
+  {
+   "address": "0x10028330",
+   "name": "FUN_10028330",
+   "span": 1362,
+   "c_bytes": 11094,
+   "path": "functions/0x10028330.c"
+  },
+  {
+   "address": "0x100387b1",
+   "name": "FUN_100387b1",
+   "span": 1355,
+   "c_bytes": 11439,
+   "path": "functions/0x100387b1.c"
+  },
+  {
+   "address": "0x100344b0",
+   "name": "FUN_100344b0",
+   "span": 1318,
+   "c_bytes": 21534,
+   "path": "functions/0x100344b0.c"
+  },
+  {
+   "address": "0x1003bd96",
+   "name": "FUN_1003bd96",
+   "span": 1301,
+   "c_bytes": 13243,
+   "path": "functions/0x1003bd96.c"
+  },
+  {
+   "address": "0x10036995",
+   "name": "FUN_10036995",
+   "span": 1262,
+   "c_bytes": 10302,
+   "path": "functions/0x10036995.c"
+  },
+  {
+   "address": "0x1000f320",
+   "name": "FUN_1000f320",
+   "span": 1261,
+   "c_bytes": 10921,
+   "path": "functions/0x1000f320.c"
+  },
+  {
+   "address": "0x1000f940",
+   "name": "FUN_1000f940",
+   "span": 1253,
+   "c_bytes": 10899,
+   "path": "functions/0x1000f940.c"
+  },
+  {
+   "address": "0x1004ad90",
+   "name": "FUN_1004ad90",
+   "span": 1234,
+   "c_bytes": 12261,
+   "path": "functions/0x1004ad90.c"
+  },
+  {
+   "address": "0x10013d50",
+   "name": "FUN_10013d50",
+   "span": 1227,
+   "c_bytes": 11052,
+   "path": "functions/0x10013d50.c"
+  },
+  {
+   "address": "0x10012350",
+   "name": "FUN_10012350",
+   "span": 1211,
+   "c_bytes": 9528,
+   "path": "functions/0x10012350.c"
+  },
+  {
+   "address": "0x1000d3d0",
+   "name": "FUN_1000d3d0",
+   "span": 1119,
+   "c_bytes": 9529,
+   "path": "functions/0x1000d3d0.c"
+  },
+  {
+   "address": "0x1000db60",
+   "name": "FUN_1000db60",
+   "span": 1108,
+   "c_bytes": 10778,
+   "path": "functions/0x1000db60.c"
+  },
+  {
+   "address": "0x1003b93e",
+   "name": "FUN_1003b93e",
+   "span": 1106,
+   "c_bytes": 11311,
+   "path": "functions/0x1003b93e.c"
+  },
+  {
+   "address": "0x1000ebc0",
+   "name": "FUN_1000ebc0",
+   "span": 1080,
+   "c_bytes": 5588,
+   "path": "functions/0x1000ebc0.c"
+  },
+  {
+   "address": "0x10010dc0",
+   "name": "FUN_10010dc0",
+   "span": 1079,
+   "c_bytes": 9990,
+   "path": "functions/0x10010dc0.c"
+  },
+  {
+   "address": "0x1003b501",
+   "name": "FUN_1003b501",
+   "span": 1079,
+   "c_bytes": 12113,
+   "path": "functions/0x1003b501.c"
+  },
+  {
+   "address": "0x100249e0",
+   "name": "FUN_100249e0",
+   "span": 1069,
+   "c_bytes": 9752,
+   "path": "functions/0x100249e0.c"
+  },
+  {
+   "address": "0x1001d330",
+   "name": "FUN_1001d330",
+   "span": 1055,
+   "c_bytes": 11128,
+   "path": "functions/0x1001d330.c"
+  },
+  {
+   "address": "0x1002f0b0",
+   "name": "FUN_1002f0b0",
+   "span": 1052,
+   "c_bytes": 7954,
+   "path": "functions/0x1002f0b0.c"
+  },
+  {
+   "address": "0x1004ca20",
+   "name": "FUN_1004ca20",
+   "span": 1052,
+   "c_bytes": 9112,
+   "path": "functions/0x1004ca20.c"
+  },
+  {
+   "address": "0x100135d0",
+   "name": "FUN_100135d0",
+   "span": 1040,
+   "c_bytes": 10648,
+   "path": "functions/0x100135d0.c"
+  },
+  {
+   "address": "0x10046fc0",
+   "name": "FUN_10046fc0",
+   "span": 1014,
+   "c_bytes": 10003,
+   "path": "functions/0x10046fc0.c"
+  },
+  {
+   "address": "0x10029310",
+   "name": "FUN_10029310",
+   "span": 1013,
+   "c_bytes": 9836,
+   "path": "functions/0x10029310.c"
+  },
+  {
+   "address": "0x1003b111",
+   "name": "FUN_1003b111",
+   "span": 1002,
+   "c_bytes": 10916,
+   "path": "functions/0x1003b111.c"
+  },
+  {
+   "address": "0x1001e9f0",
+   "name": "FUN_1001e9f0",
+   "span": 973,
+   "c_bytes": 10706,
+   "path": "functions/0x1001e9f0.c"
+  },
+  {
+   "address": "0x10015750",
+   "name": "FUN_10015750",
+   "span": 945,
+   "c_bytes": 8710,
+   "path": "functions/0x10015750.c"
+  },
+  {
+   "address": "0x1000cc90",
+   "name": "FUN_1000cc90",
+   "span": 934,
+   "c_bytes": 5406,
+   "path": "functions/0x1000cc90.c"
+  },
+  {
+   "address": "0x10035503",
+   "name": "FUN_10035503",
+   "span": 929,
+   "c_bytes": 11345,
+   "path": "functions/0x10035503.c"
+  },
+  {
+   "address": "0x10046826",
+   "name": "FUN_10046826",
+   "span": 921,
+   "c_bytes": 10128,
+   "path": "functions/0x10046826.c"
+  },
+  {
+   "address": "0x10022ba0",
+   "name": "FUN_10022ba0",
+   "span": 912,
+   "c_bytes": 8939,
+   "path": "functions/0x10022ba0.c"
+  },
+  {
+   "address": "0x1004d620",
+   "name": "FUN_1004d620",
+   "span": 905,
+   "c_bytes": 7068,
+   "path": "functions/0x1004d620.c"
+  },
+  {
+   "address": "0x10008e70",
+   "name": "FUN_10008e70",
+   "span": 891,
+   "c_bytes": 7160,
+   "path": "functions/0x10008e70.c"
+  },
+  {
+   "address": "0x10025f70",
+   "name": "FUN_10025f70",
+   "span": 888,
+   "c_bytes": 9880,
+   "path": "functions/0x10025f70.c"
+  },
+  {
+   "address": "0x1000be30",
+   "name": "FUN_1000be30",
+   "span": 885,
+   "c_bytes": 7737,
+   "path": "functions/0x1000be30.c"
+  },
+  {
+   "address": "0x10024450",
+   "name": "FUN_10024450",
+   "span": 872,
+   "c_bytes": 7189,
+   "path": "functions/0x10024450.c"
+  },
+  {
+   "address": "0x1002bb80",
+   "name": "FUN_1002bb80",
+   "span": 842,
+   "c_bytes": 9380,
+   "path": "functions/0x1002bb80.c"
+  },
+  {
+   "address": "0x1001f990",
+   "name": "FUN_1001f990",
+   "span": 838,
+   "c_bytes": 8951,
+   "path": "functions/0x1001f990.c"
+  },
+  {
+   "address": "0x1000fe30",
+   "name": "FUN_1000fe30",
+   "span": 822,
+   "c_bytes": 9158,
+   "path": "functions/0x1000fe30.c"
+  },
+  {
+   "address": "0x100262f0",
+   "name": "FUN_100262f0",
+   "span": 810,
+   "c_bytes": 8714,
+   "path": "functions/0x100262f0.c"
+  },
+  {
+   "address": "0x10040aa0",
+   "name": "FUN_10040aa0",
+   "span": 808,
+   "c_bytes": 7901,
+   "path": "functions/0x10040aa0.c"
+  },
+  {
+   "address": "0x10012ad0",
+   "name": "FUN_10012ad0",
+   "span": 807,
+   "c_bytes": 9229,
+   "path": "functions/0x10012ad0.c"
+  },
+  {
+   "address": "0x100446af",
+   "name": "FUN_100446af",
+   "span": 803,
+   "c_bytes": 7493,
+   "path": "functions/0x100446af.c"
+  },
+  {
+   "address": "0x10032a9b",
+   "name": "FUN_10032a9b",
+   "span": 793,
+   "c_bytes": 5801,
+   "path": "functions/0x10032a9b.c"
+  },
+  {
+   "address": "0x10004490",
+   "name": "FUN_10004490",
+   "span": 792,
+   "c_bytes": 5268,
+   "path": "functions/0x10004490.c"
+  }
+ ],
+ "byte_histogram": [
+  {
+   "lo": 0,
+   "hi": 64,
+   "count": 1285
+  },
+  {
+   "lo": 64,
+   "hi": 256,
+   "count": 601
+  },
+  {
+   "lo": 256,
+   "hi": 1024,
+   "count": 253
+  },
+  {
+   "lo": 1024,
+   "hi": 4096,
+   "count": 35
+  },
+  {
+   "lo": 4096,
+   "hi": 16384,
+   "count": 2
+  },
+  {
+   "lo": 16384,
+   "hi": 1073741824,
+   "count": 0
+  }
+ ],
+ "top_calls": [
+  [
+   "FUN_10032310",
+   474
+  ],
+  [
+   "FUN_1002e800",
+   350
+  ],
+  [
+   "thunk_FUN_100020b0",
+   287
+  ],
+  [
+   "FUN_10001430",
+   285
+  ],
+  [
+   "CONCAT31",
+   266
+  ],
+  [
+   "__invoke_watson",
+   236
+  ],
+  [
+   "SUB161",
+   192
+  ],
+  [
+   "SUB321",
+   186
+  ],
+  [
+   "FUN_10031130",
+   153
+  ],
+  [
+   "FUN_10037b39",
+   151
+  ],
+  [
+   "CONCAT44",
+   145
+  ],
+  [
+   "FUN_100020b0",
+   117
+  ],
+  [
+   "FUN_10041a90",
+   117
+  ],
+  [
+   "FUN_100344b0",
+   113
+  ],
+  [
+   "FUN_1001c340",
+   92
+  ],
+  [
+   "FUN_100019a0",
+   88
+  ],
+  [
+   "FUN_10031060",
+   86
+  ],
+  [
+   "LOCK",
+   75
+  ],
+  [
+   "UNLOCK",
+   75
+  ],
+  [
+   "guard_check_icall",
+   61
+  ],
+  [
+   "FUN_1000e190",
+   58
+  ],
+  [
+   "FUN_10036816",
+   57
+  ],
+  [
+   "FUN_10001950",
+   55
+  ],
+  [
+   "_memset",
+   55
+  ],
+  [
+   "operator_new",
+   53
+  ],
+  [
+   "FUN_10036797",
+   49
+  ],
+  [
+   "FID_conflict___assert",
+   48
+  ],
+  [
+   "FUN_1002cdc0",
+   47
+  ],
+  [
+   "thunk_FUN_1002cdc0",
+   47
+  ],
+  [
+   "FUN_1001cc80",
+   46
+  ],
+  [
+   "FUN_10001e50",
+   45
+  ],
+  [
+   "GetLastError",
+   42
+  ],
+  [
+   "___vcrt_getptd",
+   42
+  ],
+  [
+   "block",
+   40
+  ],
+  [
+   "FUN_10016800",
+   37
+  ],
+  [
+   "FUN_100019c0",
+   31
+  ],
+  [
+   "thunk_FUN_10041a90",
+   31
+  ],
+  [
+   "FUN_10001ec0",
+   30
+  ],
+  [
+   "__fileno",
+   28
+  ],
+  [
+   "FUN_1000b0d0",
+   26
+  ],
+  [
+   "CONCAT22",
+   26
+  ],
+  [
+   "_memcpy_s",
+   26
+  ],
+  [
+   "FUN_10001930",
+   25
+  ],
+  [
+   "FUN_1002e870",
+   24
+  ],
+  [
+   "___acrt_unlock",
+   24
+  ],
+  [
+   "FUN_1003cb70",
+   24
+  ],
+  [
+   "FUN_10001a20",
+   23
+  ],
+  [
+   "FUN_1001e3a0",
+   23
+  ],
+  [
+   "FUN_1002e740",
+   23
+  ],
+  [
+   "FUN_1002ce60",
+   23
+  ],
+  [
+   "VirtualProtect",
+   23
+  ],
+  [
+   "CARRY4",
+   23
+  ],
+  [
+   "FUN_1001cdd0",
+   22
+  ],
+  [
+   "_abort",
+   22
+  ],
+  [
+   "___acrt_lock",
+   22
+  ],
+  [
+   "FUN_10001450",
+   20
+  ],
+  [
+   "CONCAT11",
+   20
+  ],
+  [
+   "FUN_10032760",
+   20
+  ],
+  [
+   "FUN_10041ce0",
+   20
+  ],
+  [
+   "FUN_10031030",
+   19
+  ],
+  [
+   "FUN_1002db80",
+   19
+  ],
+  [
+   "FUN_100018e0",
+   18
+  ],
+  [
+   "FUN_1000b0e0",
+   18
+  ],
+  [
+   "FUN_1001c2d0",
+   18
+  ],
+  [
+   "FUN_10037b24",
+   18
+  ],
+  [
+   "CONCAT13",
+   17
+  ],
+  [
+   "FUN_100343b6",
+   17
+  ],
+  [
+   "FUN_100364f3",
+   17
+  ],
+  [
+   "FUN_1003653b",
+   17
+  ],
+  [
+   "FUN_10033b3d",
+   16
+  ],
+  [
+   "swi",
+   16
+  ],
+  [
+   "FUN_1000e130",
+   15
+  ],
+  [
+   "FUN_1004185f",
+   15
+  ],
+  [
+   "FUN_10043c66",
+   15
+  ],
+  [
+   "ZEXT48",
+   15
+  ],
+  [
+   "FUN_1001c270",
+   14
+  ],
+  [
+   "FUN_1001dca0",
+   14
+  ],
+  [
+   "FUN_10049490",
+   14
+  ],
+  [
+   "FUN_1000b0b0",
+   13
+  ],
+  [
+   "FUN_10028c00",
+   13
+  ],
+  [
+   "FUN_10018cf0",
+   13
+  ],
+  [
+   "CloseHandle",
+   13
+  ],
+  [
+   "FUN_10041ae0",
+   13
+  ],
+  [
+   "FUN_10037fd3",
+   13
+  ],
+  [
+   "__unlock_file",
+   13
+  ],
+  [
+   "FUN_10028890",
+   12
+  ],
+  [
+   "FUN_1002e8c0",
+   12
+  ],
+  [
+   "FUN_10030750",
+   12
+  ],
+  [
+   "CONCAT14",
+   12
+  ],
+  [
+   "write_string",
+   12
+  ],
+  [
+   "FUN_10043b30",
+   12
+  ],
+  [
+   "FUN_100313cb",
+   11
+  ],
+  [
+   "ABS",
+   11
+  ],
+  [
+   "FUN_100326b9",
+   11
+  ],
+  [
+   "FUN_10032668",
+   11
+  ],
+  [
+   "use_deleted",
+   11
+  ],
+  [
+   "FUN_1002ccd0",
+   11
+  ],
+  [
+   "FUN_100335b0",
+   11
+  ],
+  [
+   "FUN_1002a2d0",
+   11
+  ],
+  [
+   "FUN_1001df70",
+   11
+  ]
+ ],
+ "top_strings": [
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\sparsehash\\\\src\\\\sparsehash\\\\internal\\\\densehashtable.h",
+  "diagnostics",
+  "(null)",
+  "settings.use_deleted() || num_deleted == 0",
+  "reason",
+  "gta-model-fail",
+  "list too long",
+  "settings.use_empty()",
+  "log10",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\multiplayer_sa\\\\CMultiplayerSA.cpp",
+  "CopyAnimation",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\multiplayer_sa\\\\CMultiplayerSA_LicensePlate.cpp",
+  "pending-browse-to-solution",
+  "cRoomId >= 0 && cRoomId <= 4",
+  "models",
+  "Model info missing",
+  "CWorld__FindObjectsKindaCollidingSectorList",
+  "No RwObject for model:%d",
+  "Model not loaded",
+  "GetFrameFromId - %s",
+  "GetFrameFromId",
+  "CEntity_GetBoundRect",
+  "gta-upgrade-fail",
+  "img-file-corrupt",
+  "gta3.img",
+  "gta-fopen-last",
+  "GroupID = %d | AnimID = %d",
+  "table",
+  "(bucket_count() & (bucket_count()-1)) == 0",
+  "num_probes < bucket_count() && \\\"Hashtable is full: an error in key_equal<> or hash<>\\\"",
+  "settings.use_deleted()",
+  "resize overflow",
+  "0123456789ABCDEF",
+  "flags",
+  "message",
+  "ecode",
+  "Settings",
+  "general",
+  "mta-version-ext",
+  "https://",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\multiplayer_sa\\\\multiplayersa_init.cpp",
+  "api-ms-",
+  "FlsAlloc",
+  "FlsFree",
+  "FlsGetValue",
+  "FlsSetValue",
+  "InitializeCriticalSectionEx",
+  "AreFileApisANSI",
+  "LCMapStringEx",
+  "LocaleNameToLCID",
+  "MessageBoxA",
+  "MessageBoxW",
+  "AppPolicyGetProcessTerminationMethod",
+  "AppPolicyGetShowDeveloperDiagnostic",
+  "AppPolicyGetWindowingModel",
+  "SystemFunction036",
+  "GetActiveWindow",
+  "GetLastActivePopup",
+  "GetProcessWindowStation",
+  "GetUserObjectInformationW",
+  "FlsGetValue2",
+  "bad array new length",
+  "player",
+  "+CheckRemovedModel",
+  "-CheckRemovedModel",
+  "CAnimManager::ms_aAnimAssocGroups = %#.8x",
+  "aAnimAssocGroups",
+  "CAnimManager::ms_aAnimAssocGroups Address",
+  "+HideEntitySomehow",
+  "-HideEntitySomehow",
+  "TrakLkup.dat",
+  "CONFIG",
+  "audio",
+  "528E75D663B8BAE072A01351081A2145",
+  "+RebuldMulplrPlr",
+  "-RebuldMulplrPlr",
+  "+RemoveObjectIfNeeded",
+  "-RemoveObjectIfNeeded",
+  "sizeof(temp) >= memoryList[i].uiSize",
+  "string too long",
+  "vector too long",
+  "Unknown exception",
+  "info.bUnused",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Client\\\\multiplayer_sa\\\\CMultiplayerSA_ClothesCache.cpp",
+  "GTA:SA Path",
+  "player.img",
+  "WaitForSingleObject timed out with %08x and %dms",
+  "IsTaskSimpleCarFallOutValid invalid vehicle ptr - pTask->pVehicle: %08x",
+  "IsTaskSimpleCarFallOutValid fail - pTask->VTBL: %08x",
+  "CTaskComplexCarSlowBeDraggedOutAndStandUp::CreateFirstSubTask",
+  "eax is null",
+  "CVehicleModelInfo::LoadVehicleColours",
+  "Could not find model by name:",
+  "Corrupt model: %d",
+  "Corrupt col model: %d",
+  "Col model missing",
+  "CAnimBlendAssocGroup_CreateAssociations",
+  "createassoc",
+  "m_endKeyFrameId = %d | pAnimAssoc = %p | GroupID = %d | AnimID = %d |                 pAnimSeq = %p | BoneID = %d | BoneHash = %u |                 pAnimHier = %p | HierHash = %u | SequenceExistsInHie",
+  "GetCurrentTranslation",
+  "Incorrect endKeyFrameIndex",
+  "CAnimManager_CreateAnimAssocGroups",
+  "createanim",
+  "No frame for vehicle:%d  frameId:%d  (calledfrom:%08x)",
+  "Model frame error",
+  "No frame for vehicle:%d  frameId:%d  (replaced with:%d  calledfrom:%08x)",
+  "Model frame warning",
+  "No info for model:%d",
+  "refs:%d txd:%d RwObj:%08x bOwn:%d flg:%d off:%d size:%d loadState:%d",
+  "No collision for model:%d %s",
+  "Model collision missing",
+  "collision",
+  "CTaskComplexCarSlowBeDraggedOut",
+  "CTaskComplexCarSlowBeDraggedOut race condition",
+  "vehid",
+  "upgid",
+  "frame",
+  "Initialised SoundManager",
+  "GTALOG Called from 0x%08x",
+  "printf",
+  "Error subrastering",
+  "Problem with graphics driver",
+  "error-subrastering",
+  "Too many objects without modelinfo structures",
+  "unordered_map/set too long",
+  "user32",
+  "GetDisplayConfigBufferSizes",
+  "QueryDisplayConfig",
+  "DisplayConfigGetDeviceInfo",
+  "invalid hash bucket count",
+  "OnPostCreateDevice: device arguments were not captured; skipping alt startup logic",
+  "OnPostCreateDevice: invalid device pointer reference %p",
+  "OnPostCreateDevice: invalid presentation parameters pointer %p",
+  "OnPreCreateDevice: missing device arguments for alt startup path",
+  "gta-fopen-fail",
+  "Incorrect Group ID",
+  "Incorrect Group Interface",
+  "Group:%d replaced id:%d with id:%d",
+  "Corrupt model:%d",
+  "Model bad anim hierarchy"
+ ]
+}

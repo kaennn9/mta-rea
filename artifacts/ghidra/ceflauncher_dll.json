@@ -1,0 +1,1005 @@
+{
+ "module": "ceflauncher_dll",
+ "functions_total": 4270,
+ "functions_written": 4135,
+ "code_bytes_span": 596700,
+ "c_text_bytes": 15246651,
+ "top_functions": [
+  {
+   "address": "0x10091819",
+   "name": "FUN_10091819",
+   "span": 5458,
+   "c_bytes": 44404,
+   "path": "functions/0x10091819.c"
+  },
+  {
+   "address": "0x10077b24",
+   "name": "FUN_10077b24",
+   "span": 4928,
+   "c_bytes": 60152,
+   "path": "functions/0x10077b24.c"
+  },
+  {
+   "address": "0x1000ab60",
+   "name": "FUN_1000ab60",
+   "span": 3491,
+   "c_bytes": 24448,
+   "path": "functions/0x1000ab60.c"
+  },
+  {
+   "address": "0x10052c40",
+   "name": "FUN_10052c40",
+   "span": 2615,
+   "c_bytes": 19425,
+   "path": "functions/0x10052c40.c"
+  },
+  {
+   "address": "0x100525a0",
+   "name": "FUN_100525a0",
+   "span": 1680,
+   "c_bytes": 14880,
+   "path": "functions/0x100525a0.c"
+  },
+  {
+   "address": "0x100097c0",
+   "name": "InitCEF",
+   "span": 1656,
+   "c_bytes": 14548,
+   "path": "functions/0x100097c0.c"
+  },
+  {
+   "address": "0x10017a50",
+   "name": "FUN_10017a50",
+   "span": 1433,
+   "c_bytes": 14093,
+   "path": "functions/0x10017a50.c"
+  },
+  {
+   "address": "0x100814ef",
+   "name": "FUN_100814ef",
+   "span": 1370,
+   "c_bytes": 12474,
+   "path": "functions/0x100814ef.c"
+  },
+  {
+   "address": "0x1007b800",
+   "name": "FUN_1007b800",
+   "span": 1355,
+   "c_bytes": 11440,
+   "path": "functions/0x1007b800.c"
+  },
+  {
+   "address": "0x10049a00",
+   "name": "FUN_10049a00",
+   "span": 1325,
+   "c_bytes": 10450,
+   "path": "functions/0x10049a00.c"
+  },
+  {
+   "address": "0x100771f0",
+   "name": "FUN_100771f0",
+   "span": 1318,
+   "c_bytes": 21535,
+   "path": "functions/0x100771f0.c"
+  },
+  {
+   "address": "0x1007eb3a",
+   "name": "FUN_1007eb3a",
+   "span": 1301,
+   "c_bytes": 13244,
+   "path": "functions/0x1007eb3a.c"
+  },
+  {
+   "address": "0x10081f5e",
+   "name": "FUN_10081f5e",
+   "span": 1262,
+   "c_bytes": 10303,
+   "path": "functions/0x10081f5e.c"
+  },
+  {
+   "address": "0x10083d60",
+   "name": "FUN_10083d60",
+   "span": 1234,
+   "c_bytes": 12262,
+   "path": "functions/0x10083d60.c"
+  },
+  {
+   "address": "0x1000bdc0",
+   "name": "FUN_1000bdc0",
+   "span": 1200,
+   "c_bytes": 10234,
+   "path": "functions/0x1000bdc0.c"
+  },
+  {
+   "address": "0x10006d50",
+   "name": "FUN_10006d50",
+   "span": 1185,
+   "c_bytes": 9962,
+   "path": "functions/0x10006d50.c"
+  },
+  {
+   "address": "0x10082bfc",
+   "name": "FUN_10082bfc",
+   "span": 1160,
+   "c_bytes": 11680,
+   "path": "functions/0x10082bfc.c"
+  },
+  {
+   "address": "0x10005da0",
+   "name": "FUN_10005da0",
+   "span": 1111,
+   "c_bytes": 10048,
+   "path": "functions/0x10005da0.c"
+  },
+  {
+   "address": "0x1007e6e2",
+   "name": "FUN_1007e6e2",
+   "span": 1106,
+   "c_bytes": 11312,
+   "path": "functions/0x1007e6e2.c"
+  },
+  {
+   "address": "0x1007e2a5",
+   "name": "FUN_1007e2a5",
+   "span": 1079,
+   "c_bytes": 12114,
+   "path": "functions/0x1007e2a5.c"
+  },
+  {
+   "address": "0x100937b0",
+   "name": "FUN_100937b0",
+   "span": 1052,
+   "c_bytes": 9113,
+   "path": "functions/0x100937b0.c"
+  },
+  {
+   "address": "0x1008aa6e",
+   "name": "FUN_1008aa6e",
+   "span": 1014,
+   "c_bytes": 10004,
+   "path": "functions/0x1008aa6e.c"
+  },
+  {
+   "address": "0x10002580",
+   "name": "FUN_10002580",
+   "span": 1008,
+   "c_bytes": 9832,
+   "path": "functions/0x10002580.c"
+  },
+  {
+   "address": "0x1005af20",
+   "name": "FUN_1005af20",
+   "span": 987,
+   "c_bytes": 9643,
+   "path": "functions/0x1005af20.c"
+  },
+  {
+   "address": "0x10086eea",
+   "name": "FUN_10086eea",
+   "span": 980,
+   "c_bytes": 9773,
+   "path": "functions/0x10086eea.c"
+  },
+  {
+   "address": "0x1008781d",
+   "name": "FUN_1008781d",
+   "span": 953,
+   "c_bytes": 9704,
+   "path": "functions/0x1008781d.c"
+  },
+  {
+   "address": "0x10059810",
+   "name": "FUN_10059810",
+   "span": 947,
+   "c_bytes": 8543,
+   "path": "functions/0x10059810.c"
+  },
+  {
+   "address": "0x10079366",
+   "name": "FUN_10079366",
+   "span": 929,
+   "c_bytes": 11346,
+   "path": "functions/0x10079366.c"
+  },
+  {
+   "address": "0x1006cad0",
+   "name": "FUN_1006cad0",
+   "span": 925,
+   "c_bytes": 8095,
+   "path": "functions/0x1006cad0.c"
+  },
+  {
+   "address": "0x1008a2d4",
+   "name": "FUN_1008a2d4",
+   "span": 921,
+   "c_bytes": 10129,
+   "path": "functions/0x1008a2d4.c"
+  },
+  {
+   "address": "0x10094550",
+   "name": "FUN_10094550",
+   "span": 905,
+   "c_bytes": 7069,
+   "path": "functions/0x10094550.c"
+  },
+  {
+   "address": "0x10007730",
+   "name": "FUN_10007730",
+   "span": 899,
+   "c_bytes": 9050,
+   "path": "functions/0x10007730.c"
+  },
+  {
+   "address": "0x10005270",
+   "name": "FUN_10005270",
+   "span": 894,
+   "c_bytes": 9967,
+   "path": "functions/0x10005270.c"
+  },
+  {
+   "address": "0x100573b0",
+   "name": "FUN_100573b0",
+   "span": 889,
+   "c_bytes": 7556,
+   "path": "functions/0x100573b0.c"
+  },
+  {
+   "address": "0x1000c580",
+   "name": "FUN_1000c580",
+   "span": 883,
+   "c_bytes": 9881,
+   "path": "functions/0x1000c580.c"
+  },
+  {
+   "address": "0x10018940",
+   "name": "FUN_10018940",
+   "span": 880,
+   "c_bytes": 8163,
+   "path": "functions/0x10018940.c"
+  },
+  {
+   "address": "0x10059bd0",
+   "name": "FUN_10059bd0",
+   "span": 880,
+   "c_bytes": 7973,
+   "path": "functions/0x10059bd0.c"
+  },
+  {
+   "address": "0x10016a30",
+   "name": "FUN_10016a30",
+   "span": 879,
+   "c_bytes": 8149,
+   "path": "functions/0x10016a30.c"
+  },
+  {
+   "address": "0x100062a0",
+   "name": "FUN_100062a0",
+   "span": 872,
+   "c_bytes": 7474,
+   "path": "functions/0x100062a0.c"
+  },
+  {
+   "address": "0x1008f947",
+   "name": "FUN_1008f947",
+   "span": 869,
+   "c_bytes": 8515,
+   "path": "functions/0x1008f947.c"
+  },
+  {
+   "address": "0x100185f0",
+   "name": "FUN_100185f0",
+   "span": 834,
+   "c_bytes": 7817,
+   "path": "functions/0x100185f0.c"
+  },
+  {
+   "address": "0x10004dd0",
+   "name": "FUN_10004dd0",
+   "span": 827,
+   "c_bytes": 8405,
+   "path": "functions/0x10004dd0.c"
+  },
+  {
+   "address": "0x10050960",
+   "name": "FUN_10050960",
+   "span": 810,
+   "c_bytes": 7543,
+   "path": "functions/0x10050960.c"
+  },
+  {
+   "address": "0x10085710",
+   "name": "FUN_10085710",
+   "span": 808,
+   "c_bytes": 7902,
+   "path": "functions/0x10085710.c"
+  },
+  {
+   "address": "0x10088491",
+   "name": "FUN_10088491",
+   "span": 803,
+   "c_bytes": 7494,
+   "path": "functions/0x10088491.c"
+  },
+  {
+   "address": "0x10049020",
+   "name": "FUN_10049020",
+   "span": 801,
+   "c_bytes": 7457,
+   "path": "functions/0x10049020.c"
+  },
+  {
+   "address": "0x1004db10",
+   "name": "FUN_1004db10",
+   "span": 797,
+   "c_bytes": 8674,
+   "path": "functions/0x1004db10.c"
+  },
+  {
+   "address": "0x100067f0",
+   "name": "FUN_100067f0",
+   "span": 794,
+   "c_bytes": 7341,
+   "path": "functions/0x100067f0.c"
+  },
+  {
+   "address": "0x10076395",
+   "name": "FUN_10076395",
+   "span": 793,
+   "c_bytes": 5802,
+   "path": "functions/0x10076395.c"
+  },
+  {
+   "address": "0x10048d00",
+   "name": "FUN_10048d00",
+   "span": 789,
+   "c_bytes": 7743,
+   "path": "functions/0x10048d00.c"
+  },
+  {
+   "address": "0x1001d410",
+   "name": "FUN_1001d410",
+   "span": 788,
+   "c_bytes": 7278,
+   "path": "functions/0x1001d410.c"
+  },
+  {
+   "address": "0x10055770",
+   "name": "FUN_10055770",
+   "span": 785,
+   "c_bytes": 7407,
+   "path": "functions/0x10055770.c"
+  },
+  {
+   "address": "0x10085a70",
+   "name": "FUN_10085a70",
+   "span": 784,
+   "c_bytes": 6534,
+   "path": "functions/0x10085a70.c"
+  },
+  {
+   "address": "0x100294a0",
+   "name": "FUN_100294a0",
+   "span": 775,
+   "c_bytes": 7642,
+   "path": "functions/0x100294a0.c"
+  },
+  {
+   "address": "0x10018f70",
+   "name": "FUN_10018f70",
+   "span": 774,
+   "c_bytes": 7390,
+   "path": "functions/0x10018f70.c"
+  },
+  {
+   "address": "0x10016da0",
+   "name": "FUN_10016da0",
+   "span": 759,
+   "c_bytes": 7372,
+   "path": "functions/0x10016da0.c"
+  },
+  {
+   "address": "0x1005a1b0",
+   "name": "FUN_1005a1b0",
+   "span": 758,
+   "c_bytes": 7164,
+   "path": "functions/0x1005a1b0.c"
+  },
+  {
+   "address": "0x1002f990",
+   "name": "FUN_1002f990",
+   "span": 755,
+   "c_bytes": 7119,
+   "path": "functions/0x1002f990.c"
+  },
+  {
+   "address": "0x1008752d",
+   "name": "FUN_1008752d",
+   "span": 750,
+   "c_bytes": 8239,
+   "path": "functions/0x1008752d.c"
+  },
+  {
+   "address": "0x1001b350",
+   "name": "FUN_1001b350",
+   "span": 746,
+   "c_bytes": 8307,
+   "path": "functions/0x1001b350.c"
+  }
+ ],
+ "byte_histogram": [
+  {
+   "lo": 0,
+   "hi": 64,
+   "count": 1814
+  },
+  {
+   "lo": 64,
+   "hi": 256,
+   "count": 1621
+  },
+  {
+   "lo": 256,
+   "hi": 1024,
+   "count": 679
+  },
+  {
+   "lo": 1024,
+   "hi": 4096,
+   "count": 19
+  },
+  {
+   "lo": 4096,
+   "hi": 16384,
+   "count": 2
+  },
+  {
+   "lo": 16384,
+   "hi": 1073741824,
+   "count": 0
+  }
+ ],
+ "top_calls": [
+  [
+   "FUN_1000f000",
+   2466
+  ],
+  [
+   "FUN_10001ff0",
+   1346
+  ],
+  [
+   "FUN_1000ee40",
+   1089
+  ],
+  [
+   "FUN_1000ef40",
+   983
+  ],
+  [
+   "FUN_1000f240",
+   967
+  ],
+  [
+   "FUN_10015db0",
+   779
+  ],
+  [
+   "CONCAT31",
+   554
+  ],
+  [
+   "FUN_10075827",
+   545
+  ],
+  [
+   "operator_new",
+   353
+  ],
+  [
+   "SUB321",
+   310
+  ],
+  [
+   "FUN_10003c70",
+   265
+  ],
+  [
+   "LOCK",
+   239
+  ],
+  [
+   "UNLOCK",
+   239
+  ],
+  [
+   "cef_string_utf16_clear",
+   233
+  ],
+  [
+   "SUB161",
+   213
+  ],
+  [
+   "FUN_100045a0",
+   208
+  ],
+  [
+   "FUN_10088220",
+   168
+  ],
+  [
+   "FUN_100771f0",
+   124
+  ],
+  [
+   "FUN_10003ed0",
+   124
+  ],
+  [
+   "FUN_10019da0",
+   124
+  ],
+  [
+   "FUN_10004080",
+   120
+  ],
+  [
+   "__invoke_watson",
+   118
+  ],
+  [
+   "FUN_1008101d",
+   107
+  ],
+  [
+   "CONCAT44",
+   103
+  ],
+  [
+   "cef_string_utf16_set",
+   99
+  ],
+  [
+   "block",
+   83
+  ],
+  [
+   "FUN_10003a90",
+   82
+  ],
+  [
+   "empty",
+   82
+  ],
+  [
+   "guard_check_icall",
+   81
+  ],
+  [
+   "cef_string_userfree_utf16_free",
+   81
+  ],
+  [
+   "_memset",
+   68
+  ],
+  [
+   "FUN_1007a676",
+   62
+  ],
+  [
+   "get",
+   61
+  ],
+  [
+   "FUN_1000f200",
+   60
+  ],
+  [
+   "FUN_1007a5f7",
+   60
+  ],
+  [
+   "value",
+   59
+  ],
+  [
+   "FUN_10019f40",
+   48
+  ],
+  [
+   "FUN_1008d80e",
+   47
+  ],
+  [
+   "GetLastError",
+   45
+  ],
+  [
+   "___vcrt_getptd",
+   42
+  ],
+  [
+   "thunk_FUN_10088220",
+   41
+  ],
+  [
+   "thunk_FUN_10007da0",
+   40
+  ],
+  [
+   "FUN_1008678f",
+   38
+  ],
+  [
+   "FUN_1000ec17",
+   33
+  ],
+  [
+   "__fileno",
+   30
+  ],
+  [
+   "FUN_10076db1",
+   29
+  ],
+  [
+   "FUN_1007a830",
+   28
+  ],
+  [
+   "FUN_10054ec0",
+   28
+  ],
+  [
+   "FUN_10013810",
+   27
+  ],
+  [
+   "_abort",
+   26
+  ],
+  [
+   "FUN_10047ac0",
+   26
+  ],
+  [
+   "FUN_1004c3d0",
+   26
+  ],
+  [
+   "___acrt_unlock",
+   26
+  ],
+  [
+   "FUN_100881c0",
+   26
+  ],
+  [
+   "_memcpy_s",
+   26
+  ],
+  [
+   "CARRY4",
+   25
+  ],
+  [
+   "FUN_1000f0f0",
+   25
+  ],
+  [
+   "FUN_10013270",
+   24
+  ],
+  [
+   "FUN_1007f920",
+   24
+  ],
+  [
+   "___acrt_lock",
+   24
+  ],
+  [
+   "FUN_1002ae40",
+   23
+  ],
+  [
+   "FUN_1008be2a",
+   23
+  ],
+  [
+   "FUN_1000ece0",
+   22
+  ],
+  [
+   "FUN_1008cde0",
+   22
+  ],
+  [
+   "FUN_10007e60",
+   20
+  ],
+  [
+   "FUN_100724bc",
+   20
+  ],
+  [
+   "swi",
+   20
+  ],
+  [
+   "FUN_10034450",
+   20
+  ],
+  [
+   "FUN_10088270",
+   20
+  ],
+  [
+   "FUN_10010120",
+   19
+  ],
+  [
+   "FUN_1007a353",
+   19
+  ],
+  [
+   "FUN_1007a39b",
+   19
+  ],
+  [
+   "FUN_10002440",
+   18
+  ],
+  [
+   "FUN_1001b1a0",
+   18
+  ],
+  [
+   "FUN_1001d1d0",
+   18
+  ],
+  [
+   "FUN_10056600",
+   18
+  ],
+  [
+   "pcmpestri",
+   18
+  ],
+  [
+   "CONCAT22",
+   16
+  ],
+  [
+   "FUN_10017150",
+   16
+  ],
+  [
+   "FUN_10081008",
+   16
+  ],
+  [
+   "FUN_10085fc0",
+   16
+  ],
+  [
+   "___acrt_GetLocaleInfoEx_16",
+   16
+  ],
+  [
+   "_Lockit",
+   15
+  ],
+  [
+   "cef_string_list_alloc",
+   15
+  ],
+  [
+   "cef_string_list_free",
+   15
+  ],
+  [
+   "FUN_1008baf0",
+   15
+  ],
+  [
+   "ZEXT48",
+   15
+  ],
+  [
+   "FUN_100092f0",
+   14
+  ],
+  [
+   "FUN_10003870",
+   14
+  ],
+  [
+   "FUN_10002390",
+   14
+  ],
+  [
+   "CONCAT11",
+   14
+  ],
+  [
+   "FUN_10012d50",
+   14
+  ],
+  [
+   "FUN_1001b160",
+   14
+  ],
+  [
+   "FUN_10011910",
+   14
+  ],
+  [
+   "FUN_100137b0",
+   14
+  ],
+  [
+   "FUN_1003a670",
+   14
+  ],
+  [
+   "FUN_1003c650",
+   14
+  ],
+  [
+   "FUN_1004a4f0",
+   14
+  ],
+  [
+   "FUN_100832ad",
+   14
+  ],
+  [
+   "__unlock_file",
+   14
+  ]
+ ],
+ "top_strings": [
+  "kWrapperType == wrapperStruct->type_",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\ctocpp_ref_counted.h",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\cpptoc_ref_counted.h",
+  "Check failed: base. ",
+  "Check failed: self. ",
+  "Check failed: browser. ",
+  "Cannot wrap struct with invalid base.size value (got ",
+  ", expected ",
+  ") at API version ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\render_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\request_handler_cpptoc.cc",
+  "Check failed: false. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\include\\\\base\\\\cef_scoped_refptr.h",
+  "Check failed: ptr_. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\display_handler_cpptoc.cc",
+  "Check failed: s. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\context_menu_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\dictionary_value_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\life_span_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\render_process_handler_cpptoc.cc",
+  "Check failed: frame. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\resource_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\client_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\resource_request_handler_cpptoc.cc",
+  "Check failed: callback. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\v8_interceptor_cpptoc.cc",
+  "Check failed: request. ",
+  "Check failed: !key.empty(). ",
+  " vs. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\print_handler_cpptoc.cc",
+  "Check failed: !name.empty(). ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\v8_value_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\browser_host_ctocpp.cc",
+  "Check failed: that.get(). ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\command_line_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\urlrequest_client_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\audio_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\frame_handler_cpptoc.cc",
+  "ios_base::badbit set",
+  "Check failed: value.get(). ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\download_handler_cpptoc.cc",
+  "ios_base::failbit set",
+  "ios_base::eofbit set",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\load_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\request_context_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\dev_tools_message_observer_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\request_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\jsdialog_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\permission_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\v8_accessor_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\browser_process_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\menu_model_ctocpp.cc",
+  "Check failed: !label.empty(). ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\frame_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\cookie_access_filter_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\media_observer_cpptoc.cc",
+  "Check failed: exception. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\resource_bundle_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\domnode_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\command_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\list_value_ctocpp.cc",
+  "Check failed: object. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\v8_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\app_cpptoc.cc",
+  "Check failed: message. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\drag_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\keyboard_handler_cpptoc.cc",
+  "index >= 0",
+  "Check failed: name. ",
+  "Check failed: visitor.get(). ",
+  "Check failed: !url.empty(). ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\value_ctocpp.cc",
+  "Check failed: response. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\request_context_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\focus_handler_cpptoc.cc",
+  "Check failed: value. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\ctocpp_scoped.h",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\browser_ctocpp.cc",
+  "Check failed: headerMapMultimap. ",
+  "Check failed: callback.get(). ",
+  "Check failed: params. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\media_router_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\image_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\response_filter_cpptoc.cc",
+  "Check failed: retval. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\binary_value_ctocpp.cc",
+  "Check failed: namesList. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\task_runner_ctocpp.cc",
+  "Check failed: data. ",
+  "Check failed: observer.get(). ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\response_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\post_data_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\drag_data_ctocpp.cc",
+  "Check failed: rect. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\post_data_element_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\cookie_manager_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\accessibility_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\cookie_visitor_cpptoc.cc",
+  "(null)",
+  "log10",
+  "Check failed: argumentsList. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\v8_context_ctocpp.cc",
+  "Check failed: command_line. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\scheme_handler_factory_cpptoc.cc",
+  "Check failed: !value.empty(). ",
+  "Check failed: context. ",
+  "Check failed: data_out. ",
+  "Check failed: !method.empty(). ",
+  "Check failed: host. ",
+  "Check failed: !attrName.empty(). ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\dialog_handler_cpptoc.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\find_handler_cpptoc.cc",
+  "Check failed: settings. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\print_settings_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\x509_certificate_ctocpp.cc",
+  "Check failed: cookie. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\media_sink_ctocpp.cc",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\media_sink_device_info_callback_cpptoc.cc",
+  "MonitorProcess",
+  "core.dll",
+  "SectionFlags",
+  "Check failed: ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\process_message_ctocpp.cc",
+  "Check failed: keysList. ",
+  "Check failed: !code.empty(). ",
+  "Check failed: registrar. ",
+  "Check failed: buffer. ",
+  "Check failed: request.get(). ",
+  "Check failed: task.get(). ",
+  "Check failed: data_size. ",
+  "Check failed: !scheme_name.empty(). ",
+  "Check failed: bytes_read. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\cpptoc\\\\domvisitor_cpptoc.cc",
+  "Check failed: !word.empty(). ",
+  "Check failed: !path.empty(). ",
+  "Check failed: disable_default_handling. ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\preference_registrar_ctocpp.cc",
+  "Check failed: element.get(). ",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\cef3\\\\cef\\\\libcef_dll\\\\ctocpp\\\\domdocument_ctocpp.cc",
+  "Check failed: other.get(). "
+ ]
+}

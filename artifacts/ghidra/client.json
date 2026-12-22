@@ -1,0 +1,1005 @@
+{
+ "module": "client",
+ "functions_total": 20113,
+ "functions_written": 19843,
+ "code_bytes_span": 3627314,
+ "c_text_bytes": 78530444,
+ "top_functions": [
+  {
+   "address": "0x100d7cc0",
+   "name": "FUN_100d7cc0",
+   "span": 17457,
+   "c_bytes": 90584,
+   "path": "functions/0x100d7cc0.c"
+  },
+  {
+   "address": "0x10005660",
+   "name": "FUN_10005660",
+   "span": 14616,
+   "c_bytes": 41343,
+   "path": "functions/0x10005660.c"
+  },
+  {
+   "address": "0x1004a480",
+   "name": "FUN_1004a480",
+   "span": 11733,
+   "c_bytes": 50082,
+   "path": "functions/0x1004a480.c"
+  },
+  {
+   "address": "0x102d5b90",
+   "name": "FUN_102d5b90",
+   "span": 9688,
+   "c_bytes": 44176,
+   "path": "functions/0x102d5b90.c"
+  },
+  {
+   "address": "0x102f56f0",
+   "name": "FUN_102f56f0",
+   "span": 8995,
+   "c_bytes": 51758,
+   "path": "functions/0x102f56f0.c"
+  },
+  {
+   "address": "0x100525c0",
+   "name": "FUN_100525c0",
+   "span": 8344,
+   "c_bytes": 36589,
+   "path": "functions/0x100525c0.c"
+  },
+  {
+   "address": "0x102e8980",
+   "name": "FUN_102e8980",
+   "span": 7990,
+   "c_bytes": 44691,
+   "path": "functions/0x102e8980.c"
+  },
+  {
+   "address": "0x10302210",
+   "name": "FUN_10302210",
+   "span": 7945,
+   "c_bytes": 39195,
+   "path": "functions/0x10302210.c"
+  },
+  {
+   "address": "0x10369c34",
+   "name": "FUN_10369c34",
+   "span": 7564,
+   "c_bytes": 43019,
+   "path": "functions/0x10369c34.c"
+  },
+  {
+   "address": "0x100aa570",
+   "name": "FUN_100aa570",
+   "span": 7338,
+   "c_bytes": 41279,
+   "path": "functions/0x100aa570.c"
+  },
+  {
+   "address": "0x10088320",
+   "name": "FUN_10088320",
+   "span": 7294,
+   "c_bytes": 48535,
+   "path": "functions/0x10088320.c"
+  },
+  {
+   "address": "0x103418d0",
+   "name": "FUN_103418d0",
+   "span": 7221,
+   "c_bytes": 55598,
+   "path": "functions/0x103418d0.c"
+  },
+  {
+   "address": "0x10085c80",
+   "name": "FUN_10085c80",
+   "span": 6874,
+   "c_bytes": 44577,
+   "path": "functions/0x10085c80.c"
+  },
+  {
+   "address": "0x100d3440",
+   "name": "FUN_100d3440",
+   "span": 6330,
+   "c_bytes": 57690,
+   "path": "functions/0x100d3440.c"
+  },
+  {
+   "address": "0x10010480",
+   "name": "FUN_10010480",
+   "span": 6289,
+   "c_bytes": 35043,
+   "path": "functions/0x10010480.c"
+  },
+  {
+   "address": "0x100e16e0",
+   "name": "FUN_100e16e0",
+   "span": 6261,
+   "c_bytes": 27296,
+   "path": "functions/0x100e16e0.c"
+  },
+  {
+   "address": "0x1011b350",
+   "name": "FUN_1011b350",
+   "span": 6202,
+   "c_bytes": 19375,
+   "path": "functions/0x1011b350.c"
+  },
+  {
+   "address": "0x102ca0eb",
+   "name": "FUN_102ca0eb",
+   "span": 6202,
+   "c_bytes": 71469,
+   "path": "functions/0x102ca0eb.c"
+  },
+  {
+   "address": "0x102a3c60",
+   "name": "FUN_102a3c60",
+   "span": 6052,
+   "c_bytes": 45999,
+   "path": "functions/0x102a3c60.c"
+  },
+  {
+   "address": "0x102af100",
+   "name": "FUN_102af100",
+   "span": 5959,
+   "c_bytes": 44469,
+   "path": "functions/0x102af100.c"
+  },
+  {
+   "address": "0x100d13f0",
+   "name": "FUN_100d13f0",
+   "span": 5624,
+   "c_bytes": 28543,
+   "path": "functions/0x100d13f0.c"
+  },
+  {
+   "address": "0x10389409",
+   "name": "FUN_10389409",
+   "span": 5458,
+   "c_bytes": 38239,
+   "path": "functions/0x10389409.c"
+  },
+  {
+   "address": "0x102f3940",
+   "name": "FUN_102f3940",
+   "span": 5454,
+   "c_bytes": 34946,
+   "path": "functions/0x102f3940.c"
+  },
+  {
+   "address": "0x100dff50",
+   "name": "FUN_100dff50",
+   "span": 5431,
+   "c_bytes": 36528,
+   "path": "functions/0x100dff50.c"
+  },
+  {
+   "address": "0x10338fa0",
+   "name": "FUN_10338fa0",
+   "span": 5317,
+   "c_bytes": 27513,
+   "path": "functions/0x10338fa0.c"
+  },
+  {
+   "address": "0x100dcbd0",
+   "name": "FUN_100dcbd0",
+   "span": 5126,
+   "c_bytes": 30279,
+   "path": "functions/0x100dcbd0.c"
+  },
+  {
+   "address": "0x10257ae0",
+   "name": "FUN_10257ae0",
+   "span": 4946,
+   "c_bytes": 23499,
+   "path": "functions/0x10257ae0.c"
+  },
+  {
+   "address": "0x103544b9",
+   "name": "FUN_103544b9",
+   "span": 4928,
+   "c_bytes": 60146,
+   "path": "functions/0x103544b9.c"
+  },
+  {
+   "address": "0x10288650",
+   "name": "FUN_10288650",
+   "span": 4914,
+   "c_bytes": 29142,
+   "path": "functions/0x10288650.c"
+  },
+  {
+   "address": "0x102f19f0",
+   "name": "FUN_102f19f0",
+   "span": 4859,
+   "c_bytes": 35661,
+   "path": "functions/0x102f19f0.c"
+  },
+  {
+   "address": "0x100c2f30",
+   "name": "FUN_100c2f30",
+   "span": 4825,
+   "c_bytes": 26994,
+   "path": "functions/0x100c2f30.c"
+  },
+  {
+   "address": "0x10050e40",
+   "name": "FUN_10050e40",
+   "span": 4774,
+   "c_bytes": 38434,
+   "path": "functions/0x10050e40.c"
+  },
+  {
+   "address": "0x102c44a7",
+   "name": "FUN_102c44a7",
+   "span": 4555,
+   "c_bytes": 49703,
+   "path": "functions/0x102c44a7.c"
+  },
+  {
+   "address": "0x100c4360",
+   "name": "FUN_100c4360",
+   "span": 4522,
+   "c_bytes": 34013,
+   "path": "functions/0x100c4360.c"
+  },
+  {
+   "address": "0x1031fd10",
+   "name": "FUN_1031fd10",
+   "span": 4497,
+   "c_bytes": 18691,
+   "path": "functions/0x1031fd10.c"
+  },
+  {
+   "address": "0x10029ef0",
+   "name": "FUN_10029ef0",
+   "span": 4447,
+   "c_bytes": 23491,
+   "path": "functions/0x10029ef0.c"
+  },
+  {
+   "address": "0x101b0590",
+   "name": "FUN_101b0590",
+   "span": 4411,
+   "c_bytes": 23955,
+   "path": "functions/0x101b0590.c"
+  },
+  {
+   "address": "0x10318500",
+   "name": "FUN_10318500",
+   "span": 4376,
+   "c_bytes": 26801,
+   "path": "functions/0x10318500.c"
+  },
+  {
+   "address": "0x1008d240",
+   "name": "FUN_1008d240",
+   "span": 4351,
+   "c_bytes": 28094,
+   "path": "functions/0x1008d240.c"
+  },
+  {
+   "address": "0x101cbeb0",
+   "name": "FUN_101cbeb0",
+   "span": 4250,
+   "c_bytes": 21436,
+   "path": "functions/0x101cbeb0.c"
+  },
+  {
+   "address": "0x100e4640",
+   "name": "FUN_100e4640",
+   "span": 4104,
+   "c_bytes": 18327,
+   "path": "functions/0x100e4640.c"
+  },
+  {
+   "address": "0x100a7c20",
+   "name": "FUN_100a7c20",
+   "span": 4093,
+   "c_bytes": 21458,
+   "path": "functions/0x100a7c20.c"
+  },
+  {
+   "address": "0x102fd410",
+   "name": "FUN_102fd410",
+   "span": 4054,
+   "c_bytes": 26475,
+   "path": "functions/0x102fd410.c"
+  },
+  {
+   "address": "0x1031db00",
+   "name": "FUN_1031db00",
+   "span": 4042,
+   "c_bytes": 19851,
+   "path": "functions/0x1031db00.c"
+  },
+  {
+   "address": "0x100e5680",
+   "name": "FUN_100e5680",
+   "span": 4037,
+   "c_bytes": 19031,
+   "path": "functions/0x100e5680.c"
+  },
+  {
+   "address": "0x102d3010",
+   "name": "FUN_102d3010",
+   "span": 4032,
+   "c_bytes": 21974,
+   "path": "functions/0x102d3010.c"
+  },
+  {
+   "address": "0x100ec630",
+   "name": "FUN_100ec630",
+   "span": 3952,
+   "c_bytes": 22638,
+   "path": "functions/0x100ec630.c"
+  },
+  {
+   "address": "0x102d4c30",
+   "name": "FUN_102d4c30",
+   "span": 3931,
+   "c_bytes": 29856,
+   "path": "functions/0x102d4c30.c"
+  },
+  {
+   "address": "0x102ed1a0",
+   "name": "FUN_102ed1a0",
+   "span": 3910,
+   "c_bytes": 28339,
+   "path": "functions/0x102ed1a0.c"
+  },
+  {
+   "address": "0x10143080",
+   "name": "FUN_10143080",
+   "span": 3907,
+   "c_bytes": 19244,
+   "path": "functions/0x10143080.c"
+  },
+  {
+   "address": "0x1030fbd0",
+   "name": "FUN_1030fbd0",
+   "span": 3773,
+   "c_bytes": 22159,
+   "path": "functions/0x1030fbd0.c"
+  },
+  {
+   "address": "0x10187b20",
+   "name": "FUN_10187b20",
+   "span": 3769,
+   "c_bytes": 32942,
+   "path": "functions/0x10187b20.c"
+  },
+  {
+   "address": "0x101449d0",
+   "name": "FUN_101449d0",
+   "span": 3765,
+   "c_bytes": 18821,
+   "path": "functions/0x101449d0.c"
+  },
+  {
+   "address": "0x1008af90",
+   "name": "FUN_1008af90",
+   "span": 3750,
+   "c_bytes": 25178,
+   "path": "functions/0x1008af90.c"
+  },
+  {
+   "address": "0x1017cab0",
+   "name": "FUN_1017cab0",
+   "span": 3715,
+   "c_bytes": 27513,
+   "path": "functions/0x1017cab0.c"
+  },
+  {
+   "address": "0x102f9cf0",
+   "name": "FUN_102f9cf0",
+   "span": 3662,
+   "c_bytes": 19739,
+   "path": "functions/0x102f9cf0.c"
+  },
+  {
+   "address": "0x102fbf60",
+   "name": "FUN_102fbf60",
+   "span": 3658,
+   "c_bytes": 23260,
+   "path": "functions/0x102fbf60.c"
+  },
+  {
+   "address": "0x1007a370",
+   "name": "FUN_1007a370",
+   "span": 3647,
+   "c_bytes": 21446,
+   "path": "functions/0x1007a370.c"
+  },
+  {
+   "address": "0x1004daf0",
+   "name": "FUN_1004daf0",
+   "span": 3645,
+   "c_bytes": 18583,
+   "path": "functions/0x1004daf0.c"
+  },
+  {
+   "address": "0x1001c840",
+   "name": "FUN_1001c840",
+   "span": 3559,
+   "c_bytes": 20162,
+   "path": "functions/0x1001c840.c"
+  }
+ ],
+ "byte_histogram": [
+  {
+   "lo": 0,
+   "hi": 64,
+   "count": 11387
+  },
+  {
+   "lo": 64,
+   "hi": 256,
+   "count": 4290
+  },
+  {
+   "lo": 256,
+   "hi": 1024,
+   "count": 3632
+  },
+  {
+   "lo": 1024,
+   "hi": 4096,
+   "count": 493
+  },
+  {
+   "lo": 4096,
+   "hi": 16384,
+   "count": 40
+  },
+  {
+   "lo": 16384,
+   "hi": 1073741824,
+   "count": 1
+  }
+ ],
+ "top_calls": [
+  [
+   "FUN_1034eaf3",
+   6994
+  ],
+  [
+   "FUN_10026d30",
+   6722
+  ],
+  [
+   "__invoke_watson",
+   3584
+  ],
+  [
+   "thunk_FUN_10026d30",
+   3423
+  ],
+  [
+   "CONCAT31",
+   2956
+  ],
+  [
+   "FUN_10283db0",
+   1399
+  ],
+  [
+   "CONCAT44",
+   1328
+  ],
+  [
+   "operator_new",
+   1212
+  ],
+  [
+   "FUN_102a12d0",
+   1180
+  ],
+  [
+   "FUN_102a2120",
+   1153
+  ],
+  [
+   "FUN_1000b8b0",
+   1122
+  ],
+  [
+   "FUN_10124d00",
+   982
+  ],
+  [
+   "FUN_10123f50",
+   966
+  ],
+  [
+   "FUN_10283ff0",
+   907
+  ],
+  [
+   "block",
+   856
+  ],
+  [
+   "FUN_10284bf0",
+   839
+  ],
+  [
+   "FUN_10353300",
+   807
+  ],
+  [
+   "FUN_10141710",
+   785
+  ],
+  [
+   "FUN_1000a470",
+   752
+  ],
+  [
+   "_memset",
+   710
+  ],
+  [
+   "LOCK",
+   693
+  ],
+  [
+   "UNLOCK",
+   693
+  ],
+  [
+   "FID_conflict___assert",
+   599
+  ],
+  [
+   "FUN_1000b800",
+   533
+  ],
+  [
+   "FUN_10090970",
+   507
+  ],
+  [
+   "CARRY4",
+   502
+  ],
+  [
+   "SUB161",
+   500
+  ],
+  [
+   "SUB321",
+   496
+  ],
+  [
+   "thunk_FUN_1037e0b0",
+   460
+  ],
+  [
+   "FUN_1000c460",
+   447
+  ],
+  [
+   "FUN_1035e931",
+   359
+  ],
+  [
+   "FUN_1000c3a0",
+   357
+  ],
+  [
+   "FUN_10285450",
+   353
+  ],
+  [
+   "FUN_10091450",
+   330
+  ],
+  [
+   "FUN_10284030",
+   324
+  ],
+  [
+   "FUN_10252640",
+   310
+  ],
+  [
+   "FUN_10283fc0",
+   302
+  ],
+  [
+   "FUN_102b94c0",
+   298
+  ],
+  [
+   "FUN_102845e0",
+   294
+  ],
+  [
+   "CONCAT11",
+   279
+  ],
+  [
+   "FUN_10120f80",
+   265
+  ],
+  [
+   "FUN_10352c7a",
+   256
+  ],
+  [
+   "FUN_101257f0",
+   254
+  ],
+  [
+   "FUN_10141820",
+   248
+  ],
+  [
+   "ABS",
+   244
+  ],
+  [
+   "FUN_1004d6d0",
+   239
+  ],
+  [
+   "FUN_10125920",
+   235
+  ],
+  [
+   "FUN_10124030",
+   234
+  ],
+  [
+   "FUN_10121720",
+   224
+  ],
+  [
+   "FUN_1037e0b0",
+   224
+  ],
+  [
+   "FUN_101250e0",
+   211
+  ],
+  [
+   "FUN_10128fb0",
+   198
+  ],
+  [
+   "FUN_1002c540",
+   179
+  ],
+  [
+   "FUN_10044250",
+   177
+  ],
+  [
+   "guard_check_icall",
+   174
+  ],
+  [
+   "CPaneContainerGC",
+   169
+  ],
+  [
+   "FUN_101266a0",
+   169
+  ],
+  [
+   "FUN_1035de45",
+   169
+  ],
+  [
+   "FUN_1013fb90",
+   164
+  ],
+  [
+   "FUN_102847e0",
+   163
+  ],
+  [
+   "FUN_10026fd0",
+   157
+  ],
+  [
+   "FUN_10164610",
+   156
+  ],
+  [
+   "FUN_10284780",
+   147
+  ],
+  [
+   "FUN_10284a40",
+   145
+  ],
+  [
+   "FUN_1000a400",
+   144
+  ],
+  [
+   "FUN_10235210",
+   142
+  ],
+  [
+   "SQRT",
+   139
+  ],
+  [
+   "FUN_10127ed0",
+   139
+  ],
+  [
+   "NAN",
+   138
+  ],
+  [
+   "FUN_10022530",
+   136
+  ],
+  [
+   "FUN_10283a50",
+   135
+  ],
+  [
+   "FUN_1031c310",
+   135
+  ],
+  [
+   "FUN_1034f0a3",
+   134
+  ],
+  [
+   "FUN_1034f052",
+   134
+  ],
+  [
+   "FUN_10047de0",
+   134
+  ],
+  [
+   "pmulld",
+   134
+  ],
+  [
+   "FUN_1035f5e0",
+   133
+  ],
+  [
+   "FUN_1034ee0d",
+   132
+  ],
+  [
+   "FUN_10284bc0",
+   132
+  ],
+  [
+   "FUN_1013a680",
+   130
+  ],
+  [
+   "FUN_100c0a40",
+   130
+  ],
+  [
+   "FUN_10283440",
+   130
+  ],
+  [
+   "CONCAT13",
+   129
+  ],
+  [
+   "FUN_100450c0",
+   129
+  ],
+  [
+   "thunk_FUN_10026d90",
+   124
+  ],
+  [
+   "FUN_1034f440",
+   123
+  ],
+  [
+   "__libm_sse2_sqrt_precise",
+   121
+  ],
+  [
+   "FUN_10026e00",
+   118
+  ],
+  [
+   "FUN_1014f4d0",
+   118
+  ],
+  [
+   "FUN_10126930",
+   117
+  ],
+  [
+   "FUN_10026050",
+   116
+  ],
+  [
+   "FUN_1014efe0",
+   116
+  ],
+  [
+   "FUN_1002ed50",
+   115
+  ],
+  [
+   "FUN_1014ece0",
+   115
+  ],
+  [
+   "FUN_1034f024",
+   114
+  ],
+  [
+   "FUN_10141c60",
+   113
+  ],
+  [
+   "FUN_10025950",
+   111
+  ],
+  [
+   "FUN_1012b410",
+   111
+  ],
+  [
+   "FUN_10026e10",
+   110
+  ],
+  [
+   "FUN_10026bb0",
+   106
+  ]
+ ],
+ "top_strings": [
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Shared\\\\sdk\\\\SharedUtil.Misc.h",
+  "uiIndex < SIZE",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\sparsehash\\\\src\\\\sparsehash\\\\internal\\\\densehashtable.h",
+  "Bad argument",
+  "number",
+  "Bad usage",
+  "list too long",
+  "Expected number, got non-convertible string",
+  "Expected number, got NaN",
+  "create",
+  "settings.use_deleted() || num_deleted == 0",
+  "%s: %s in precompiled chunk",
+  "table",
+  "Element",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\lunasvg\\\\plutovg\\\\source\\\\plutovg-stb-truetype.h",
+  "settings.use_empty()",
+  "\\'%s\\' expected",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\portaudio\\\\pa_process.c",
+  "Expected positive value, got negative",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\lunasvg\\\\plutovg\\\\source\\\\plutovg-stb-image.h",
+  "ios_base::badbit set",
+  "false",
+  "tshirt",
+  "ios_base::failbit set",
+  "ios_base::eofbit set",
+  "sound/player",
+  "GuiElement",
+  "unexpected end",
+  "outofmem",
+  "function or expression too complex",
+  "!(o > b->size || o < 0)",
+  "num_probes < bucket_count() && \\\"Hashtable is full: an error in key_equal<> or hash<>\\\"",
+  "onClientElementModelChange",
+  "boolean",
+  "sparsehash: FATAL ERROR: failed to reallocate %lu elements for ptr %p",
+  "(bucket_count() & (bucket_count()-1)) == 0",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\lunasvg\\\\plutovg\\\\source\\\\plutovg-stb-image-write.h",
+  "element",
+  "%d KB",
+  "string",
+  "vector2",
+  "watch",
+  "function",
+  "Log2Base",
+  "too large",
+  "bask1",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\lunasvg\\\\source\\\\svgtextelement.cpp",
+  "ht.empty()",
+  "pos != end",
+  "settings.use_deleted()",
+  "sourceResource",
+  "sneaker",
+  "sourceResourceRoot",
+  "Bad file path",
+  "(!settings.use_empty() || !equals(key, get_key(val_info.emptyval))) && \\\"Passed the empty-key to set_deleted_key\\\"",
+  "num_deleted == 0",
+  "tracktr",
+  "suit1tr",
+  "(!settings.use_empty() || !equals(get_key(obj), get_key(val_info.emptyval))) && \\\"Inserting the empty key\\\"",
+  "(!settings.use_deleted() || !equals(get_key(obj), key_info.delkey)) && \\\"Inserting the deleted key\\\"",
+  "resize overflow",
+  "!settings.use_empty() && \\\"Calling set_empty_key multiple times\\\"",
+  "(!settings.use_deleted() || !equals(get_key(val), key_info.delkey)) && \\\"Setting the empty key the same as the deleted key\\\"",
+  "!table",
+  "vector3",
+  "getColor",
+  "matrix",
+  "Invalid bone: ",
+  "Bad argument @ \\'%s\\' [%s]",
+  "Separator",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\json-c\\\\json_object.c",
+  "glasses03",
+  "invalid hash bucket count",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Shared\\\\sdk\\\\CFastList.h",
+  "num_elements >= num_deleted",
+  "bucket_count() >= HT_MIN_BUCKETS",
+  "resource",
+  "target",
+  " [%s]",
+  "normal",
+  "default",
+  "__class",
+  "getSize",
+  "setColor",
+  "ColShape must be Polygon",
+  "DecodingLookupArray",
+  "%s expected, got %s",
+  "EncodingLookupArray",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\vendor\\\\lunasvg\\\\plutovg\\\\source\\\\plutovg-ft-stroker.c",
+  "suit1",
+  "shorts",
+  "biker",
+  "bowler",
+  "Unknown",
+  "reason",
+  "(!settings.use_empty() || !equals(key, get_key(val_info.emptyval))) && \\\"Inserting the empty key\\\"",
+  "(!settings.use_deleted() || !equals(key, key_info.delkey)) && \\\"Inserting the deleted key\\\"",
+  "vehicle",
+  "entity, matchingDimension",
+  "Error",
+  "source",
+  "vector4",
+  "__tostring",
+  "unordered_map/set too long",
+  "Expected a valid model ID at argument 1",
+  "Uppercase",
+  "GroupSize",
+  "Terminator",
+  "too many captures",
+  "mohawk",
+  "chinosb",
+  "capback",
+  "capside",
+  "capovereye",
+  "caprimup",
+  "core.dll",
+  "0123456789ABCDEF",
+  "mapalpha",
+  "marker",
+  "insert overflow",
+  "num_deleted > 0",
+  "onClientPedWasted",
+  "length",
+  "onClientSoundStarted",
+  "onClientSoundStopped",
+  "right",
+  "disabled",
+  "eventName",
+  "small",
+  "out of memory",
+  "__set",
+  "positive number",
+  "negative",
+  "setSize",
+  "DxTexture",
+  "getTarget",
+  "getType",
+  "Invalid point index",
+  "raw data",
+  "%.14g"
+ ]
+}

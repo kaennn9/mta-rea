@@ -1,0 +1,1005 @@
+{
+ "module": "launcher",
+ "functions_total": 1670,
+ "functions_written": 1544,
+ "code_bytes_span": 250072,
+ "c_text_bytes": 6150856,
+ "top_functions": [
+  {
+   "address": "0x43cb95",
+   "name": "FUN_0043cb95",
+   "span": 5458,
+   "c_bytes": 44394,
+   "path": "functions/0x43cb95.c"
+  },
+  {
+   "address": "0x423e55",
+   "name": "FUN_00423e55",
+   "span": 4928,
+   "c_bytes": 60146,
+   "path": "functions/0x423e55.c"
+  },
+  {
+   "address": "0x40d470",
+   "name": "FUN_0040d470",
+   "span": 4341,
+   "c_bytes": 26535,
+   "path": "functions/0x40d470.c"
+  },
+  {
+   "address": "0x419c80",
+   "name": "FUN_00419c80",
+   "span": 3450,
+   "c_bytes": 22342,
+   "path": "functions/0x419c80.c"
+  },
+  {
+   "address": "0x402ed0",
+   "name": "FUN_00402ed0",
+   "span": 2628,
+   "c_bytes": 16737,
+   "path": "functions/0x402ed0.c"
+  },
+  {
+   "address": "0x415aa0",
+   "name": "FUN_00415aa0",
+   "span": 2190,
+   "c_bytes": 16841,
+   "path": "functions/0x415aa0.c"
+  },
+  {
+   "address": "0x417200",
+   "name": "FUN_00417200",
+   "span": 2183,
+   "c_bytes": 14842,
+   "path": "functions/0x417200.c"
+  },
+  {
+   "address": "0x403ac0",
+   "name": "FUN_00403ac0",
+   "span": 2143,
+   "c_bytes": 14509,
+   "path": "functions/0x403ac0.c"
+  },
+  {
+   "address": "0x41bb60",
+   "name": "FUN_0041bb60",
+   "span": 1789,
+   "c_bytes": 16516,
+   "path": "functions/0x41bb60.c"
+  },
+  {
+   "address": "0x41cab0",
+   "name": "FUN_0041cab0",
+   "span": 1786,
+   "c_bytes": 15870,
+   "path": "functions/0x41cab0.c"
+  },
+  {
+   "address": "0x413450",
+   "name": "FUN_00413450",
+   "span": 1775,
+   "c_bytes": 13226,
+   "path": "functions/0x413450.c"
+  },
+  {
+   "address": "0x409810",
+   "name": "FUN_00409810",
+   "span": 1730,
+   "c_bytes": 12417,
+   "path": "functions/0x409810.c"
+  },
+  {
+   "address": "0x40e570",
+   "name": "FUN_0040e570",
+   "span": 1607,
+   "c_bytes": 11025,
+   "path": "functions/0x40e570.c"
+  },
+  {
+   "address": "0x40bed0",
+   "name": "FUN_0040bed0",
+   "span": 1566,
+   "c_bytes": 13730,
+   "path": "functions/0x40bed0.c"
+  },
+  {
+   "address": "0x418ba0",
+   "name": "FUN_00418ba0",
+   "span": 1564,
+   "c_bytes": 12868,
+   "path": "functions/0x418ba0.c"
+  },
+  {
+   "address": "0x412a30",
+   "name": "FUN_00412a30",
+   "span": 1454,
+   "c_bytes": 12535,
+   "path": "functions/0x412a30.c"
+  },
+  {
+   "address": "0x40ece0",
+   "name": "FUN_0040ece0",
+   "span": 1394,
+   "c_bytes": 9453,
+   "path": "functions/0x40ece0.c"
+  },
+  {
+   "address": "0x414190",
+   "name": "FUN_00414190",
+   "span": 1375,
+   "c_bytes": 12972,
+   "path": "functions/0x414190.c"
+  },
+  {
+   "address": "0x4273ed",
+   "name": "FUN_004273ed",
+   "span": 1370,
+   "c_bytes": 12468,
+   "path": "functions/0x4273ed.c"
+  },
+  {
+   "address": "0x41aa00",
+   "name": "FUN_0041aa00",
+   "span": 1362,
+   "c_bytes": 11085,
+   "path": "functions/0x41aa00.c"
+  },
+  {
+   "address": "0x407e50",
+   "name": "FUN_00407e50",
+   "span": 1355,
+   "c_bytes": 12545,
+   "path": "functions/0x407e50.c"
+  },
+  {
+   "address": "0x4284f3",
+   "name": "FUN_004284f3",
+   "span": 1355,
+   "c_bytes": 11434,
+   "path": "functions/0x4284f3.c"
+  },
+  {
+   "address": "0x423410",
+   "name": "FUN_00423410",
+   "span": 1318,
+   "c_bytes": 21485,
+   "path": "functions/0x423410.c"
+  },
+  {
+   "address": "0x406d30",
+   "name": "FUN_00406d30",
+   "span": 1307,
+   "c_bytes": 12333,
+   "path": "functions/0x406d30.c"
+  },
+  {
+   "address": "0x4072f0",
+   "name": "FUN_004072f0",
+   "span": 1305,
+   "c_bytes": 12470,
+   "path": "functions/0x4072f0.c"
+  },
+  {
+   "address": "0x408440",
+   "name": "FUN_00408440",
+   "span": 1301,
+   "c_bytes": 12329,
+   "path": "functions/0x408440.c"
+  },
+  {
+   "address": "0x42b238",
+   "name": "FUN_0042b238",
+   "span": 1301,
+   "c_bytes": 13238,
+   "path": "functions/0x42b238.c"
+  },
+  {
+   "address": "0x4078b0",
+   "name": "FUN_004078b0",
+   "span": 1273,
+   "c_bytes": 12189,
+   "path": "functions/0x4078b0.c"
+  },
+  {
+   "address": "0x42cc50",
+   "name": "FUN_0042cc50",
+   "span": 1262,
+   "c_bytes": 10293,
+   "path": "functions/0x42cc50.c"
+  },
+  {
+   "address": "0x40c664",
+   "name": "FUN_0040c664",
+   "span": 1247,
+   "c_bytes": 13345,
+   "path": "functions/0x40c664.c"
+  },
+  {
+   "address": "0x42ebc0",
+   "name": "FUN_0042ebc0",
+   "span": 1234,
+   "c_bytes": 12256,
+   "path": "functions/0x42ebc0.c"
+  },
+  {
+   "address": "0x40fe90",
+   "name": "FUN_0040fe90",
+   "span": 1206,
+   "c_bytes": 10465,
+   "path": "functions/0x40fe90.c"
+  },
+  {
+   "address": "0x4060f0",
+   "name": "FUN_004060f0",
+   "span": 1193,
+   "c_bytes": 11230,
+   "path": "functions/0x4060f0.c"
+  },
+  {
+   "address": "0x418090",
+   "name": "FUN_00418090",
+   "span": 1181,
+   "c_bytes": 10522,
+   "path": "functions/0x418090.c"
+  },
+  {
+   "address": "0x42e10f",
+   "name": "FUN_0042e10f",
+   "span": 1160,
+   "c_bytes": 11674,
+   "path": "functions/0x42e10f.c"
+  },
+  {
+   "address": "0x408dd0",
+   "name": "FUN_00408dd0",
+   "span": 1154,
+   "c_bytes": 10318,
+   "path": "functions/0x408dd0.c"
+  },
+  {
+   "address": "0x406720",
+   "name": "FUN_00406720",
+   "span": 1124,
+   "c_bytes": 11031,
+   "path": "functions/0x406720.c"
+  },
+  {
+   "address": "0x42ade0",
+   "name": "FUN_0042ade0",
+   "span": 1106,
+   "c_bytes": 11306,
+   "path": "functions/0x42ade0.c"
+  },
+  {
+   "address": "0x42a9a3",
+   "name": "FUN_0042a9a3",
+   "span": 1079,
+   "c_bytes": 12108,
+   "path": "functions/0x42a9a3.c"
+  },
+  {
+   "address": "0x411660",
+   "name": "FUN_00411660",
+   "span": 1055,
+   "c_bytes": 11081,
+   "path": "functions/0x411660.c"
+  },
+  {
+   "address": "0x43e7f0",
+   "name": "FUN_0043e7f0",
+   "span": 1052,
+   "c_bytes": 9107,
+   "path": "functions/0x43e7f0.c"
+  },
+  {
+   "address": "0x41b760",
+   "name": "FUN_0041b760",
+   "span": 1014,
+   "c_bytes": 10094,
+   "path": "functions/0x41b760.c"
+  },
+  {
+   "address": "0x435cb0",
+   "name": "FUN_00435cb0",
+   "span": 1014,
+   "c_bytes": 9998,
+   "path": "functions/0x435cb0.c"
+  },
+  {
+   "address": "0x430771",
+   "name": "FUN_00430771",
+   "span": 980,
+   "c_bytes": 9763,
+   "path": "functions/0x430771.c"
+  },
+  {
+   "address": "0x413080",
+   "name": "FUN_00413080",
+   "span": 973,
+   "c_bytes": 10962,
+   "path": "functions/0x413080.c"
+  },
+  {
+   "address": "0x4310a4",
+   "name": "FUN_004310a4",
+   "span": 953,
+   "c_bytes": 9684,
+   "path": "functions/0x4310a4.c"
+  },
+  {
+   "address": "0x4255f3",
+   "name": "FUN_004255f3",
+   "span": 929,
+   "c_bytes": 11340,
+   "path": "functions/0x4255f3.c"
+  },
+  {
+   "address": "0x416800",
+   "name": "FUN_00416800",
+   "span": 914,
+   "c_bytes": 9860,
+   "path": "functions/0x416800.c"
+  },
+  {
+   "address": "0x43c550",
+   "name": "FUN_0043c550",
+   "span": 905,
+   "c_bytes": 7063,
+   "path": "functions/0x43c550.c"
+  },
+  {
+   "address": "0x409490",
+   "name": "FUN_00409490",
+   "span": 888,
+   "c_bytes": 7349,
+   "path": "functions/0x409490.c"
+  },
+  {
+   "address": "0x4194c0",
+   "name": "FUN_004194c0",
+   "span": 883,
+   "c_bytes": 9867,
+   "path": "functions/0x4194c0.c"
+  },
+  {
+   "address": "0x40a560",
+   "name": "FUN_0040a560",
+   "span": 878,
+   "c_bytes": 9300,
+   "path": "functions/0x40a560.c"
+  },
+  {
+   "address": "0x417bb0",
+   "name": "FUN_00417bb0",
+   "span": 872,
+   "c_bytes": 7184,
+   "path": "functions/0x417bb0.c"
+  },
+  {
+   "address": "0x439b31",
+   "name": "FUN_00439b31",
+   "span": 869,
+   "c_bytes": 8509,
+   "path": "functions/0x439b31.c"
+  },
+  {
+   "address": "0x41c420",
+   "name": "FUN_0041c420",
+   "span": 866,
+   "c_bytes": 8927,
+   "path": "functions/0x41c420.c"
+  },
+  {
+   "address": "0x4186c0",
+   "name": "FUN_004186c0",
+   "span": 852,
+   "c_bytes": 8829,
+   "path": "functions/0x4186c0.c"
+  },
+  {
+   "address": "0x41d2c0",
+   "name": "FUN_0041d2c0",
+   "span": 842,
+   "c_bytes": 9371,
+   "path": "functions/0x41d2c0.c"
+  },
+  {
+   "address": "0x413ca0",
+   "name": "FUN_00413ca0",
+   "span": 831,
+   "c_bytes": 8706,
+   "path": "functions/0x413ca0.c"
+  },
+  {
+   "address": "0x419840",
+   "name": "FUN_00419840",
+   "span": 810,
+   "c_bytes": 8697,
+   "path": "functions/0x419840.c"
+  },
+  {
+   "address": "0x431ec0",
+   "name": "FUN_00431ec0",
+   "span": 808,
+   "c_bytes": 7896,
+   "path": "functions/0x431ec0.c"
+  }
+ ],
+ "byte_histogram": [
+  {
+   "lo": 0,
+   "hi": 64,
+   "count": 848
+  },
+  {
+   "lo": 64,
+   "hi": 256,
+   "count": 438
+  },
+  {
+   "lo": 256,
+   "hi": 1024,
+   "count": 217
+  },
+  {
+   "lo": 1024,
+   "hi": 4096,
+   "count": 38
+  },
+  {
+   "lo": 4096,
+   "hi": 16384,
+   "count": 3
+  },
+  {
+   "lo": 16384,
+   "hi": 1073741824,
+   "count": 0
+  }
+ ],
+ "top_calls": [
+  [
+   "FUN_00421c46",
+   321
+  ],
+  [
+   "thunk_FUN_0040d320",
+   212
+  ],
+  [
+   "CONCAT44",
+   196
+  ],
+  [
+   "SUB161",
+   192
+  ],
+  [
+   "__invoke_watson",
+   188
+  ],
+  [
+   "SUB321",
+   186
+  ],
+  [
+   "CONCAT31",
+   180
+  ],
+  [
+   "FUN_004330c0",
+   167
+  ],
+  [
+   "FUN_00423410",
+   150
+  ],
+  [
+   "FUN_00426d77",
+   115
+  ],
+  [
+   "FUN_00410680",
+   87
+  ],
+  [
+   "FUN_0040af90",
+   83
+  ],
+  [
+   "LOCK",
+   83
+  ],
+  [
+   "UNLOCK",
+   83
+  ],
+  [
+   "CARRY4",
+   81
+  ],
+  [
+   "FUN_0040d320",
+   76
+  ],
+  [
+   "guard_check_icall",
+   68
+  ],
+  [
+   "FUN_00426906",
+   56
+  ],
+  [
+   "_memset",
+   51
+  ],
+  [
+   "FUN_0040a8d0",
+   49
+  ],
+  [
+   "FUN_0040d300",
+   48
+  ],
+  [
+   "FUN_00438038",
+   47
+  ],
+  [
+   "FUN_00426887",
+   46
+  ],
+  [
+   "___vcrt_getptd",
+   44
+  ],
+  [
+   "block",
+   43
+  ],
+  [
+   "GetLastError",
+   43
+  ],
+  [
+   "FUN_00432ed8",
+   41
+  ],
+  [
+   "thunk_FUN_004330c0",
+   31
+  ],
+  [
+   "FUN_004015c0",
+   28
+  ],
+  [
+   "FUN_0040d380",
+   28
+  ],
+  [
+   "___acrt_unlock",
+   28
+  ],
+  [
+   "FUN_00433060",
+   27
+  ],
+  [
+   "operator_new",
+   26
+  ],
+  [
+   "___acrt_lock",
+   26
+  ],
+  [
+   "thunk_FUN_0040af90",
+   25
+  ],
+  [
+   "_memcpy_s",
+   25
+  ],
+  [
+   "ZEXT48",
+   24
+  ],
+  [
+   "FUN_00426986",
+   24
+  ],
+  [
+   "FUN_004279a0",
+   24
+  ],
+  [
+   "FUN_0041ea90",
+   23
+  ],
+  [
+   "FUN_00438b00",
+   23
+  ],
+  [
+   "FUN_0043773a",
+   23
+  ],
+  [
+   "FUN_00436da0",
+   22
+  ],
+  [
+   "CONCAT14",
+   21
+  ],
+  [
+   "swi",
+   20
+  ],
+  [
+   "FUN_004112d0",
+   20
+  ],
+  [
+   "FUN_004014e0",
+   19
+  ],
+  [
+   "CONCAT22",
+   19
+  ],
+  [
+   "FUN_00433970",
+   19
+  ],
+  [
+   "__fileno",
+   18
+  ],
+  [
+   "FUN_0041f720",
+   17
+  ],
+  [
+   "FUN_0040a980",
+   16
+  ],
+  [
+   "CONCAT11",
+   16
+  ],
+  [
+   "___acrt_GetLocaleInfoEx_16",
+   16
+  ],
+  [
+   "FUN_00432750",
+   16
+  ],
+  [
+   "FUN_004065e0",
+   15
+  ],
+  [
+   "FUN_00422fd3",
+   15
+  ],
+  [
+   "FUN_004265e3",
+   15
+  ],
+  [
+   "FUN_0042662b",
+   15
+  ],
+  [
+   "FUN_00437400",
+   15
+  ],
+  [
+   "FUN_0040ac70",
+   14
+  ],
+  [
+   "FUN_0042124d",
+   13
+  ],
+  [
+   "FUN_0040a440",
+   13
+  ],
+  [
+   "___std_exception_copy",
+   13
+  ],
+  [
+   "FUN_0041af60",
+   13
+  ],
+  [
+   "nan",
+   12
+  ],
+  [
+   "FUN_00410620",
+   12
+  ],
+  [
+   "___acrt_update_locale_info",
+   12
+  ],
+  [
+   "FUN_0042f440",
+   12
+  ],
+  [
+   "FUN_00433a59",
+   12
+  ],
+  [
+   "FUN_00401330",
+   11
+  ],
+  [
+   "FUN_00401340",
+   11
+  ],
+  [
+   "SUB84",
+   11
+  ],
+  [
+   "CONCAT13",
+   11
+  ],
+  [
+   "FUN_0042032e",
+   11
+  ],
+  [
+   "SetLastError",
+   11
+  ],
+  [
+   "FUN_00412a30",
+   11
+  ],
+  [
+   "FUN_0041c790",
+   11
+  ],
+  [
+   "FUN_004125a0",
+   11
+  ],
+  [
+   "operator",
+   11
+  ],
+  [
+   "GetLocaleInfoW",
+   11
+  ],
+  [
+   "FUN_0043a125",
+   11
+  ],
+  [
+   "__aullshr",
+   10
+  ],
+  [
+   "FUN_0040b170",
+   10
+  ],
+  [
+   "FUN_004122e0",
+   10
+  ],
+  [
+   "FUN_00426a55",
+   10
+  ],
+  [
+   "FUN_00437030",
+   10
+  ],
+  [
+   "NAN",
+   9
+  ],
+  [
+   "FUN_00420c10",
+   9
+  ],
+  [
+   "FUN_00410c50",
+   9
+  ],
+  [
+   "FUN_00412480",
+   9
+  ],
+  [
+   "FUN_00415370",
+   9
+  ],
+  [
+   "IsProcessorFeaturePresent",
+   9
+  ],
+  [
+   "___acrt_errno_map_os_error",
+   9
+  ],
+  [
+   "FUN_0042e97c",
+   9
+  ],
+  [
+   "__unlock_file",
+   9
+  ],
+  [
+   "to_integer_size",
+   9
+  ],
+  [
+   "FUN_0042bfec",
+   9
+  ],
+  [
+   "FUN_0042e91d",
+   9
+  ],
+  [
+   "FUN_0040d2c0",
+   8
+  ]
+ ],
+ "top_strings": [
+  "0123456789abcdefghijklmnopqrstuvwxyzinf",
+  "(null)",
+  "nan(ind)",
+  "nan(snan)",
+  "integral cannot be stored in char",
+  "Can not switch from manual to automatic indexing",
+  "Invalid format string.",
+  "log10",
+  "false",
+  "Can not switch from automatic to manual indexing",
+  "pending-browse-to-solution",
+  "InitializeCriticalSectionEx",
+  "Negative precision.",
+  "Negative width.",
+  "Number is too big.",
+  "Format specifier requires numeric argument.",
+  "loader.dll",
+  "list too long",
+  "0123456789ABCDEF",
+  "flags",
+  "message",
+  "ecode",
+  "Settings",
+  "general",
+  "mta-version-ext",
+  "https://",
+  "api-ms-",
+  "FlsAlloc",
+  "FlsFree",
+  "FlsGetValue",
+  "FlsSetValue",
+  "AreFileApisANSI",
+  "CompareStringEx",
+  "EnumSystemLocalesEx",
+  "GetDateFormatEx",
+  "GetLocaleInfoEx",
+  "GetTimeFormatEx",
+  "GetUserDefaultLocaleName",
+  "IsValidLocaleName",
+  "LCIDToLocaleName",
+  "LCMapStringEx",
+  "LocaleNameToLCID",
+  "MessageBoxA",
+  "MessageBoxW",
+  "AppPolicyGetProcessTerminationMethod",
+  "AppPolicyGetShowDeveloperDiagnostic",
+  "AppPolicyGetWindowingModel",
+  "SystemFunction036",
+  "GetActiveWindow",
+  "GetLastActivePopup",
+  "GetProcessWindowStation",
+  "GetUserObjectInformationW",
+  "FlsGetValue2",
+  "Precision is not an integer.",
+  "Width is not an integer.",
+  "Argument not found.",
+  "Invalid type specification.",
+  "Invalid presentation type specifier",
+  "Invalid presentation type for integer",
+  "Invalid presentation type for bool",
+  "Invalid presentation type for char",
+  "Invalid presentation type for floating-point",
+  "Invalid presentation type for pointer",
+  "Invalid presentation type for string",
+  "Hash/sign modifier requires an arithmetic presentation type",
+  "Zero modifier requires an arithmetic or pointer presentation type",
+  "invalid fill character \\'{\\'",
+  "Invalid fill (too long).",
+  "Format specifier requires numeric or pointer argument.",
+  "Number is too big",
+  "Missing precision specifier.",
+  "Precision not allowed for this argument type.",
+  "Missing \\'}\\' in format string.",
+  "Unknown format specifier.",
+  "String pointer is null.",
+  "000000000",
+  "Unmatched \\'}\\' in format string.",
+  "bad array new length",
+  "bad cast",
+  "DoWinMain",
+  "Launcher Main: DoWinMain function not found",
+  "Launcher Main: Function pointer outside module bounds",
+  "Launcher Main: Exception in DoWinMain",
+  "Launcher Main: Invalid launch path: \\'{}\\'",
+  "Launcher Main: MTA directory not found from: \\'{}\\'",
+  "bad locale name",
+  "string too long",
+  "invalid string position",
+  "Unknown exception",
+  "Launcher Main: COM initialization failed (hr=0x{:08X})",
+  "Multi Theft Auto MTASA_VERSION_MAJOR.MTASA_VERSION_MINOR",
+  "Launcher Main: Launch: \\'%s\\', MTA: \\'%s\\'",
+  "Launcher Main: Build the \\'Loader\\' project to create loader_d.dll",
+  "loader-dll-missing",
+  "loader-dll-not-loadable",
+  "  [DUP x%u]",
+  "report.log",
+  "%u: %s %s [%s] - ",
+  "Trouble %s",
+  "m_BufferPos <= (int)m_ItemBufferArray.size()",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Shared\\\\sdk\\\\SharedUtil.Profiling.hpp",
+  "szDefault",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Shared\\\\sdk\\\\SharedUtil.Misc.hpp",
+  "MTA San Andreas All",
+  "Software\\\\Multi Theft Auto: San Andreas All",
+  "os-version",
+  "real-os-version",
+  "is-admin",
+  "%05d-%05d",
+  "Error %u: %s",
+  "%02d:%02d:%02d",
+  ".%03d",
+  "%02d-%02d-%02d ",
+  "gta_sa.exe",
+  "Multi Theft Auto.exe",
+  "gta3.img",
+  "models",
+  "gta3.dat",
+  "url.dll,FileProtocolHandler ",
+  "rundll32.exe",
+  "[Format exception] ",
+  "[Invalid parameter] ",
+  "MTA: San Andreas %s   (CTRL+C to copy)",
+  "Do you want to see some on-line help about this problem ?",
+  "MTA: San Andreas",
+  "Your browser will now display a web page with some help infomation.\\n\\n(If the page fails to load, paste (CTRL-V) the URL into your web browser)",
+  "trouble-url",
+  "https://help.multitheftauto.com/sa/trouble/?v=_VERSION_&id=_ID_&tr=_TROUBLE_",
+  "_VERSION_",
+  "serial",
+  "_TROUBLE_",
+  "iIndex",
+  "C:\\\\BuildAgent\\\\work\\\\efe6bcffc811af33\\\\Shared\\\\sdk\\\\SString.hpp",
+  "map/set too long",
+  "deque<T> too long",
+  "vector too long",
+  "invalid deque<T> subscript",
+  "generic",
+  "system",
+  "%d.%d.%d-%d.%05d.%d"
+ ]
+}

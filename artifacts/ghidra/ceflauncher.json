@@ -1,0 +1,889 @@
+{
+ "module": "ceflauncher",
+ "functions_total": 570,
+ "functions_written": 506,
+ "code_bytes_span": 50024,
+ "c_text_bytes": 1731528,
+ "top_functions": [
+  {
+   "address": "0x403d10",
+   "name": "FUN_00403d10",
+   "span": 1318,
+   "c_bytes": 21481,
+   "path": "functions/0x403d10.c"
+  },
+  {
+   "address": "0x409f80",
+   "name": "FUN_00409f80",
+   "span": 1052,
+   "c_bytes": 9103,
+   "path": "functions/0x409f80.c"
+  },
+  {
+   "address": "0x40aaf8",
+   "name": "FUN_0040aaf8",
+   "span": 1014,
+   "c_bytes": 9994,
+   "path": "functions/0x40aaf8.c"
+  },
+  {
+   "address": "0x402d48",
+   "name": "FUN_00402d48",
+   "span": 929,
+   "c_bytes": 11114,
+   "path": "functions/0x402d48.c"
+  },
+  {
+   "address": "0x409590",
+   "name": "FUN_00409590",
+   "span": 905,
+   "c_bytes": 7059,
+   "path": "functions/0x409590.c"
+  },
+  {
+   "address": "0x40d3f0",
+   "name": "FUN_0040d3f0",
+   "span": 808,
+   "c_bytes": 7892,
+   "path": "functions/0x40d3f0.c"
+  },
+  {
+   "address": "0x401cc5",
+   "name": "FUN_00401cc5",
+   "span": 793,
+   "c_bytes": 5792,
+   "path": "functions/0x401cc5.c"
+  },
+  {
+   "address": "0x40d750",
+   "name": "FUN_0040d750",
+   "span": 784,
+   "c_bytes": 6524,
+   "path": "functions/0x40d750.c"
+  },
+  {
+   "address": "0x40bbb0",
+   "name": "FUN_0040bbb0",
+   "span": 674,
+   "c_bytes": 4660,
+   "path": "functions/0x40bbb0.c"
+  },
+  {
+   "address": "0x406648",
+   "name": "FUN_00406648",
+   "span": 651,
+   "c_bytes": 6662,
+   "path": "functions/0x406648.c"
+  },
+  {
+   "address": "0x40c9be",
+   "name": "FUN_0040c9be",
+   "span": 613,
+   "c_bytes": 5456,
+   "path": "functions/0x40c9be.c"
+  },
+  {
+   "address": "0x40c4e0",
+   "name": "FUN_0040c4e0",
+   "span": 538,
+   "c_bytes": 5403,
+   "path": "functions/0x40c4e0.c"
+  },
+  {
+   "address": "0x40b3e3",
+   "name": "FUN_0040b3e3",
+   "span": 536,
+   "c_bytes": 5558,
+   "path": "functions/0x40b3e3.c"
+  },
+  {
+   "address": "0x4072db",
+   "name": "FUN_004072db",
+   "span": 519,
+   "c_bytes": 6410,
+   "path": "functions/0x4072db.c"
+  },
+  {
+   "address": "0x40a5d4",
+   "name": "FUN_0040a5d4",
+   "span": 505,
+   "c_bytes": 6149,
+   "path": "functions/0x40a5d4.c"
+  },
+  {
+   "address": "0x408eaa",
+   "name": "FUN_00408eaa",
+   "span": 476,
+   "c_bytes": 6349,
+   "path": "functions/0x408eaa.c"
+  },
+  {
+   "address": "0x40bfd0",
+   "name": "FUN_0040bfd0",
+   "span": 464,
+   "c_bytes": 4418,
+   "path": "functions/0x40bfd0.c"
+  },
+  {
+   "address": "0x406eb8",
+   "name": "FUN_00406eb8",
+   "span": 459,
+   "c_bytes": 6425,
+   "path": "functions/0x406eb8.c"
+  },
+  {
+   "address": "0x40dd50",
+   "name": "FUN_0040dd50",
+   "span": 434,
+   "c_bytes": 4614,
+   "path": "functions/0x40dd50.c"
+  },
+  {
+   "address": "0x409c3f",
+   "name": "FUN_00409c3f",
+   "span": 402,
+   "c_bytes": 5186,
+   "path": "functions/0x409c3f.c"
+  },
+  {
+   "address": "0x404973",
+   "name": "FUN_00404973",
+   "span": 377,
+   "c_bytes": 5511,
+   "path": "functions/0x404973.c"
+  },
+  {
+   "address": "0x40641d",
+   "name": "FUN_0040641d",
+   "span": 376,
+   "c_bytes": 6573,
+   "path": "functions/0x40641d.c"
+  },
+  {
+   "address": "0x408100",
+   "name": "FUN_00408100",
+   "span": 351,
+   "c_bytes": 8272,
+   "path": "functions/0x408100.c"
+  },
+  {
+   "address": "0x4026b0",
+   "name": "__except_handler4",
+   "span": 349,
+   "c_bytes": 5213,
+   "path": "functions/0x4026b0.c"
+  },
+  {
+   "address": "0x402880",
+   "name": "_memset",
+   "span": 345,
+   "c_bytes": 6029,
+   "path": "functions/0x402880.c"
+  },
+  {
+   "address": "0x407084",
+   "name": "FUN_00407084",
+   "span": 343,
+   "c_bytes": 4847,
+   "path": "functions/0x407084.c"
+  },
+  {
+   "address": "0x404637",
+   "name": "FUN_00404637",
+   "span": 334,
+   "c_bytes": 5157,
+   "path": "functions/0x404637.c"
+  },
+  {
+   "address": "0x4013f2",
+   "name": "FUN_004013f2",
+   "span": 327,
+   "c_bytes": 5839,
+   "path": "functions/0x4013f2.c"
+  },
+  {
+   "address": "0x408403",
+   "name": "FUN_00408403",
+   "span": 327,
+   "c_bytes": 4577,
+   "path": "functions/0x408403.c"
+  },
+  {
+   "address": "0x404836",
+   "name": "FUN_00404836",
+   "span": 316,
+   "c_bytes": 4529,
+   "path": "functions/0x404836.c"
+  },
+  {
+   "address": "0x4043f5",
+   "name": "___acrt_call_reportfault",
+   "span": 312,
+   "c_bytes": 3603,
+   "path": "functions/0x4043f5.c"
+  },
+  {
+   "address": "0x40d2b0",
+   "name": "FUN_0040d2b0",
+   "span": 309,
+   "c_bytes": 4098,
+   "path": "functions/0x40d2b0.c"
+  },
+  {
+   "address": "0x4030eb",
+   "name": "FUN_004030eb",
+   "span": 308,
+   "c_bytes": 5653,
+   "path": "functions/0x4030eb.c"
+  },
+  {
+   "address": "0x402aed",
+   "name": "FUN_00402aed",
+   "span": 306,
+   "c_bytes": 5648,
+   "path": "functions/0x402aed.c"
+  },
+  {
+   "address": "0x40a3a0",
+   "name": "FUN_0040a3a0",
+   "span": 305,
+   "c_bytes": 5289,
+   "path": "functions/0x40a3a0.c"
+  },
+  {
+   "address": "0x40b19d",
+   "name": "write_text_utf8_nolock",
+   "span": 305,
+   "c_bytes": 4810,
+   "path": "functions/0x40b19d.c"
+  },
+  {
+   "address": "0x409ace",
+   "name": "FUN_00409ace",
+   "span": 303,
+   "c_bytes": 4226,
+   "path": "functions/0x409ace.c"
+  },
+  {
+   "address": "0x401a25",
+   "name": "FUN_00401a25",
+   "span": 276,
+   "c_bytes": 3395,
+   "path": "functions/0x401a25.c"
+  },
+  {
+   "address": "0x40df10",
+   "name": "FUN_0040df10",
+   "span": 276,
+   "c_bytes": 3953,
+   "path": "functions/0x40df10.c"
+  },
+  {
+   "address": "0x4053b7",
+   "name": "FUN_004053b7",
+   "span": 274,
+   "c_bytes": 5473,
+   "path": "functions/0x4053b7.c"
+  },
+  {
+   "address": "0x409e41",
+   "name": "FUN_00409e41",
+   "span": 274,
+   "c_bytes": 4698,
+   "path": "functions/0x409e41.c"
+  },
+  {
+   "address": "0x40dbc0",
+   "name": "FUN_0040dbc0",
+   "span": 269,
+   "c_bytes": 3814,
+   "path": "functions/0x40dbc0.c"
+  },
+  {
+   "address": "0x408260",
+   "name": "FUN_00408260",
+   "span": 261,
+   "c_bytes": 4468,
+   "path": "functions/0x408260.c"
+  },
+  {
+   "address": "0x40b2cf",
+   "name": "FUN_0040b2cf",
+   "span": 261,
+   "c_bytes": 4016,
+   "path": "functions/0x40b2cf.c"
+  },
+  {
+   "address": "0x4032af",
+   "name": "__InternalCxxFrameHandler<__FrameHandler3>",
+   "span": 257,
+   "c_bytes": 4655,
+   "path": "functions/0x4032af.c"
+  },
+  {
+   "address": "0x402284",
+   "name": "FUN_00402284",
+   "span": 254,
+   "c_bytes": 4058,
+   "path": "functions/0x402284.c"
+  },
+  {
+   "address": "0x40dac0",
+   "name": "FUN_0040dac0",
+   "span": 254,
+   "c_bytes": 4261,
+   "path": "functions/0x40dac0.c"
+  },
+  {
+   "address": "0x407e2f",
+   "name": "FID_conflict:___acrt_locale_free_monetary",
+   "span": 253,
+   "c_bytes": 4618,
+   "path": "functions/0x407e2f.c"
+  },
+  {
+   "address": "0x4015b7",
+   "name": "FUN_004015b7",
+   "span": 250,
+   "c_bytes": 4776,
+   "path": "functions/0x4015b7.c"
+  },
+  {
+   "address": "0x40c8a0",
+   "name": "FUN_0040c8a0",
+   "span": 242,
+   "c_bytes": 3456,
+   "path": "functions/0x40c8a0.c"
+  },
+  {
+   "address": "0x409920",
+   "name": "FUN_00409920",
+   "span": 241,
+   "c_bytes": 3615,
+   "path": "functions/0x409920.c"
+  },
+  {
+   "address": "0x40b0b4",
+   "name": "write_text_utf16le_nolock",
+   "span": 232,
+   "c_bytes": 4484,
+   "path": "functions/0x40b0b4.c"
+  },
+  {
+   "address": "0x404ba1",
+   "name": "FUN_00404ba1",
+   "span": 227,
+   "c_bytes": 5243,
+   "path": "functions/0x404ba1.c"
+  },
+  {
+   "address": "0x407fbb",
+   "name": "___acrt_locale_free_time",
+   "span": 227,
+   "c_bytes": 3581,
+   "path": "functions/0x407fbb.c"
+  },
+  {
+   "address": "0x40afd9",
+   "name": "write_text_ansi_nolock",
+   "span": 218,
+   "c_bytes": 4472,
+   "path": "functions/0x40afd9.c"
+  },
+  {
+   "address": "0x4054ca",
+   "name": "FUN_004054ca",
+   "span": 217,
+   "c_bytes": 4460,
+   "path": "functions/0x4054ca.c"
+  },
+  {
+   "address": "0x405d11",
+   "name": "destroy_ptd",
+   "span": 204,
+   "c_bytes": 3588,
+   "path": "functions/0x405d11.c"
+  },
+  {
+   "address": "0x40c7cf",
+   "name": "FUN_0040c7cf",
+   "span": 204,
+   "c_bytes": 4011,
+   "path": "functions/0x40c7cf.c"
+  },
+  {
+   "address": "0x4087a6",
+   "name": "FUN_004087a6",
+   "span": 203,
+   "c_bytes": 5175,
+   "path": "functions/0x4087a6.c"
+  },
+  {
+   "address": "0x409370",
+   "name": "___acrt_initialize_stdio",
+   "span": 199,
+   "c_bytes": 3748,
+   "path": "functions/0x409370.c"
+  }
+ ],
+ "byte_histogram": [
+  {
+   "lo": 0,
+   "hi": 64,
+   "count": 297
+  },
+  {
+   "lo": 64,
+   "hi": 256,
+   "count": 164
+  },
+  {
+   "lo": 256,
+   "hi": 1024,
+   "count": 43
+  },
+  {
+   "lo": 1024,
+   "hi": 4096,
+   "count": 2
+  },
+  {
+   "lo": 4096,
+   "hi": 16384,
+   "count": 0
+  },
+  {
+   "lo": 16384,
+   "hi": 1073741824,
+   "count": 0
+  }
+ ],
+ "top_calls": [
+  [
+   "FUN_00406220",
+   114
+  ],
+  [
+   "FUN_004061a9",
+   56
+  ],
+  [
+   "guard_check_icall",
+   47
+  ],
+  [
+   "CONCAT31",
+   47
+  ],
+  [
+   "___vcrt_getptd",
+   44
+  ],
+  [
+   "LOCK",
+   41
+  ],
+  [
+   "UNLOCK",
+   41
+  ],
+  [
+   "CONCAT44",
+   39
+  ],
+  [
+   "SUB321",
+   31
+  ],
+  [
+   "GetLastError",
+   26
+  ],
+  [
+   "FUN_004045f3",
+   24
+  ],
+  [
+   "___acrt_unlock",
+   22
+  ],
+  [
+   "___acrt_lock",
+   21
+  ],
+  [
+   "block",
+   18
+  ],
+  [
+   "FUN_0040586b",
+   18
+  ],
+  [
+   "SUB161",
+   15
+  ],
+  [
+   "_memset",
+   12
+  ],
+  [
+   "FUN_00405ed1",
+   12
+  ],
+  [
+   "FUN_004061c0",
+   11
+  ],
+  [
+   "FUN_00407f96",
+   11
+  ],
+  [
+   "swi",
+   10
+  ],
+  [
+   "FUN_004080a0",
+   9
+  ],
+  [
+   "FUN_00407681",
+   9
+  ],
+  [
+   "FUN_0040773b",
+   9
+  ],
+  [
+   "IsProcessorFeaturePresent",
+   8
+  ],
+  [
+   "FUN_00403d10",
+   8
+  ],
+  [
+   "CONCAT11",
+   8
+  ],
+  [
+   "FUN_0040b850",
+   8
+  ],
+  [
+   "NAN",
+   8
+  ],
+  [
+   "thunk_FUN_00406220",
+   7
+  ],
+  [
+   "SetLastError",
+   7
+  ],
+  [
+   "FUN_00404574",
+   7
+  ],
+  [
+   "FUN_00405f25",
+   7
+  ],
+  [
+   "void_",
+   7
+  ],
+  [
+   "___acrt_errno_map_os_error",
+   7
+  ],
+  [
+   "FUN_004068d4",
+   7
+  ],
+  [
+   "FUN_00407ba5",
+   7
+  ],
+  [
+   "FUN_004050ff",
+   6
+  ],
+  [
+   "FUN_004060ee",
+   6
+  ],
+  [
+   "FUN_0040582c",
+   6
+  ],
+  [
+   "FUN_00403aa2",
+   6
+  ],
+  [
+   "try_load_library_from_system_directory",
+   6
+  ],
+  [
+   "___acrt_initialize_multibyte",
+   6
+  ],
+  [
+   "operator",
+   6
+  ],
+  [
+   "FUN_00406194",
+   6
+  ],
+  [
+   "_deallocate",
+   6
+  ],
+  [
+   "FUN_004087a6",
+   6
+  ],
+  [
+   "WriteFile",
+   6
+  ],
+  [
+   "FUN_004025fe",
+   5
+  ],
+  [
+   "FUN_004019a0",
+   5
+  ],
+  [
+   "FUN_00401a25",
+   5
+  ],
+  [
+   "__initialize_onexit_table",
+   5
+  ],
+  [
+   "FUN_00401c16",
+   5
+  ],
+  [
+   "FUN_00401ff0",
+   5
+  ],
+  [
+   "___AdjustPointer",
+   5
+  ],
+  [
+   "_UnwindNestedFrames",
+   5
+  ],
+  [
+   "___acrt_call_reportfault",
+   5
+  ],
+  [
+   "___vcrt_FlsSetValue",
+   5
+  ],
+  [
+   "DeleteCriticalSection",
+   5
+  ],
+  [
+   "__invoke_watson",
+   5
+  ],
+  [
+   "FUN_00404e45",
+   5
+  ],
+  [
+   "FUN_00404f5e",
+   5
+  ],
+  [
+   "__recalloc_base",
+   5
+  ],
+  [
+   "FUN_00405dde",
+   5
+  ],
+  [
+   "FUN_00408975",
+   5
+  ],
+  [
+   "FUN_00406597",
+   5
+  ],
+  [
+   "__acrt_get_utf8_acp_compatibility_codepage",
+   5
+  ],
+  [
+   "FUN_00408366",
+   5
+  ],
+  [
+   "SUB84",
+   5
+  ],
+  [
+   "CONCAT14",
+   5
+  ],
+  [
+   "FUN_004012ce",
+   4
+  ],
+  [
+   "FUN_00404d9c",
+   4
+  ],
+  [
+   "SetUnhandledExceptionFilter",
+   4
+  ],
+  [
+   "___scrt_is_ucrt_dll_in_use",
+   4
+  ],
+  [
+   "___vcrt_uninitialize",
+   4
+  ],
+  [
+   "FUN_004033b1",
+   4
+  ],
+  [
+   "_ValidateLocalCookies",
+   4
+  ],
+  [
+   "___vcrt_uninitialize_locks",
+   4
+  ],
+  [
+   "___acrt_get_sigabrt_handler",
+   4
+  ],
+  [
+   "FUN_00408eaa",
+   4
+  ],
+  [
+   "FUN_00403cfd",
+   4
+  ],
+  [
+   "GetCurrentState",
+   4
+  ],
+  [
+   "FrameUnwindToEmptyState",
+   4
+  ],
+  [
+   "FreeLibrary",
+   4
+  ],
+  [
+   "LoadLibraryExW",
+   4
+  ],
+  [
+   "FUN_00405a90",
+   4
+  ],
+  [
+   "FUN_004042d0",
+   4
+  ],
+  [
+   "FUN_00404318",
+   4
+  ],
+  [
+   "FUN_004043d8",
+   4
+  ],
+  [
+   "FUN_004075b4",
+   4
+  ],
+  [
+   "FUN_004052a0",
+   4
+  ],
+  [
+   "FUN_00409590",
+   4
+  ],
+  [
+   "FUN_004059b0",
+   4
+  ],
+  [
+   "replace_current_thread_locale_nolock",
+   4
+  ],
+  [
+   "FUN_00408969",
+   4
+  ],
+  [
+   "FUN_00406170",
+   4
+  ],
+  [
+   "FUN_00408c40",
+   4
+  ],
+  [
+   "FUN_0040a4e0",
+   4
+  ],
+  [
+   "expand_if_necessary",
+   4
+  ],
+  [
+   "CPtoLocaleName",
+   4
+  ]
+ ],
+ "top_strings": [
+  "log10",
+  "api-ms-",
+  "FlsAlloc",
+  "FlsFree",
+  "FlsGetValue",
+  "FlsSetValue",
+  "InitializeCriticalSectionEx",
+  "AreFileApisANSI",
+  "LCMapStringEx",
+  "LocaleNameToLCID",
+  "AppPolicyGetProcessTerminationMethod",
+  "FlsGetValue2",
+  "bad function call",
+  "Unknown exception",
+  "bad exception",
+  "mscoree.dll",
+  "CorExitProcess",
+  "en-US",
+  "ja-JP",
+  "zh-CN",
+  "ko-KR",
+  "zh-TW",
+  "ext-ms-",
+  "CONOUT$"
+ ]
+}
